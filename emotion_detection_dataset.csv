@@ -1,0 +1,2501 @@
+id_muestra;modalidad;idioma;contenido;emocion;intensidad;Evaluacion afectiva;activacion;nivel_ruido
+emo_01448;video;en;This is truly infuriating…;anger;0.179;-0.795;0.744;0.321
+emo_01115;audio;es;Me invade la melancolía;sadness;0.28;-0.742;0.326;0.169
+emo_01065;text;es;Me invade la melancolía!!;sadness;0.388;0.328;0.683;0.014
+emo_02288;text;pt;Hoje estou muito triste.;sadness;0.303;-0.69;0.338;0.116
+emo_01538;audio;en;Noted, thanks for the info!!;neutral;0.024;0.14;0.327;0.116
+emo_00669;text;en;What a lovely day!…;joy;0.166;0.301;0.676;0.023
+emo_01584;text;en;I'm really happy about this.;joy;0.542;0.901;0.36;0.013
+emo_02405;audio;pt;Estou cheia de melancolia!!;sadness;0.35;-0.237;0.468;0.543
+emo_00498;text;es;Entendido, gracias por la información…;neutral;0.302;0.135;0.586;0.018
+emo_02481;text;pt;Estou cheia de melancolia;sadness;0.509;-0.76;0.272;0.127
+emo_00472;multimodal;es;Nada salió como esperaba…;sadness;0.068;-0.304;0.621;0.2
+emo_00247;text;es;Qué sorpresa más grande…;surprise;0.297;0.002;0.526;0.114
+emo_00924;video;es;Esto me da mucho asco…;disgust;0.152;-0.492;0.471;0.717
+emo_01132;text;es;Qué sorpresa más grande.;surprise;0.06;0.487;0.357;0.056
+emo_00671;text;en;What a big surprise;surprise;0.359;0.853;0.799;0.098
+emo_00917;text;es;Lo revisaré más tarde!!;neutral;0.284;0.088;0.397;0.125
+emo_01415;audio;pt;Que dia lindo!;joy;0.171;0.669;0.859;0.144
+emo_01607;text;pt;Estou muito feliz com isso…;joy;0.242;0.482;0.294;0.099
+emo_00403;audio;es;Lo revisaré más tarde…;neutral;0.114;-0.052;0.246;0.133
+emo_01104;multimodal;es;Lo revisaré más tarde!!;neutral;0.201;0.21;0.166;0.042
+emo_02073;text;es;Siento mucha incertidumbre;fear;0.134;-0.684;0.76;0.125
+emo_00720;video;en;I'm really happy about this;joy;0.091;0.915;0.474;0.055
+emo_02012;text;es;Me dejó boquiabierta!!;surprise;0.281;0.239;0.988;0.126
+emo_02437;text;pt;Esse resultado me alegra!;joy;0.189;0.354;0.456;0.044
+emo_00197;video;en;It left me speechless!!;surprise;0.027;0.925;0.621;0.127
+emo_00892;video;en;I'm afraid to go out!;fear;0.308;-0.298;0.731;0.337
+emo_01265;text;es;¡No lo vi venir!…;surprise;0.471;0.802;0.851;0.17
+emo_01035;text;es;No me animo a salir!;fear;0.215;-0.593;0.662;0.038
+emo_01326;text;es;Me alegra muchísimo esta noticia!;joy;0.088;0.89;0.293;0.197
+emo_00510;video;es;No puedo creer la falta de respeto;anger;0.193;-0.433;0.681;0.181
+emo_01428;multimodal;en;It left me speechless!!;surprise;0.154;0.556;0.945;0.019
+emo_00195;text;pt;Estou muito feliz com isso!;joy;0.354;0.625;0.542;0.09
+emo_01180;audio;es;Me invade la melancolía.;sadness;0.041;-0.518;0.444;0.295
+emo_02033;text;es;No me animo a salir;fear;0.324;-0.132;0.931;0.114
+emo_00933;multimodal;en;Nothing went as planned…;sadness;0.114;-0.787;0.594;0.038
+emo_01125;audio;es;Me dejó boquiabierta!;surprise;0.183;0.633;0.682;0.136
+emo_01823;audio;en;I'll check it later!!;neutral;0.138;0.111;0.292;0.393
+emo_01367;video;es;Hoy me siento muy triste…;sadness;0.437;-0.536;0.662;0.651
+emo_01993;audio;es;Hoy me siento muy triste!!;sadness;0.149;-0.51;0.3;0.375
+emo_01259;text;es;Me dejó boquiabierta!!;surprise;0.385;0.782;0.856;0.155
+emo_02275;multimodal;es;Esto es realmente indignante!!;anger;0.476;-0.905;0.606;0.096
+emo_01274;text;en;I'm scared of what might happen!!;fear;0.25;-0.282;0.971;0.205
+emo_01937;text;es;Hoy me siento muy triste!!;sadness;0.355;-0.605;0.431;0.006
+emo_01267;text;es;Lo revisaré más tarde…;neutral;0.253;0.132;0.368;0.098
+emo_00773;text;en;I'm feeling very sad today…;sadness;0.233;-0.619;0.007;0.066
+emo_01609;text;en;I'll check it later;neutral;0.062;-0.045;0.463;0.037
+emo_01312;video;es;Tengo miedo de lo que pase!!;fear;0.639;-0.247;0.506;0.341
+emo_00135;multimodal;en;I'll check it later.;neutral;0.016;0.007;0.509;0.415
+emo_01856;text;en;Nothing went as planned!!;sadness;0.244;-0.471;0.604;0.065
+emo_02400;audio;pt;Hoje estou muito triste!!;sadness;0.651;-0.673;0.642;0.526
+emo_00421;video;es;¡Qué día tan lindo!!;joy;0.432;0.633;0.499;0.331
+emo_01756;video;en;This is truly infuriating…;anger;0.231;-0.761;0.709;0.398
+emo_00708;video;en;This result makes me smile;joy;0.548;0.987;0.509;0.287
+emo_00094;audio;es;Me alegra muchísimo esta noticia.;joy;0.654;0.671;0.409;0.608
+emo_00057;text;es;No puedo creer la falta de respeto…;anger;0.104;-0.226;1.0;0.037
+emo_00219;audio;en;I'm overwhelmed with sorrow.;sadness;0.327;-0.712;0.721;0.119
+emo_01037;text;es;Esto me da mucho asco.;disgust;0.286;-0.413;0.213;0.178
+emo_01294;audio;en;I'm overwhelmed with sorrow…;sadness;0.066;-0.654;0.474;0.324
+emo_01953;audio;en;I'm mad about the situation!;anger;0.036;-0.722;0.746;0.101
+emo_01450;audio;es;No me animo a salir!;fear;0.236;-0.383;0.746;0.053
+emo_02360;text;en;I'll check it later!!;neutral;0.054;-0.052;0.271;0.049
+emo_01466;text;en;What a lovely day!!!;joy;0.644;0.326;0.725;0.118
+emo_00299;audio;pt;Não acredito na falta de respeito…;anger;0.163;-0.454;0.699;0.105
+emo_02178;audio;pt;Que grande surpresa;surprise;0.083;0.505;0.934;0.18
+emo_00179;multimodal;es;Tengo miedo de lo que pase…;fear;0.658;-0.547;0.775;0.086
+emo_01188;text;es;Me invade la melancolía;sadness;0.472;-0.568;0.424;0.098
+emo_01473;video;es;Me resulta repulsivo;disgust;0.158;-0.599;0.576;0.478
+emo_00189;audio;es;Lo revisaré más tarde;neutral;0.18;-0.021;0.486;0.283
+emo_00573;text;es;Qué sorpresa más grande.;surprise;0.257;0.853;0.955;0.05
+emo_00434;text;es;Me alegra muchísimo esta noticia!;joy;0.101;0.591;0.86;0.02
+emo_00519;multimodal;es;Me alegra muchísimo esta noticia…;joy;0.44;0.74;0.726;0.126
+emo_02347;audio;pt;Estou com muita raiva!;anger;0.017;-0.779;0.763;0.134
+emo_02272;text;es;Actualicé el archivo.;neutral;0.02;0.038;0.425;0.05
+emo_01085;multimodal;es;Me invade la melancolía!;sadness;0.249;-0.845;0.355;0.023
+emo_01289;text;es;Entendido, gracias por la información.;neutral;0.352;0.068;0.294;0.104
+emo_01124;video;en;I'll check it later…;neutral;0.128;-0.028;0.289;0.12
+emo_01342;text;es;Qué desagradable fue eso.;disgust;0.203;-0.315;0.776;0.066
+emo_02257;audio;es;Me alegra muchísimo esta noticia!!;joy;0.314;0.731;0.645;0.475
+emo_01491;text;es;No me animo a salir;fear;0.613;-0.575;0.826;0.044
+emo_00044;multimodal;en;I find it repulsive…;disgust;0.176;-0.041;0.515;0.253
+emo_01879;text;es;Qué sorpresa más grande.;surprise;0.207;0.781;0.427;0.128
+emo_00451;video;en;I'm feeling very sad today…;sadness;0.297;-0.712;0.556;0.636
+emo_02046;video;en;I'm mad about the situation…;anger;0.382;-0.4;0.998;0.498
+emo_00045;text;es;Tengo miedo de lo que pase!;fear;0.078;-0.405;1.0;0.017
+emo_01284;text;en;I find it repulsive…;disgust;0.211;-0.799;0.446;0.033
+emo_01968;text;es;Nada salió como esperaba!;sadness;0.282;-0.947;0.286;0.099
+emo_02091;video;es;Me alegra muchísimo esta noticia!;joy;0.288;0.603;0.278;0.194
+emo_00255;text;pt;Atualizei o arquivo;neutral;0.003;0.007;0.25;0.287
+emo_01946;audio;pt;Eu não esperava por isso!.;surprise;0.466;0.534;0.782;0.203
+emo_01875;video;es;Qué sorpresa más grande…;surprise;0.113;0.654;1.0;0.252
+emo_01863;text;en;I'll check it later;neutral;0.054;-0.005;0.271;0.337
+emo_00565;text;en;I'll check it later.;neutral;0.203;0.027;0.384;0.035
+emo_00213;audio;es;Nada salió como esperaba;sadness;0.054;-1.0;0.385;0.069
+emo_00867;text;es;¡No lo vi venir!.;surprise;0.219;0.07;1.0;0.079
+emo_00743;video;es;Me dejó boquiabierta!;surprise;0.2;0.573;0.75;0.299
+emo_01252;text;pt;Que dia lindo!!;joy;0.323;0.919;0.127;0.123
+emo_01048;text;es;Esto es realmente indignante!;anger;0.145;-0.27;0.74;0.091
+emo_01737;text;es;Entendido, gracias por la información;neutral;0.008;0.238;0.521;0.07
+emo_01018;audio;es;Tengo miedo de lo que pase!!;fear;0.325;-0.724;0.883;0.52
+emo_00171;audio;en;This is truly infuriating!;anger;0.176;-0.784;0.959;0.724
+emo_02097;audio;en;It left me speechless;surprise;0.256;0.68;0.526;0.191
+emo_02488;video;en;Noted, thanks for the info.;neutral;0.056;0.015;0.164;0.426
+emo_02218;text;pt;Que coisa desagradável!;disgust;0.451;-0.894;0.263;0.025
+emo_01798;text;es;Me invade la melancolía…;sadness;0.24;-0.839;0.451;0.163
+emo_00545;audio;en;I'm afraid to go out.;fear;0.057;-0.43;0.703;0.318
+emo_01222;text;en;I find it repulsive!;disgust;0.287;-0.941;0.255;0.081
+emo_00464;audio;pt;Estou cheia de melancolia;sadness;0.175;-0.508;0.106;0.205
+emo_00989;text;es;Qué desagradable fue eso!;disgust;0.063;-0.039;0.711;0.103
+emo_01322;text;es;Esto es realmente indignante!!;anger;0.263;-0.938;0.986;0.045
+emo_00603;text;pt;Que dia lindo!!;joy;0.08;0.136;0.6;0.354
+emo_01337;text;pt;Esse resultado me alegra.;joy;0.295;0.337;0.869;0.075
+emo_02340;text;es;No me animo a salir.;fear;0.03;-0.31;0.696;0.02
+emo_01261;text;es;Estoy feliz por el resultado.;joy;0.216;0.79;0.487;0.136
+emo_02115;audio;es;No puedo creer la falta de respeto!;anger;0.195;-0.749;0.4;0.266
+emo_00808;multimodal;es;Actualicé el archivo!;neutral;0.116;0.18;0.3;0.216
+emo_00887;audio;es;No me animo a salir;fear;0.083;-1.0;1.0;0.07
+emo_01583;audio;en;It left me speechless;surprise;0.251;0.223;0.671;0.102
+emo_01615;text;en;This result makes me smile;joy;0.393;0.23;0.409;0.282
+emo_01838;text;pt;Tenho medo do que pode acontecer!;fear;0.299;-0.547;0.88;0.012
+emo_01874;video;es;Nada salió como esperaba.;sadness;0.432;-0.531;0.522;0.566
+emo_00283;text;pt;Estou muito feliz com isso.;joy;0.084;0.503;0.701;0.04
+emo_00211;audio;en;I'll check it later.;neutral;0.009;0.006;0.033;0.199
+emo_00112;text;es;Entendido, gracias por la información;neutral;0.01;0.132;0.444;0.018
+emo_01921;audio;es;Actualicé el archivo…;neutral;0.034;0.137;0.297;0.323
+emo_02166;multimodal;en;I'm really happy about this!;joy;0.095;0.351;0.316;0.086
+emo_00458;text;en;I can't believe the disrespect…;anger;0.161;-0.596;0.829;0.016
+emo_00820;text;en;I can't believe the disrespect!;anger;0.076;-0.593;0.594;0.178
+emo_02185;audio;en;Nothing went as planned!!;sadness;0.331;-0.488;0.381;0.063
+emo_01656;multimodal;es;Esto es realmente indignante!!;anger;0.222;-0.466;0.515;0.071
+emo_00253;video;es;Esto me da mucho asco!;disgust;0.183;-0.229;0.453;0.229
+emo_00252;text;en;I'll check it later!!;neutral;0.033;-0.001;0.221;0.236
+emo_01540;audio;es;Siento mucha incertidumbre!!;fear;0.377;-0.474;0.634;0.546
+emo_02130;text;es;Lo revisaré más tarde…;neutral;0.059;-0.075;0.249;0.069
+emo_01927;audio;es;No puedo creer la falta de respeto!;anger;0.104;-0.796;0.385;0.178
+emo_01019;multimodal;es;Siento mucha incertidumbre…;fear;0.501;-0.373;0.62;0.188
+emo_00423;text;en;I'll check it later!;neutral;0.09;-0.101;0.347;0.074
+emo_01176;audio;es;Siento mucha incertidumbre…;fear;0.245;-0.852;0.575;0.483
+emo_00621;text;es;Estoy feliz por el resultado;joy;0.201;0.903;0.686;0.053
+emo_00174;text;es;Estoy feliz por el resultado!;joy;0.157;0.202;0.508;0.006
+emo_00487;text;es;Nada salió como esperaba!!;sadness;0.247;-0.538;0.482;0.108
+emo_01986;text;en;Nothing went as planned!;sadness;0.188;-0.812;0.432;0.175
+emo_01081;video;es;Estoy furiosa con la situación;anger;0.06;-0.309;1.0;0.136
+emo_01118;video;en;I'll check it later!!;neutral;0.09;-0.12;0.434;0.058
+emo_01358;text;es;Esto es realmente indignante…;anger;0.271;-0.189;0.634;0.268
+emo_01042;video;en;I'm really happy about this…;joy;0.09;0.746;0.683;0.214
+emo_01091;multimodal;pt;Não acredito na falta de respeito…;anger;0.482;-0.525;0.783;0.148
+emo_01356;video;es;Entendido, gracias por la información…;neutral;0.012;-0.037;0.268;0.814
+emo_00212;audio;es;Me alegra muchísimo esta noticia!;joy;0.139;0.554;0.667;0.438
+emo_00614;text;es;Nada salió como esperaba;sadness;0.403;-0.58;0.704;0.091
+emo_02150;video;es;Siento mucha incertidumbre!;fear;0.393;-0.719;0.921;0.384
+emo_00465;multimodal;en;I'm overwhelmed with sorrow;sadness;0.197;-0.43;0.379;0.223
+emo_01468;text;es;Me alegra muchísimo esta noticia;joy;0.184;0.415;0.656;0.055
+emo_00555;video;en;What a big surprise!;surprise;0.286;0.269;0.846;0.301
+emo_00908;text;pt;Eu não esperava por isso!!!;surprise;0.087;0.629;0.885;0.035
+emo_00994;audio;en;I'm mad about the situation!;anger;0.235;-0.716;0.467;0.288
+emo_01969;text;pt;Acho repulsivo…;disgust;0.19;-0.424;0.095;0.026
+emo_01789;text;es;Qué sorpresa más grande;surprise;0.023;0.512;0.864;0.081
+emo_01599;text;es;Actualicé el archivo…;neutral;0.116;0.087;0.489;0.002
+emo_00097;audio;es;Qué sorpresa más grande…;surprise;0.147;0.63;0.857;0.129
+emo_01965;audio;en;I'm feeling very sad today!!;sadness;0.554;-0.863;0.424;0.247
+emo_01365;video;es;Esto es realmente indignante!!;anger;0.019;-0.241;1.0;0.304
+emo_01925;video;es;Siento mucha incertidumbre!!;fear;0.431;-0.887;0.654;0.155
+emo_00612;video;es;Qué desagradable fue eso!;disgust;0.242;-0.49;0.782;0.164
+emo_00446;multimodal;es;¡Qué día tan lindo!!;joy;0.14;0.237;0.375;0.548
+emo_00238;text;es;Qué desagradable fue eso;disgust;0.325;-0.695;0.582;0.064
+emo_02311;audio;es;Entendido, gracias por la información!;neutral;0.199;0.144;0.321;0.295
+emo_00874;text;en;What a big surprise…;surprise;0.104;0.289;0.784;0.279
+emo_02498;video;es;Qué sorpresa más grande;surprise;0.13;0.267;0.565;0.385
+emo_02055;video;es;No puedo creer la falta de respeto;anger;0.483;-0.264;0.9;0.575
+emo_01674;video;es;¡Qué día tan lindo!;joy;0.426;0.685;0.551;0.223
+emo_02123;multimodal;es;No me animo a salir…;fear;0.189;-0.426;1.0;0.173
+emo_00840;audio;en;I'm afraid to go out!!;fear;0.251;-0.238;0.631;0.426
+emo_00582;multimodal;en;I'm overwhelmed with sorrow;sadness;0.274;-0.344;0.767;0.153
+emo_01282;video;es;Siento mucha incertidumbre!;fear;0.415;-0.315;0.746;0.42
+emo_00980;audio;es;Siento mucha incertidumbre.;fear;0.176;-0.357;0.578;0.758
+emo_00791;text;es;Hoy me siento muy triste!;sadness;0.043;-0.211;0.326;0.092
+emo_00842;audio;es;Estoy feliz por el resultado…;joy;0.263;0.657;0.403;0.363
+emo_00483;text;en;I'm mad about the situation.;anger;0.186;-0.56;0.813;0.126
+emo_01911;text;es;Esto es realmente indignante.;anger;0.289;0.063;0.727;0.058
+emo_00622;text;es;Actualicé el archivo!!;neutral;0.068;-0.081;0.309;0.156
+emo_01503;text;en;I'm mad about the situation.;anger;0.271;-0.682;1.0;0.033
+emo_00333;text;es;¡Qué día tan lindo!;joy;0.054;0.975;0.629;0.194
+emo_00479;multimodal;en;It left me speechless.;surprise;0.371;0.766;0.624;0.179
+emo_01495;audio;es;Entendido, gracias por la información!;neutral;0.066;-0.055;0.39;0.342
+emo_00508;video;es;Nada salió como esperaba!!;sadness;0.406;-0.641;0.272;0.298
+emo_01451;text;es;¡No lo vi venir!…;surprise;0.236;0.394;0.923;0.142
+emo_02424;text;en;This is truly infuriating…;anger;0.339;-0.2;0.695;0.023
+emo_00644;text;es;Hoy me siento muy triste!!;sadness;0.018;-0.818;0.432;0.082
+emo_00481;audio;es;Me dejó boquiabierta.;surprise;0.128;0.528;0.472;0.513
+emo_01456;multimodal;en;I'm really happy about this…;joy;0.291;0.609;0.543;0.192
+emo_02395;video;es;Me invade la melancolía…;sadness;0.213;-0.448;0.135;0.658
+emo_01012;multimodal;es;Me dejó boquiabierta!!;surprise;0.391;0.78;0.626;0.128
+emo_00765;text;en;Noted, thanks for the info.;neutral;0.006;-0.087;0.418;0.017
+emo_01290;text;pt;Isso é realmente revoltante!!;anger;0.238;-0.698;0.722;0.207
+emo_01224;multimodal;es;Hoy me siento muy triste.;sadness;0.335;-0.362;0.647;0.036
+emo_01334;multimodal;es;Esto es realmente indignante.;anger;0.523;-0.875;0.61;0.05
+emo_00618;text;es;Me invade la melancolía!;sadness;0.315;-0.437;0.583;0.115
+emo_00522;text;es;No me animo a salir!;fear;0.235;-0.155;0.983;0.087
+emo_00583;text;es;¡No lo vi venir!!;surprise;0.315;0.849;0.522;0.005
+emo_01059;text;es;Me dejó boquiabierta…;surprise;0.243;0.58;0.901;0.013
+emo_01407;video;es;Nada salió como esperaba…;sadness;0.19;-0.583;0.442;0.454
+emo_00297;video;es;Esto es realmente indignante!!;anger;0.36;-0.453;0.983;0.282
+emo_02443;video;en;What a lovely day!.;joy;0.119;0.946;0.705;0.274
+emo_01062;multimodal;en;I'm overwhelmed with sorrow;sadness;0.443;-0.481;0.572;0.117
+emo_00858;text;es;Estoy feliz por el resultado;joy;0.584;0.262;0.613;0.079
+emo_01693;text;es;Me resulta repulsivo…;disgust;0.319;-0.99;0.575;0.016
+emo_00408;text;es;No puedo creer la falta de respeto!!;anger;0.137;0.039;0.679;0.266
+emo_01079;text;en;I'm afraid to go out.;fear;0.307;-0.627;0.907;0.109
+emo_01084;video;en;Nothing went as planned.;sadness;0.353;-0.577;0.318;0.058
+emo_00169;text;en;This result makes me smile…;joy;0.402;0.678;0.888;0.047
+emo_02181;text;es;Hoy me siento muy triste…;sadness;0.113;-0.47;0.666;0.009
+emo_00240;text;es;Hoy me siento muy triste…;sadness;0.6;-1.0;0.425;0.051
+emo_02306;text;es;Actualicé el archivo…;neutral;0.182;-0.044;0.494;0.11
+emo_01998;text;es;Lo revisaré más tarde;neutral;0.111;-0.196;0.592;0.088
+emo_01902;text;es;Estoy feliz por el resultado;joy;0.518;0.3;0.928;0.2
+emo_01051;video;en;I can't believe the disrespect…;anger;0.256;-0.613;0.986;0.665
+emo_01913;multimodal;en;What a lovely day!!!;joy;0.356;0.688;0.594;0.552
+emo_01868;text;es;Estoy feliz por el resultado;joy;0.407;0.075;0.275;0.409
+emo_02096;video;en;I'm afraid to go out.;fear;0.117;-0.856;0.766;0.552
+emo_00523;multimodal;en;I find it repulsive!!;disgust;0.288;-0.686;0.577;0.155
+emo_01738;text;en;This result makes me smile!!;joy;0.45;0.607;0.787;0.095
+emo_02473;multimodal;es;Lo revisaré más tarde;neutral;0.173;-0.05;0.375;0.244
+emo_01848;text;es;No puedo creer la falta de respeto.;anger;0.499;-0.419;0.8;0.166
+emo_02369;text;es;Estoy feliz por el resultado…;joy;0.252;0.726;0.954;0.051
+emo_02250;text;en;I didn't see that coming!!;surprise;0.379;0.123;0.731;0.116
+emo_01884;video;es;No puedo creer la falta de respeto!;anger;0.452;-0.436;0.643;0.063
+emo_01512;video;es;Me dejó boquiabierta!!;surprise;0.249;0.543;0.86;0.849
+emo_01460;audio;es;Nada salió como esperaba!!;sadness;0.213;-0.461;0.917;0.35
+emo_01939;text;pt;Não acredito na falta de respeito…;anger;0.201;-0.575;0.96;0.267
+emo_01724;text;en;I'm mad about the situation…;anger;0.124;0.055;0.833;0.135
+emo_02026;text;es;No puedo creer la falta de respeto.;anger;0.234;-0.449;0.602;0.098
+emo_01608;video;es;Siento mucha incertidumbre!;fear;0.622;-0.717;0.866;0.325
+emo_01978;text;es;¡No lo vi venir!;surprise;0.237;0.796;1.0;0.049
+emo_00509;multimodal;en;Nothing went as planned!;sadness;0.079;-0.239;0.681;0.179
+emo_00633;audio;pt;Estou muito feliz com isso!;joy;0.328;0.554;0.865;0.074
+emo_00916;text;es;¡Qué día tan lindo!!!;joy;0.397;0.461;0.457;0.337
+emo_00260;text;es;Actualicé el archivo!;neutral;0.048;0.102;0.411;0.045
+emo_01396;video;en;I'm feeling very sad today!!;sadness;0.15;-0.347;0.457;0.041
+emo_02296;text;es;Entendido, gracias por la información;neutral;0.199;0.132;0.432;0.07
+emo_02322;video;es;Siento mucha incertidumbre.;fear;0.376;-0.435;0.71;0.881
+emo_00803;audio;es;Me invade la melancolía!!;sadness;0.371;-0.769;0.16;0.505
+emo_01936;video;es;Esto es realmente indignante.;anger;0.28;-0.302;0.998;0.488
+emo_01197;multimodal;pt;Estou cheia de melancolia.;sadness;0.084;-0.206;0.313;0.404
+emo_01945;video;es;Tengo miedo de lo que pase!!;fear;0.13;-0.332;0.868;0.367
+emo_00757;audio;en;I feel a lot of uncertainty…;fear;0.556;-0.482;0.66;0.513
+emo_00802;text;pt;Estou muito feliz com isso!!;joy;0.125;0.675;0.685;0.055
+emo_00234;text;pt;Estou com muita raiva;anger;0.681;-0.221;0.742;0.064
+emo_01515;text;en;This is truly infuriating!;anger;0.104;-0.384;0.719;0.088
+emo_00941;text;es;Estoy furiosa con la situación.;anger;0.044;-0.44;0.666;0.384
+emo_00999;multimodal;es;Estoy furiosa con la situación!;anger;0.321;-0.578;1.0;0.159
+emo_01103;video;es;Me invade la melancolía!!;sadness;0.201;-0.608;0.548;0.52
+emo_01464;audio;es;Me invade la melancolía;sadness;0.173;-1.0;0.356;0.21
+emo_01877;audio;es;Me alegra muchísimo esta noticia!!;joy;0.169;0.846;0.627;0.378
+emo_01226;audio;pt;Tenho receio de sair!;fear;0.776;-0.89;1.0;0.361
+emo_00325;multimodal;es;Estoy feliz por el resultado!!;joy;0.15;0.847;0.749;0.219
+emo_01764;text;es;Hoy me siento muy triste!!;sadness;0.331;-0.312;0.401;0.193
+emo_01954;video;en;What a lovely day!.;joy;0.067;0.583;0.483;0.188
+emo_01378;audio;en;What a big surprise.;surprise;0.056;0.591;0.906;0.372
+emo_00101;text;en;I can't believe the disrespect!;anger;0.354;-0.368;0.775;0.14
+emo_02482;video;es;Me alegra muchísimo esta noticia!;joy;0.401;0.439;0.58;0.65
+emo_01341;text;es;Nada salió como esperaba…;sadness;0.296;-0.674;0.554;0.035
+emo_00388;text;es;Actualicé el archivo!;neutral;0.008;0.028;0.238;0.218
+emo_01955;multimodal;en;I didn't see that coming!…;surprise;0.382;0.647;0.718;0.227
+emo_00180;text;es;Entendido, gracias por la información…;neutral;0.003;0.042;0.445;0.068
+emo_01695;text;en;I'm afraid to go out…;fear;0.16;-0.54;0.731;0.15
+emo_01663;multimodal;es;Me invade la melancolía;sadness;0.695;-0.781;0.927;0.189
+emo_01305;video;es;No puedo creer la falta de respeto.;anger;0.393;-0.492;0.661;0.254
+emo_00928;audio;en;I find it repulsive.;disgust;0.586;-0.636;0.585;0.264
+emo_01431;text;pt;Eu não esperava por isso!.;surprise;0.297;0.328;0.926;0.076
+emo_02269;text;en;This is truly infuriating!;anger;0.343;-0.687;0.758;0.052
+emo_00142;text;es;¡Qué día tan lindo!.;joy;0.045;0.667;0.53;0.236
+emo_00369;text;es;Me dejó boquiabierta!!;surprise;0.324;0.544;0.823;0.178
+emo_02446;text;pt;Que coisa desagradável…;disgust;0.16;-0.844;0.424;0.09
+emo_01086;text;es;No puedo creer la falta de respeto…;anger;0.58;-0.868;0.54;0.099
+emo_00368;multimodal;en;I'm feeling very sad today!;sadness;0.208;-0.661;0.671;0.282
+emo_01675;video;en;What a lovely day!.;joy;0.026;0.71;0.609;0.301
+emo_01045;video;en;This is so disgusting;disgust;0.472;-0.343;0.192;0.166
+emo_00319;text;es;¡Qué día tan lindo!!;joy;0.298;0.778;0.676;0.098
+emo_01539;text;en;I'm mad about the situation!!;anger;0.183;-0.714;0.635;0.092
+emo_00248;multimodal;es;Entendido, gracias por la información!;neutral;0.148;-0.035;0.201;0.131
+emo_00322;video;es;Hoy me siento muy triste!!;sadness;0.241;-0.824;0.276;0.28
+emo_01834;video;en;Noted, thanks for the info!!;neutral;0.205;0.036;0.272;0.061
+emo_01840;text;es;Entendido, gracias por la información!;neutral;0.127;-0.094;0.527;0.175
+emo_01000;text;en;I'm really happy about this!!;joy;0.274;-0.023;0.618;0.318
+emo_00943;audio;es;¡Qué día tan lindo!…;joy;0.24;0.544;0.741;0.099
+emo_01773;video;es;Siento mucha incertidumbre!;fear;0.166;-0.428;0.412;0.25
+emo_00030;text;pt;Estou muito feliz com isso;joy;0.175;0.656;0.417;0.129
+emo_01300;video;es;Me invade la melancolía!;sadness;0.221;-0.397;0.26;0.574
+emo_01994;text;en;I'm really happy about this;joy;0.073;0.48;0.331;0.077
+emo_01915;text;es;Hoy me siento muy triste…;sadness;0.414;-0.255;0.536;0.047
+emo_00696;audio;es;Hoy me siento muy triste;sadness;0.476;-0.964;0.409;0.162
+emo_02471;text;es;¡No lo vi venir!…;surprise;0.234;0.46;0.843;0.011
+emo_02029;text;es;Esto es realmente indignante!;anger;0.271;-0.75;0.695;0.04
+emo_01601;text;en;I'm scared of what might happen!!;fear;0.297;-0.804;0.742;0.3
+emo_02330;text;es;Siento mucha incertidumbre.;fear;0.102;-0.853;0.553;0.022
+emo_01232;text;pt;Entendido, obrigado pela informação;neutral;0.078;0.039;0.357;0.085
+emo_02174;video;es;Qué sorpresa más grande.;surprise;0.114;1.0;0.946;0.166
+emo_01916;video;es;¡Qué día tan lindo!.;joy;0.204;0.594;0.428;0.458
+emo_01730;audio;es;Qué sorpresa más grande.;surprise;0.075;0.882;0.652;0.069
+emo_01707;audio;es;Actualicé el archivo;neutral;0.157;0.025;0.394;0.322
+emo_01704;audio;pt;Estou cheia de melancolia!;sadness;0.277;-0.225;0.307;0.133
+emo_00756;video;es;Esto es realmente indignante;anger;0.021;-0.612;0.787;0.375
+emo_01331;audio;es;¡Qué día tan lindo!;joy;0.132;0.839;0.652;0.063
+emo_00354;text;pt;Tenho medo do que pode acontecer;fear;0.559;-0.848;0.843;0.085
+emo_00209;text;es;Lo revisaré más tarde…;neutral;0.032;0.034;0.348;0.104
+emo_02145;text;en;I'll check it later!;neutral;0.117;0.043;0.387;0.149
+emo_00904;audio;es;Me invade la melancolía!!;sadness;0.375;-0.538;0.576;0.382
+emo_00953;text;en;It left me speechless…;surprise;0.68;0.64;0.624;0.09
+emo_01338;audio;es;Me alegra muchísimo esta noticia;joy;0.165;0.902;0.578;0.054
+emo_01552;audio;en;I'm afraid to go out…;fear;0.131;-0.517;0.597;0.304
+emo_01568;text;pt;Tenho receio de sair.;fear;0.277;-0.232;0.842;0.322
+emo_01944;video;es;¡Qué día tan lindo!;joy;0.147;0.409;0.267;0.707
+emo_00486;multimodal;pt;Atualizei o arquivo…;neutral;0.017;0.13;0.425;0.12
+emo_01630;text;es;Me resulta repulsivo.;disgust;0.127;-0.6;0.421;0.075
+emo_02040;text;es;Esto me da mucho asco!!;disgust;0.129;-0.367;0.499;0.267
+emo_00200;video;en;Nothing went as planned;sadness;0.277;-0.476;0.418;0.249
+emo_00230;audio;es;Siento mucha incertidumbre!;fear;0.422;-0.858;0.585;0.287
+emo_00811;multimodal;en;What a lovely day!;joy;0.199;0.229;0.51;0.472
+emo_00788;text;en;What a big surprise.;surprise;0.344;0.312;0.857;0.129
+emo_00411;text;es;Me resulta repulsivo!!;disgust;0.508;-0.929;0.492;0.244
+emo_00630;text;en;What a lovely day!!!;joy;0.305;0.082;0.403;0.04
+emo_01511;video;es;Estoy feliz por el resultado.;joy;0.158;0.084;0.541;0.48
+emo_00663;audio;es;Qué sorpresa más grande!!;surprise;0.223;0.736;0.448;0.089
+emo_02143;video;en;What a big surprise!;surprise;0.2;0.212;0.597;0.769
+emo_01919;text;es;Tengo miedo de lo que pase;fear;0.246;-0.995;0.577;0.108
+emo_02335;text;es;Nada salió como esperaba!;sadness;0.427;-0.449;0.536;0.086
+emo_01270;text;es;Tengo miedo de lo que pase.;fear;0.307;-0.626;0.817;0.121
+emo_00070;multimodal;pt;Esse resultado me alegra;joy;0.333;0.864;0.521;0.181
+emo_00444;text;en;I updated the file!;neutral;0.184;-0.026;0.227;0.097
+emo_02148;text;es;Me alegra muchísimo esta noticia.;joy;0.675;0.348;0.651;0.147
+emo_02242;text;es;Actualicé el archivo…;neutral;0.073;-0.006;0.333;0.168
+emo_01585;multimodal;es;Me resulta repulsivo!;disgust;0.185;-0.321;0.707;0.103
+emo_00232;audio;es;Esto es realmente indignante.;anger;0.188;-0.669;0.862;0.175
+emo_00441;text;es;No puedo creer la falta de respeto.;anger;0.121;-0.777;0.758;0.023
+emo_01628;audio;pt;Acho repulsivo!!;disgust;0.42;-0.728;0.376;0.275
+emo_01323;video;en;I feel a lot of uncertainty;fear;0.182;-0.428;0.722;0.35
+emo_01279;text;en;It left me speechless!;surprise;0.115;0.793;0.604;0.01
+emo_00818;text;es;Siento mucha incertidumbre.;fear;0.209;-0.306;0.793;0.026
+emo_00600;text;es;Qué desagradable fue eso…;disgust;0.251;-0.292;0.665;0.175
+emo_01057;video;es;Esto es realmente indignante!!;anger;0.092;-0.146;0.433;0.177
+emo_00415;audio;es;Estoy feliz por el resultado.;joy;0.229;0.607;0.762;0.395
+emo_00680;video;en;I'm really happy about this!!;joy;0.539;0.633;0.571;0.319
+emo_01519;text;es;Entendido, gracias por la información!!;neutral;0.14;-0.17;0.224;0.139
+emo_01117;text;es;Qué desagradable fue eso;disgust;0.181;-0.839;0.43;0.213
+emo_00280;video;es;Hoy me siento muy triste!;sadness;0.076;-0.315;0.671;0.098
+emo_01386;text;pt;Sinto muita incerteza.;fear;0.158;-0.549;0.614;0.113
+emo_00409;multimodal;es;Nada salió como esperaba…;sadness;0.311;-0.36;0.381;0.129
+emo_01092;audio;es;Me dejó boquiabierta…;surprise;0.193;0.702;0.649;0.507
+emo_02283;text;es;Estoy feliz por el resultado.;joy;0.056;0.464;0.791;0.304
+emo_01217;text;es;¡Qué día tan lindo!!!;joy;0.518;0.818;0.721;0.116
+emo_02079;multimodal;pt;Tenho receio de sair!;fear;0.235;-0.112;0.844;0.209
+emo_00499;multimodal;es;No me animo a salir;fear;0.29;-0.688;0.829;0.089
+emo_01709;audio;es;Esto me da mucho asco!;disgust;0.029;-0.103;0.172;0.031
+emo_02027;video;en;This result makes me smile…;joy;0.109;0.617;0.379;0.449
+emo_00790;multimodal;es;¡Qué día tan lindo!!!;joy;0.534;0.582;0.342;0.32
+emo_01071;text;es;Lo revisaré más tarde.;neutral;0.257;0.078;0.485;0.019
+emo_02266;audio;pt;Estou muito feliz com isso;joy;0.22;0.467;0.57;0.327
+emo_00436;video;es;¡No lo vi venir!!;surprise;0.511;0.328;0.561;0.652
+emo_02044;text;es;¡Qué día tan lindo!…;joy;0.036;0.753;0.632;0.174
+emo_01880;audio;es;Me invade la melancolía…;sadness;0.522;-0.915;0.498;0.118
+emo_00783;text;en;I'm afraid to go out;fear;0.364;-0.532;0.774;0.088
+emo_01477;video;es;Esto es realmente indignante;anger;0.51;-0.459;0.497;0.68
+emo_01832;audio;es;Estoy feliz por el resultado.;joy;0.326;1.0;0.306;0.139
+emo_01837;text;es;Hoy me siento muy triste!;sadness;0.12;-0.351;0.168;0.051
+emo_00150;text;es;Me alegra muchísimo esta noticia.;joy;0.29;0.168;0.655;0.184
+emo_01195;text;es;Me resulta repulsivo;disgust;0.045;-0.753;0.255;0.079
+emo_02452;multimodal;es;No puedo creer la falta de respeto.;anger;0.351;-0.978;0.71;0.157
+emo_01242;video;en;I'm really happy about this…;joy;0.377;0.615;0.656;0.159
+emo_01056;text;en;This is truly infuriating.;anger;0.479;-0.863;0.928;0.067
+emo_01770;text;pt;Hoje estou muito triste…;sadness;0.16;-0.523;0.324;0.027
+emo_01690;video;en;What a lovely day!;joy;0.527;0.24;0.623;0.739
+emo_02094;audio;es;Me alegra muchísimo esta noticia!;joy;0.436;0.497;0.435;0.173
+emo_02193;audio;es;No puedo creer la falta de respeto!;anger;0.264;-0.367;1.0;0.45
+emo_01930;text;en;I feel a lot of uncertainty…;fear;0.265;-0.573;0.546;0.041
+emo_00164;audio;en;I can't believe the disrespect.;anger;0.124;-0.384;0.879;0.748
+emo_00439;video;pt;Estou muito feliz com isso;joy;0.286;0.401;0.414;0.293
+emo_01026;text;es;Nada salió como esperaba!!;sadness;0.35;-0.608;0.619;0.135
+emo_01383;multimodal;pt;Que dia lindo!…;joy;0.469;0.283;0.886;0.177
+emo_01979;video;es;¡No lo vi venir!.;surprise;0.57;0.273;1.0;0.39
+emo_00830;text;en;I'm afraid to go out…;fear;0.073;-0.078;1.0;0.09
+emo_00655;text;es;Estoy feliz por el resultado…;joy;0.559;0.473;0.755;0.067
+emo_00529;text;en;This is truly infuriating;anger;0.5;-0.946;0.703;0.208
+emo_01134;text;es;¡Qué día tan lindo!;joy;0.273;0.8;0.636;0.03
+emo_00050;text;es;No puedo creer la falta de respeto!;anger;0.3;-0.493;0.885;0.293
+emo_00068;video;es;Me invade la melancolía!!;sadness;0.25;-0.544;0.398;0.207
+emo_02017;text;es;Me invade la melancolía…;sadness;0.315;-0.217;0.666;0.078
+emo_01371;multimodal;es;Esto me da mucho asco!;disgust;0.173;-1.0;0.368;0.022
+emo_02271;text;es;Hoy me siento muy triste;sadness;0.306;-0.644;0.436;0.012
+emo_00049;audio;es;Hoy me siento muy triste.;sadness;0.186;-0.446;0.523;0.519
+emo_01335;multimodal;es;Me invade la melancolía!!;sadness;0.184;-0.523;0.69;0.195
+emo_01682;multimodal;en;I'm overwhelmed with sorrow!;sadness;0.273;-0.125;0.446;0.22
+emo_00839;audio;es;Siento mucha incertidumbre…;fear;0.385;-0.255;0.902;0.268
+emo_02163;text;es;Tengo miedo de lo que pase.;fear;0.349;-0.485;0.733;0.023
+emo_00125;text;es;Lo revisaré más tarde!!;neutral;0.014;0.121;0.472;0.236
+emo_00611;text;en;This result makes me smile!;joy;0.092;-0.114;0.842;0.168
+emo_01861;video;es;Me alegra muchísimo esta noticia!!;joy;0.251;1.0;0.635;0.543
+emo_02333;audio;en;Noted, thanks for the info;neutral;0.078;0.199;0.354;0.366
+emo_01513;multimodal;en;What a big surprise!;surprise;0.234;0.428;0.452;0.077
+emo_00742;text;es;Siento mucha incertidumbre;fear;0.283;-0.561;0.693;0.195
+emo_00026;video;es;Siento mucha incertidumbre;fear;0.231;-0.522;0.869;0.466
+emo_02389;video;es;Nada salió como esperaba;sadness;0.478;-0.42;0.454;0.382
+emo_01753;text;es;Me invade la melancolía;sadness;0.303;-0.506;0.365;0.124
+emo_01534;text;pt;Estou muito feliz com isso.;joy;0.209;0.544;0.602;0.025
+emo_01816;multimodal;es;Me alegra muchísimo esta noticia!;joy;0.165;0.781;0.55;0.328
+emo_01617;multimodal;pt;Esse resultado me alegra.;joy;0.152;0.719;0.681;0.243
+emo_01455;text;es;Entendido, gracias por la información.;neutral;0.329;0.008;0.42;0.01
+emo_00566;audio;es;¡Qué día tan lindo!;joy;0.197;0.815;0.655;0.339
+emo_00846;text;en;Nothing went as planned!;sadness;0.062;-0.543;0.489;0.147
+emo_02490;text;en;I didn't see that coming!;surprise;0.11;0.839;0.884;0.047
+emo_01457;audio;pt;Tenho receio de sair!;fear;0.169;-0.284;0.724;0.591
+emo_00362;audio;es;Nada salió como esperaba!;sadness;0.212;0.322;0.515;0.121
+emo_01566;text;es;Hoy me siento muy triste…;sadness;0.184;-0.636;0.183;0.127
+emo_02499;multimodal;en;What a lovely day!!!;joy;0.267;0.298;0.587;0.283
+emo_02415;audio;es;Estoy furiosa con la situación.;anger;0.232;-0.717;0.861;0.595
+emo_01835;video;es;Lo revisaré más tarde…;neutral;0.148;0.089;0.424;0.516
+emo_01785;audio;es;Me dejó boquiabierta;surprise;0.358;0.839;0.776;0.213
+emo_00431;text;es;Siento mucha incertidumbre…;fear;0.518;-0.307;0.833;0.033
+emo_02310;text;en;This result makes me smile…;joy;0.584;0.24;0.851;0.024
+emo_00638;text;en;It left me speechless!;surprise;0.231;0.401;0.597;0.11
+emo_02188;video;es;Nada salió como esperaba.;sadness;0.078;-0.485;0.526;0.295
+emo_00652;audio;es;Me resulta repulsivo!;disgust;0.201;-0.702;0.445;0.577
+emo_00241;multimodal;es;Lo revisaré más tarde;neutral;0.258;-0.185;0.35;0.168
+emo_00694;text;es;Tengo miedo de lo que pase.;fear;0.186;-0.882;0.766;0.125
+emo_00071;video;es;No me animo a salir;fear;0.214;-0.379;0.765;0.066
+emo_02233;multimodal;en;I'm really happy about this!;joy;0.496;0.764;0.587;0.247
+emo_00651;text;en;It left me speechless!!;surprise;0.402;0.487;0.8;0.025
+emo_02019;text;es;Nada salió como esperaba!;sadness;0.138;-0.48;0.623;0.177
+emo_00074;video;es;Me alegra muchísimo esta noticia!;joy;0.341;0.648;0.565;0.633
+emo_01164;video;es;Me invade la melancolía…;sadness;0.132;-0.736;0.488;0.464
+emo_00351;audio;en;What a big surprise;surprise;0.269;0.742;1.0;0.361
+emo_02290;text;es;Me dejó boquiabierta…;surprise;0.207;0.753;0.466;0.026
+emo_02169;audio;en;Nothing went as planned…;sadness;0.357;-0.358;0.332;0.066
+emo_01099;video;es;Estoy feliz por el resultado;joy;0.118;0.685;0.596;0.334
+emo_01447;audio;en;I'll check it later;neutral;0.008;-0.092;0.302;0.228
+emo_02329;audio;es;Estoy feliz por el resultado;joy;0.516;0.649;0.623;0.168
+emo_00077;video;pt;Tenho receio de sair!;fear;0.297;-0.584;0.779;0.378
+emo_00433;audio;es;Qué desagradable fue eso;disgust;0.103;-0.81;0.0;0.144
+emo_02350;text;es;Entendido, gracias por la información.;neutral;0.131;-0.037;0.169;0.084
+emo_01293;audio;es;Lo revisaré más tarde!!;neutral;0.146;0.114;0.366;0.637
+emo_00158;video;en;I didn't see that coming!;surprise;0.236;0.83;0.89;0.316
+emo_01799;text;es;Me alegra muchísimo esta noticia…;joy;0.31;0.733;0.591;0.278
+emo_01406;text;es;Lo revisaré más tarde!!;neutral;0.158;0.014;0.261;0.215
+emo_02051;text;pt;Vou verificar depois!;neutral;0.088;0.065;0.545;0.085
+emo_00136;text;en;I'm feeling very sad today!!;sadness;0.361;-1.0;0.337;0.033
+emo_02138;video;en;I'm afraid to go out…;fear;0.156;-0.029;0.695;0.047
+emo_01929;audio;es;Esto me da mucho asco!!;disgust;0.249;-0.564;0.346;0.669
+emo_01691;text;en;What a big surprise;surprise;0.442;0.79;0.797;0.611
+emo_00868;text;es;Me invade la melancolía!!;sadness;0.443;-0.874;0.441;0.015
+emo_01950;text;en;What a lovely day!!!;joy;0.487;0.81;0.656;0.051
+emo_00052;video;es;Qué sorpresa más grande!!;surprise;0.347;0.333;0.773;0.621
+emo_01901;audio;es;Hoy me siento muy triste…;sadness;0.107;-0.35;0.836;0.032
+emo_00679;multimodal;en;I find it repulsive!;disgust;0.509;-0.288;0.736;0.083
+emo_01504;text;es;Estoy feliz por el resultado…;joy;0.065;0.409;0.686;0.07
+emo_00290;audio;pt;Fiquei sem palavras;surprise;0.59;0.55;0.873;0.265
+emo_02248;video;es;Lo revisaré más tarde;neutral;0.095;0.007;0.349;0.437
+emo_01421;text;pt;Vou verificar depois.;neutral;0.002;0.17;0.339;0.137
+emo_01603;text;es;Nada salió como esperaba;sadness;0.361;-0.461;0.438;0.019
+emo_00533;multimodal;en;This is so disgusting…;disgust;0.033;-0.202;0.341;0.18
+emo_00480;audio;pt;Nada saiu como eu esperava;sadness;0.432;-0.646;0.626;0.34
+emo_01404;video;es;Lo revisaré más tarde.;neutral;0.209;-0.004;0.503;0.156
+emo_01933;audio;es;Estoy furiosa con la situación;anger;0.207;-0.341;0.647;0.242
+emo_00292;text;pt;Estou muito feliz com isso.;joy;0.411;0.767;0.482;0.099
+emo_01722;text;en;This result makes me smile!;joy;0.181;0.293;0.453;0.066
+emo_01069;text;en;What a lovely day!!!;joy;0.243;0.604;0.705;0.024
+emo_01024;multimodal;es;Me alegra muchísimo esta noticia.;joy;0.354;0.406;0.456;0.126
+emo_02180;audio;en;I'm mad about the situation;anger;0.621;-0.755;0.468;0.18
+emo_02228;audio;en;I'm really happy about this…;joy;0.528;0.625;0.281;0.466
+emo_00706;multimodal;en;Nothing went as planned!!;sadness;0.104;-0.864;0.636;0.072
+emo_02035;audio;es;Estoy furiosa con la situación;anger;0.382;-0.441;0.864;0.104
+emo_00407;text;pt;Entendido, obrigado pela informação.;neutral;0.136;0.001;0.144;0.185
+emo_02100;text;es;Actualicé el archivo!!;neutral;0.156;-0.121;0.314;0.238
+emo_02024;text;es;¡No lo vi venir!.;surprise;0.552;0.617;0.741;0.08
+emo_02409;multimodal;en;This result makes me smile.;joy;0.335;0.465;0.475;0.055
+emo_00979;text;es;Siento mucha incertidumbre…;fear;0.1;-0.442;0.772;0.025
+emo_01746;text;pt;Entendido, obrigado pela informação!;neutral;0.296;-0.097;0.254;0.231
+emo_01881;audio;es;¡No lo vi venir!.;surprise;0.247;0.361;0.631;0.379
+emo_00343;text;pt;Estou muito feliz com isso!!;joy;0.516;0.598;0.706;0.155
+emo_01991;video;es;Entendido, gracias por la información!!;neutral;0.006;0.243;0.01;0.151
+emo_02477;text;es;Me resulta repulsivo!;disgust;0.122;-0.114;0.513;0.099
+emo_00835;text;en;I didn't see that coming!.;surprise;0.103;0.446;0.895;0.206
+emo_01453;video;pt;Isso é realmente revoltante;anger;0.486;-0.543;0.739;0.353
+emo_00300;text;es;¡Qué día tan lindo!!!;joy;0.106;0.319;0.57;0.032
+emo_01989;text;en;This result makes me smile…;joy;0.693;0.281;0.914;0.114
+emo_02294;audio;es;No puedo creer la falta de respeto…;anger;0.4;-0.352;0.856;0.122
+emo_00496;text;en;I'm overwhelmed with sorrow!;sadness;0.124;-0.555;0.491;0.042
+emo_00813;text;en;What a big surprise…;surprise;0.048;0.485;0.653;0.043
+emo_00930;text;es;Entendido, gracias por la información!!;neutral;0.121;0.181;0.378;0.136
+emo_01058;text;es;Esto es realmente indignante!;anger;0.303;-1.0;0.712;0.19
+emo_01638;text;es;No me animo a salir!!;fear;0.385;-0.795;0.872;0.059
+emo_02456;text;en;I updated the file;neutral;0.019;-0.009;0.307;0.015
+emo_00221;audio;en;I'm feeling very sad today!!;sadness;0.378;-0.437;0.4;0.141
+emo_02487;text;en;I can't believe the disrespect…;anger;0.582;-0.771;0.801;0.028
+emo_01660;text;es;Nada salió como esperaba!;sadness;0.528;-0.321;0.379;0.027
+emo_00528;text;en;What a lovely day!!!;joy;0.47;0.569;0.519;0.238
+emo_01487;text;es;Entendido, gracias por la información…;neutral;0.026;0.078;0.375;0.147
+emo_02376;text;en;This result makes me smile;joy;0.135;0.436;0.45;0.041
+emo_01610;audio;es;Nada salió como esperaba!!;sadness;0.328;-0.587;0.548;0.071
+emo_00597;audio;pt;Hoje estou muito triste…;sadness;0.307;-0.757;0.51;0.106
+emo_00085;text;es;Estoy feliz por el resultado;joy;0.047;0.545;0.792;0.047
+emo_02214;multimodal;en;I'm mad about the situation!;anger;0.14;-0.975;1.0;0.079
+emo_02056;audio;es;Estoy feliz por el resultado;joy;0.173;0.464;0.826;0.056
+emo_01962;text;es;Esto es realmente indignante!!;anger;0.282;-0.833;0.721;0.084
+emo_01865;multimodal;es;Tengo miedo de lo que pase…;fear;0.379;-0.475;0.967;0.082
+emo_02327;video;en;I'm really happy about this;joy;0.562;0.805;0.614;0.367
+emo_00462;audio;es;Me invade la melancolía!!;sadness;0.418;-0.592;0.888;0.283
+emo_00110;text;es;Entendido, gracias por la información;neutral;0.053;-0.084;0.411;0.019
+emo_01963;video;pt;Entendido, obrigado pela informação…;neutral;0.044;-0.063;0.565;0.094
+emo_00355;text;es;No me animo a salir;fear;0.27;-0.152;0.952;0.039
+emo_00267;audio;es;Me invade la melancolía;sadness;0.417;-0.501;0.3;0.203
+emo_01546;text;es;Me alegra muchísimo esta noticia.;joy;0.307;0.736;0.497;0.011
+emo_00531;video;es;Tengo miedo de lo que pase.;fear;0.675;-0.527;0.979;0.245
+emo_02447;text;en;I feel a lot of uncertainty…;fear;0.344;-0.441;0.768;0.303
+emo_00291;text;en;I'm feeling very sad today!!;sadness;0.526;-0.823;0.349;0.298
+emo_00606;text;es;No me animo a salir…;fear;0.11;-0.162;0.776;0.058
+emo_01561;text;es;Nada salió como esperaba!!;sadness;0.088;-0.615;0.233;0.091
+emo_00417;text;en;Nothing went as planned!!;sadness;0.126;-0.606;0.591;0.014
+emo_00473;text;en;What a lovely day!!;joy;0.165;0.557;0.331;0.001
+emo_00932;video;pt;Nada saiu como eu esperava;sadness;0.412;-0.484;0.528;0.367
+emo_02280;text;es;Siento mucha incertidumbre…;fear;0.103;-0.735;0.858;0.074
+emo_02420;text;es;Qué desagradable fue eso.;disgust;0.51;-0.232;0.718;0.032
+emo_00809;text;es;Tengo miedo de lo que pase!!;fear;0.522;-1.0;0.628;0.009
+emo_00799;audio;es;Entendido, gracias por la información.;neutral;0.089;-0.182;0.306;0.335
+emo_02492;text;es;No puedo creer la falta de respeto…;anger;0.13;-0.637;0.641;0.025
+emo_00931;text;es;¡Qué día tan lindo!;joy;0.126;0.323;0.509;0.045
+emo_00279;video;es;Lo revisaré más tarde;neutral;0.2;0.08;0.184;0.416
+emo_01518;video;en;I didn't see that coming!;surprise;0.115;0.544;0.719;0.418
+emo_00884;text;es;Lo revisaré más tarde!;neutral;0.2;0.21;0.215;0.095
+emo_01015;video;en;This is truly infuriating!;anger;0.159;-0.813;0.903;0.224
+emo_00019;text;en;I feel a lot of uncertainty;fear;0.436;-0.714;0.767;0.076
+emo_01235;audio;es;Hoy me siento muy triste.;sadness;0.567;-0.636;0.302;0.161
+emo_02402;text;es;Esto me da mucho asco.;disgust;0.089;-0.429;0.133;0.054
+emo_01973;text;es;Estoy feliz por el resultado.;joy;0.237;0.395;0.669;0.062
+emo_01533;video;es;Actualicé el archivo!!;neutral;0.029;-0.061;0.259;0.362
+emo_01903;video;es;¡Qué día tan lindo!.;joy;0.166;0.611;0.668;0.33
+emo_02134;audio;en;This result makes me smile…;joy;0.184;0.825;0.71;0.553
+emo_01502;text;en;This result makes me smile!!;joy;0.144;0.886;0.64;0.216
+emo_01565;video;en;This result makes me smile…;joy;0.194;0.795;0.255;0.576
+emo_00220;video;es;Me alegra muchísimo esta noticia.;joy;0.211;0.579;0.737;0.541
+emo_00619;video;es;Tengo miedo de lo que pase!!;fear;0.033;-0.719;0.75;0.573
+emo_01248;text;es;¡No lo vi venir!!;surprise;0.04;0.308;0.831;0.134
+emo_00304;audio;pt;Atualizei o arquivo!!;neutral;0.005;-0.146;0.274;0.108
+emo_01739;text;en;I'm feeling very sad today;sadness;0.476;-0.386;0.328;0.056
+emo_02377;text;en;I'm scared of what might happen.;fear;0.407;-0.817;0.479;0.049
+emo_02009;text;es;Nada salió como esperaba!;sadness;0.582;-0.803;0.557;0.021
+emo_02065;text;es;¡Qué día tan lindo!…;joy;0.228;0.487;0.588;0.061
+emo_01296;text;en;I updated the file.;neutral;0.025;-0.192;0.667;0.209
+emo_02202;text;es;Estoy feliz por el resultado!;joy;0.023;0.638;0.67;0.035
+emo_00880;text;en;I can't believe the disrespect…;anger;0.271;-0.664;0.962;0.124
+emo_02159;text;es;Nada salió como esperaba…;sadness;0.345;-0.403;0.263;0.079
+emo_01006;audio;en;I updated the file.;neutral;0.128;0.002;0.294;0.437
+emo_01034;text;es;Nada salió como esperaba!;sadness;0.321;-1.0;0.185;0.163
+emo_01506;text;es;¡No lo vi venir!…;surprise;0.59;0.41;0.598;0.14
+emo_01054;video;es;Estoy furiosa con la situación…;anger;0.12;-0.476;0.659;0.139
+emo_01870;video;es;Lo revisaré más tarde!;neutral;0.069;-0.038;0.304;0.455
+emo_01101;text;es;Nada salió como esperaba!;sadness;0.171;-0.68;0.295;0.259
+emo_00193;multimodal;es;¡No lo vi venir!!;surprise;0.214;0.441;0.676;0.537
+emo_00175;audio;en;I'm mad about the situation!;anger;0.217;-0.367;0.722;0.394
+emo_00766;audio;es;Qué sorpresa más grande!;surprise;0.114;0.558;0.788;0.049
+emo_01379;text;es;Entendido, gracias por la información!;neutral;0.006;-0.013;0.32;0.066
+emo_01567;audio;es;Esto me da mucho asco!!;disgust;0.195;0.184;0.295;0.573
+emo_01905;video;pt;Nada saiu como eu esperava!;sadness;0.446;-0.701;0.535;0.068
+emo_00701;audio;es;Hoy me siento muy triste.;sadness;0.083;-0.799;0.679;0.39
+emo_00129;text;es;Me invade la melancolía!;sadness;0.395;-0.55;0.231;0.028
+emo_00341;text;es;Me dejó boquiabierta;surprise;0.049;0.442;0.621;0.115
+emo_02128;text;es;Hoy me siento muy triste;sadness;0.286;-0.342;0.416;0.034
+emo_00648;audio;en;It left me speechless;surprise;0.407;0.327;0.852;0.473
+emo_01287;text;es;Actualicé el archivo!;neutral;0.147;0.016;0.251;0.009
+emo_00308;text;es;No puedo creer la falta de respeto.;anger;0.087;-0.826;1.0;0.097
+emo_00384;video;es;Estoy feliz por el resultado!!;joy;0.316;0.845;0.655;0.16
+emo_01273;video;es;¡Qué día tan lindo!!!;joy;0.236;0.678;0.236;0.05
+emo_02315;multimodal;en;What a lovely day!…;joy;0.453;0.498;0.472;0.07
+emo_01264;text;es;Actualicé el archivo.;neutral;0.213;-0.064;0.397;0.347
+emo_00178;text;es;Estoy feliz por el resultado;joy;0.407;0.731;0.318;0.09
+emo_00427;text;en;I updated the file…;neutral;0.068;-0.147;0.338;0.055
+emo_00787;audio;es;Nada salió como esperaba!!;sadness;0.084;-0.169;0.601;0.197
+emo_01747;text;es;Qué desagradable fue eso;disgust;0.257;-0.247;0.626;0.087
+emo_01100;text;en;I'll check it later…;neutral;0.147;-0.077;0.461;0.032
+emo_02390;audio;en;I'm mad about the situation!!;anger;0.204;-0.292;0.919;0.122
+emo_00185;text;es;Qué sorpresa más grande…;surprise;0.14;0.662;0.589;0.016
+emo_01592;multimodal;es;Hoy me siento muy triste…;sadness;0.18;-0.456;0.244;0.075
+emo_01990;video;es;Me alegra muchísimo esta noticia…;joy;0.315;0.727;0.438;0.475
+emo_02496;text;en;What a lovely day!.;joy;0.18;0.746;0.622;0.046
+emo_02286;text;es;Esto es realmente indignante!!;anger;0.333;-0.277;0.937;0.14
+emo_01304;audio;pt;Eu não esperava por isso!…;surprise;0.093;0.828;0.84;0.376
+emo_00962;audio;es;Lo revisaré más tarde.;neutral;0.034;-0.015;0.387;0.394
+emo_01640;multimodal;es;No puedo creer la falta de respeto!!;anger;0.136;-1.0;0.921;0.261
+emo_00490;video;en;I updated the file!!;neutral;0.004;-0.147;0.401;0.011
+emo_00762;text;es;Actualicé el archivo…;neutral;0.1;-0.093;0.457;0.026
+emo_00810;text;es;No puedo creer la falta de respeto;anger;0.052;-0.496;1.0;0.225
+emo_02278;audio;es;Me alegra muchísimo esta noticia;joy;0.276;0.315;0.087;0.212
+emo_01430;video;es;No me animo a salir!;fear;0.816;-0.703;0.662;0.076
+emo_01658;text;en;I'm overwhelmed with sorrow.;sadness;0.564;-1.0;0.78;0.029
+emo_01526;text;en;I updated the file!;neutral;0.158;0.13;0.509;0.122
+emo_02087;text;es;Qué desagradable fue eso.;disgust;0.117;-0.356;0.543;0.21
+emo_00119;video;en;It left me speechless!!;surprise;0.049;0.873;1.0;0.151
+emo_01554;video;es;¡Qué día tan lindo!…;joy;0.4;0.677;0.23;0.841
+emo_00282;text;en;This is truly infuriating;anger;0.163;-0.69;0.708;0.191
+emo_02186;multimodal;es;Actualicé el archivo;neutral;0.067;0.177;0.439;0.213
+emo_02465;audio;es;Hoy me siento muy triste;sadness;0.273;-0.028;0.269;0.072
+emo_01836;audio;es;Estoy feliz por el resultado!;joy;0.292;0.445;0.615;0.096
+emo_00650;text;es;No me animo a salir!;fear;0.288;-0.505;0.698;0.018
+emo_00728;video;es;Me alegra muchísimo esta noticia;joy;0.151;1.0;0.472;0.351
+emo_00367;multimodal;es;Tengo miedo de lo que pase…;fear;0.097;-0.764;0.749;0.073
+emo_01352;audio;es;Estoy furiosa con la situación…;anger;0.256;-0.546;0.53;0.146
+emo_00556;text;pt;Acho repulsivo…;disgust;0.262;-0.936;0.473;0.042
+emo_01411;text;es;¡Qué día tan lindo!!!;joy;0.571;0.841;0.413;0.046
+emo_02281;text;es;No me animo a salir…;fear;0.749;-0.662;0.664;0.023
+emo_01914;text;en;What a lovely day!!!;joy;0.325;0.565;0.805;0.02
+emo_00204;video;es;Me resulta repulsivo!!;disgust;0.145;-0.293;0.869;0.442
+emo_02114;video;es;Me alegra muchísimo esta noticia.;joy;0.187;0.926;0.815;0.092
+emo_00121;video;en;Nothing went as planned.;sadness;0.173;-0.475;0.168;0.173
+emo_00284;text;en;I'll check it later…;neutral;0.325;-0.085;0.393;0.05
+emo_00576;multimodal;en;This result makes me smile!!;joy;0.82;0.687;0.96;0.129
+emo_01302;multimodal;pt;Isso é realmente revoltante;anger;0.087;-0.543;0.856;0.384
+emo_02414;text;es;¡No lo vi venir!.;surprise;0.239;0.466;0.768;0.102
+emo_00276;audio;es;Me invade la melancolía;sadness;0.213;-0.344;0.514;0.141
+emo_00966;text;en;Noted, thanks for the info…;neutral;0.067;0.085;0.172;0.194
+emo_01548;audio;es;Estoy furiosa con la situación!;anger;0.382;-0.901;0.51;0.054
+emo_00361;text;en;I'm afraid to go out.;fear;0.555;-0.125;0.801;0.149
+emo_01128;text;en;Nothing went as planned!!;sadness;0.475;-0.596;0.753;0.097
+emo_00768;video;es;Me alegra muchísimo esta noticia.;joy;0.136;0.68;1.0;0.467
+emo_02004;text;es;Me dejó boquiabierta.;surprise;0.055;0.6;0.846;0.001
+emo_01727;audio;es;Me invade la melancolía!;sadness;0.578;-0.631;0.166;0.479
+emo_01889;video;es;Me alegra muchísimo esta noticia.;joy;0.154;0.452;0.495;0.223
+emo_00287;text;pt;Entendido, obrigado pela informação!!;neutral;0.051;0.061;0.444;0.173
+emo_02103;text;pt;Entendido, obrigado pela informação!!;neutral;0.055;0.011;0.464;0.088
+emo_01095;text;es;Me alegra muchísimo esta noticia;joy;0.596;0.785;0.783;0.178
+emo_00889;text;es;Qué sorpresa más grande!;surprise;0.204;1.0;0.553;0.359
+emo_00424;text;es;Estoy furiosa con la situación.;anger;0.271;-0.749;0.875;0.07
+emo_01809;text;en;I'm feeling very sad today;sadness;0.142;-0.436;0.303;0.203
+emo_02348;text;es;Estoy furiosa con la situación!!;anger;0.385;-0.563;0.821;0.197
+emo_01588;text;en;This result makes me smile!!;joy;0.472;0.965;0.707;0.169
+emo_00841;text;en;I can't believe the disrespect…;anger;0.098;-0.875;0.867;0.188
+emo_00066;audio;es;Estoy feliz por el resultado;joy;0.453;0.534;0.497;0.213
+emo_01646;video;en;I can't believe the disrespect…;anger;0.03;-0.679;0.87;0.057
+emo_01711;text;es;Estoy feliz por el resultado.;joy;0.46;0.751;0.617;0.043
+emo_01458;audio;es;Estoy furiosa con la situación!;anger;0.295;-0.176;0.552;0.156
+emo_01560;multimodal;pt;Atualizei o arquivo.;neutral;0.068;-0.115;0.443;0.174
+emo_00231;video;en;This is so disgusting.;disgust;0.29;-0.311;0.432;0.573
+emo_01576;text;es;Qué desagradable fue eso;disgust;0.055;-0.551;0.287;0.009
+emo_01570;text;en;I can't believe the disrespect;anger;0.089;-0.265;0.898;0.079
+emo_01186;multimodal;es;Me dejó boquiabierta.;surprise;0.238;0.808;0.794;0.062
+emo_00890;text;en;This is truly infuriating…;anger;0.445;-0.559;0.604;0.01
+emo_01400;video;en;It left me speechless;surprise;0.29;0.289;0.618;0.428
+emo_00730;text;es;Actualicé el archivo.;neutral;0.053;0.096;0.449;0.094
+emo_00737;text;es;Siento mucha incertidumbre!;fear;0.674;-0.412;0.507;0.088
+emo_01074;text;pt;Estou com muita raiva…;anger;0.445;-0.255;0.618;0.031
+emo_00375;text;en;This is truly infuriating…;anger;0.153;-0.641;0.742;0.089
+emo_00760;video;en;I'm feeling very sad today!!;sadness;0.021;-0.7;0.368;0.357
+emo_02251;text;es;Qué sorpresa más grande…;surprise;0.156;0.691;0.675;0.021
+emo_01668;multimodal;es;Me dejó boquiabierta!!;surprise;0.038;0.45;0.556;0.253
+emo_00298;text;en;I'm afraid to go out…;fear;0.034;-0.302;0.54;0.029
+emo_00599;text;es;Me resulta repulsivo.;disgust;0.151;-0.309;0.231;0.001
+emo_01972;video;pt;Tenho medo do que pode acontecer!;fear;0.069;-0.315;0.694;0.288
+emo_00100;text;es;Estoy feliz por el resultado.;joy;0.431;0.264;0.786;0.066
+emo_01055;multimodal;es;¡No lo vi venir!;surprise;0.464;0.533;0.754;0.098
+emo_01780;video;es;Me alegra muchísimo esta noticia…;joy;0.092;0.712;0.51;0.221
+emo_01238;text;en;I find it repulsive!!;disgust;0.397;-0.208;0.711;0.068
+emo_00530;video;en;I'm overwhelmed with sorrow…;sadness;0.151;-0.987;0.604;0.387
+emo_01934;audio;pt;Estou muito feliz com isso;joy;0.241;0.518;0.828;0.55
+emo_01613;audio;es;Me invade la melancolía;sadness;0.285;-0.319;0.357;0.177
+emo_01209;text;es;Estoy furiosa con la situación!;anger;0.14;-0.581;0.735;0.048
+emo_00637;audio;en;I feel a lot of uncertainty…;fear;0.109;-0.966;0.732;0.225
+emo_02197;text;es;¡Qué día tan lindo!!;joy;0.442;0.911;0.601;0.285
+emo_00186;audio;es;Actualicé el archivo!;neutral;0.295;0.117;0.63;0.169
+emo_01997;multimodal;es;Esto me da mucho asco…;disgust;0.163;-0.669;0.555;0.126
+emo_00945;text;pt;Entendido, obrigado pela informação!;neutral;0.018;-0.146;0.304;0.013
+emo_01805;text;en;I'm mad about the situation;anger;0.363;-0.551;0.79;0.027
+emo_01657;audio;es;Me invade la melancolía…;sadness;0.091;-0.174;0.614;0.425
+emo_01779;text;es;Entendido, gracias por la información.;neutral;0.208;0.132;0.261;0.126
+emo_00512;text;es;Lo revisaré más tarde!!;neutral;0.357;-0.087;0.323;0.177
+emo_00801;video;es;Nada salió como esperaba;sadness;0.584;-0.676;0.763;0.101
+emo_01135;audio;es;Me alegra muchísimo esta noticia!;joy;0.358;0.474;0.761;0.277
+emo_01395;text;en;I updated the file…;neutral;0.335;-0.044;0.24;0.239
+emo_02406;audio;es;Estoy feliz por el resultado!;joy;0.509;0.394;0.431;0.371
+emo_00608;text;es;Lo revisaré más tarde!;neutral;0.024;0.013;0.168;0.238
+emo_01208;text;es;Nada salió como esperaba.;sadness;0.203;-0.594;0.452;0.181
+emo_00152;text;es;Me alegra muchísimo esta noticia…;joy;0.187;0.466;0.587;0.006
+emo_01558;text;es;¡Qué día tan lindo!!;joy;0.285;0.689;0.511;0.13
+emo_00857;text;en;What a lovely day!…;joy;0.208;0.693;0.658;0.282
+emo_01136;text;es;¡Qué día tan lindo!…;joy;0.32;0.514;0.593;0.11
+emo_00875;text;en;This is truly infuriating!;anger;0.315;-0.502;0.495;0.103
+emo_02276;audio;en;I updated the file…;neutral;0.163;-0.008;0.522;0.216
+emo_00024;text;es;Me resulta repulsivo!!;disgust;0.593;-0.858;0.888;0.016
+emo_00159;text;es;No puedo creer la falta de respeto;anger;0.462;-0.376;0.757;0.085
+emo_00332;video;en;Nothing went as planned!!;sadness;0.257;-0.595;0.575;0.42
+emo_01111;video;es;Actualicé el archivo!;neutral;0.167;0.027;0.235;0.774
+emo_02388;audio;en;I'll check it later…;neutral;0.027;-0.032;0.326;0.447
+emo_01718;audio;es;Estoy furiosa con la situación!!;anger;0.189;-0.225;0.889;0.282
+emo_02366;text;en;I'm overwhelmed with sorrow…;sadness;0.117;-0.494;0.407;0.043
+emo_02450;text;en;This result makes me smile!;joy;0.314;-0.046;0.432;0.02
+emo_00643;text;es;Hoy me siento muy triste.;sadness;0.179;-0.554;0.329;0.092
+emo_01438;video;es;Me alegra muchísimo esta noticia.;joy;0.209;1.0;0.388;0.362
+emo_00312;text;en;I feel a lot of uncertainty!;fear;0.337;-0.338;0.802;0.002
+emo_00352;video;es;Actualicé el archivo…;neutral;0.251;0.01;0.454;0.527
+emo_00549;audio;es;Hoy me siento muy triste!;sadness;0.357;-1.0;0.488;0.106
+emo_01745;text;es;Esto es realmente indignante!;anger;0.081;-0.977;0.737;0.068
+emo_01126;audio;es;¡No lo vi venir!.;surprise;0.146;0.406;0.458;0.3
+emo_00307;audio;en;I can't believe the disrespect!!;anger;0.132;-0.348;0.428;0.12
+emo_00288;audio;es;¡Qué día tan lindo!!!;joy;0.208;0.96;0.578;0.126
+emo_00695;text;es;Me dejó boquiabierta!;surprise;0.096;0.334;0.729;0.076
+emo_00963;text;en;I can't believe the disrespect!!;anger;0.154;-1.0;0.766;0.048
+emo_00631;video;en;I didn't see that coming!…;surprise;0.15;0.755;0.723;0.557
+emo_01813;text;es;Estoy feliz por el resultado!!;joy;0.172;0.687;0.294;0.024
+emo_00950;audio;es;¡No lo vi venir!!;surprise;0.135;0.496;0.727;0.025
+emo_01390;text;es;No me animo a salir.;fear;0.366;-0.649;0.739;0.136
+emo_00987;audio;es;Tengo miedo de lo que pase;fear;0.184;-0.758;0.756;0.5
+emo_00991;video;es;Estoy feliz por el resultado!!;joy;0.215;0.922;0.883;0.112
+emo_01591;audio;en;This is truly infuriating!;anger;0.237;-0.562;0.909;0.117
+emo_00782;audio;es;No puedo creer la falta de respeto;anger;0.432;-0.389;0.818;0.026
+emo_01377;text;es;¡No lo vi venir!…;surprise;0.312;0.721;0.7;0.069
+emo_00837;multimodal;pt;Atualizei o arquivo;neutral;0.05;-0.005;0.392;0.246
+emo_01436;text;es;Tengo miedo de lo que pase;fear;0.598;-0.528;1.0;0.192
+emo_02418;text;es;Estoy feliz por el resultado.;joy;0.246;0.449;0.439;0.103
+emo_00014;text;es;Siento mucha incertidumbre…;fear;0.187;-0.762;0.756;0.167
+emo_01221;multimodal;es;Qué sorpresa más grande!!;surprise;0.22;0.541;0.638;0.356
+emo_01408;video;es;Me invade la melancolía!;sadness;0.036;-0.645;0.439;0.35
+emo_00515;text;en;What a lovely day!;joy;0.423;0.787;0.764;0.28
+emo_00410;text;es;Tengo miedo de lo que pase!!;fear;0.264;-1.0;0.789;0.065
+emo_00862;text;es;Estoy furiosa con la situación…;anger;0.196;-0.328;0.83;0.203
+emo_00314;multimodal;es;Entendido, gracias por la información.;neutral;0.098;0.096;0.463;0.519
+emo_01871;video;es;Estoy furiosa con la situación!;anger;0.075;-0.181;0.824;0.104
+emo_01303;text;en;I can't believe the disrespect…;anger;0.354;-0.533;0.851;0.167
+emo_01280;text;en;This result makes me smile.;joy;0.261;0.422;0.612;0.283
+emo_02500;text;es;Me resulta repulsivo.;disgust;0.105;-0.902;0.494;0.256
+emo_02359;audio;pt;Esse resultado me alegra.;joy;0.11;0.474;0.894;0.238
+emo_00383;audio;es;Nada salió como esperaba!;sadness;0.36;-0.545;0.288;0.139
+emo_01200;text;es;Estoy feliz por el resultado!!;joy;0.58;0.826;0.513;0.045
+emo_01624;multimodal;pt;Tenho medo do que pode acontecer!!;fear;0.642;-0.736;0.95;0.399
+emo_01878;audio;en;What a lovely day!…;joy;0.28;0.458;0.722;0.302
+emo_01510;video;es;Esto me da mucho asco!!;disgust;0.394;-0.753;0.315;0.458
+emo_01002;audio;en;What a lovely day!…;joy;0.256;0.774;0.532;0.039
+emo_02241;video;en;What a big surprise;surprise;0.504;0.452;0.746;0.341
+emo_00264;audio;es;Estoy feliz por el resultado.;joy;0.3;0.892;0.469;0.507
+emo_01291;text;es;Me alegra muchísimo esta noticia!!;joy;0.155;0.83;0.636;0.448
+emo_02160;video;en;I feel a lot of uncertainty.;fear;0.268;-1.0;0.849;0.51
+emo_01784;audio;es;Hoy me siento muy triste!;sadness;0.205;-0.595;0.567;0.286
+emo_00416;text;en;I'm mad about the situation…;anger;0.272;-0.873;0.485;0.023
+emo_01114;audio;en;I feel a lot of uncertainty…;fear;0.226;-0.458;0.71;0.428
+emo_00359;multimodal;es;¡No lo vi venir!.;surprise;0.17;0.299;0.947;0.028
+emo_01174;text;es;¡No lo vi venir!!;surprise;0.061;0.782;0.71;0.006
+emo_00009;audio;en;I'm really happy about this.;joy;0.144;0.385;0.555;0.185
+emo_02021;multimodal;en;I'm afraid to go out;fear;0.299;-0.347;1.0;0.023
+emo_00317;text;es;Me invade la melancolía.;sadness;0.232;-0.177;0.542;0.003
+emo_00305;video;es;Estoy furiosa con la situación!;anger;0.196;-0.477;0.837;0.145
+emo_00428;video;pt;Estou cheia de melancolia.;sadness;0.592;-0.312;0.618;0.406
+emo_00106;text;es;Me alegra muchísimo esta noticia!;joy;0.299;0.869;0.526;0.074
+emo_02045;video;es;Lo revisaré más tarde;neutral;0.034;-0.007;0.422;0.223
+emo_00122;video;en;Noted, thanks for the info;neutral;0.357;0.181;0.444;0.207
+emo_00822;text;es;Esto es realmente indignante.;anger;0.282;-0.253;0.899;0.068
+emo_01553;video;en;I'm scared of what might happen!;fear;0.173;-0.22;0.661;0.316
+emo_02291;audio;es;¡No lo vi venir!;surprise;0.194;0.836;0.812;0.116
+emo_01399;audio;es;Esto es realmente indignante.;anger;0.221;-0.818;0.749;0.418
+emo_01776;text;es;Nada salió como esperaba…;sadness;0.473;-0.59;0.367;0.014
+emo_02300;text;en;I feel a lot of uncertainty;fear;0.124;-1.0;0.618;0.067
+emo_00116;video;es;No me animo a salir!!;fear;0.181;-0.536;0.785;0.533
+emo_01514;text;es;¡No lo vi venir!;surprise;0.22;0.64;0.944;0.213
+emo_00745;text;en;I'm really happy about this…;joy;0.104;0.244;0.88;0.095
+emo_01559;video;en;It left me speechless!!;surprise;0.574;0.379;0.61;0.219
+emo_02334;audio;es;Esto es realmente indignante;anger;0.329;-0.377;0.598;0.223
+emo_00912;text;es;Entendido, gracias por la información…;neutral;0.02;-0.12;0.276;0.094
+emo_01489;text;es;Estoy furiosa con la situación!!;anger;0.203;-0.159;0.98;0.506
+emo_00673;text;es;Qué desagradable fue eso!;disgust;0.259;-0.597;0.366;0.183
+emo_02307;text;es;Qué sorpresa más grande…;surprise;0.137;0.899;0.991;0.169
+emo_02052;text;es;Tengo miedo de lo que pase;fear;0.714;-0.335;0.779;0.085
+emo_01641;audio;es;Me dejó boquiabierta!!;surprise;0.115;0.117;0.971;0.096
+emo_00310;text;en;Noted, thanks for the info!;neutral;0.039;0.137;0.3;0.077
+emo_00592;audio;pt;Sinto muita incerteza!!;fear;0.256;-0.231;1.0;0.442
+emo_00463;video;es;¡Qué día tan lindo!…;joy;0.162;0.867;0.656;0.608
+emo_01988;text;es;No puedo creer la falta de respeto!;anger;0.217;-0.431;0.782;0.104
+emo_00942;audio;es;Me invade la melancolía!!;sadness;0.05;-0.589;0.216;0.182
+emo_01648;video;es;Lo revisaré más tarde;neutral;0.146;0.054;0.233;0.077
+emo_02367;text;es;No puedo creer la falta de respeto…;anger;0.458;-0.259;0.91;0.176
+emo_00553;audio;es;Entendido, gracias por la información!!;neutral;0.04;-0.149;0.269;0.039
+emo_00088;audio;en;I'm really happy about this!;joy;0.258;0.674;0.335;0.102
+emo_00691;text;es;Hoy me siento muy triste!;sadness;0.379;-0.466;0.307;0.153
+emo_01692;audio;en;I'm really happy about this.;joy;0.588;0.532;0.882;0.033
+emo_02413;text;es;Nada salió como esperaba;sadness;0.476;-0.278;0.644;0.117
+emo_01616;audio;es;Me dejó boquiabierta.;surprise;0.455;0.92;0.586;0.531
+emo_01162;text;es;Nada salió como esperaba…;sadness;0.618;-0.652;0.409;0.084
+emo_02421;text;pt;Que dia lindo!.;joy;0.245;0.302;0.543;0.152
+emo_01414;text;pt;Estou com muita raiva!;anger;0.081;-0.367;0.749;0.142
+emo_02220;text;pt;Vou verificar depois;neutral;0.127;-0.04;0.176;0.221
+emo_00544;audio;es;¡No lo vi venir!…;surprise;0.469;0.761;0.979;0.161
+emo_01761;text;es;Hoy me siento muy triste!!;sadness;0.225;-0.294;0.412;0.256
+emo_02217;video;es;No me animo a salir!!;fear;0.119;-0.577;0.779;0.36
+emo_00495;text;es;Estoy furiosa con la situación!;anger;0.271;-0.878;0.738;0.1
+emo_00366;text;es;Entendido, gracias por la información!;neutral;0.187;-0.165;0.318;0.027
+emo_02259;text;es;¡No lo vi venir!…;surprise;0.474;0.279;0.702;0.146
+emo_01551;multimodal;pt;Nada saiu como eu esperava!!;sadness;0.283;-0.396;0.59;0.297
+emo_00274;multimodal;es;Me dejó boquiabierta!!;surprise;0.589;0.991;0.706;0.134
+emo_00789;text;pt;Atualizei o arquivo;neutral;0.258;-0.058;0.155;0.066
+emo_00072;text;pt;Fiquei sem palavras…;surprise;0.573;0.715;0.775;0.068
+emo_01243;video;en;I'm scared of what might happen…;fear;0.065;-0.551;0.865;0.668
+emo_01812;video;pt;Que dia lindo!!!;joy;0.698;0.744;0.716;0.381
+emo_00064;text;es;Me invade la melancolía.;sadness;0.154;-0.65;0.69;0.031
+emo_00395;text;es;Esto me da mucho asco!!;disgust;0.179;-0.338;0.811;0.07
+emo_01205;text;pt;Esse resultado me alegra!!;joy;0.089;0.242;0.798;0.062
+emo_00344;text;pt;Estou muito feliz com isso;joy;0.378;0.774;0.679;0.051
+emo_01375;text;es;¡Qué día tan lindo!.;joy;0.166;0.225;0.509;0.071
+emo_01381;text;es;Siento mucha incertidumbre;fear;0.274;-0.622;0.775;0.137
+emo_00501;audio;en;I can't believe the disrespect;anger;0.049;-0.132;0.932;0.407
+emo_01673;video;es;Hoy me siento muy triste.;sadness;0.46;-0.459;0.439;0.444
+emo_00678;text;en;This result makes me smile!;joy;0.208;0.786;0.527;0.165
+emo_01028;video;en;This result makes me smile.;joy;0.305;0.788;0.719;0.224
+emo_01887;text;pt;Esse resultado me alegra!!;joy;0.216;0.685;0.761;0.173
+emo_02466;text;es;Esto es realmente indignante!;anger;0.467;-0.216;0.773;0.153
+emo_00273;video;en;Nothing went as planned.;sadness;0.156;-0.885;0.248;0.277
+emo_02474;video;en;I can't believe the disrespect…;anger;0.512;-0.54;0.682;0.535
+emo_00206;text;en;I'm feeling very sad today;sadness;0.274;-0.582;0.31;0.183
+emo_00734;audio;es;Siento mucha incertidumbre!!;fear;0.292;-0.86;0.752;0.175
+emo_00153;text;es;Actualicé el archivo…;neutral;0.066;0.055;0.461;0.068
+emo_02371;audio;es;Esto me da mucho asco!!;disgust;0.358;-0.556;0.845;0.135
+emo_00558;text;es;Qué sorpresa más grande.;surprise;0.217;0.591;0.978;0.144
+emo_00378;text;es;Me invade la melancolía!;sadness;0.422;-0.717;0.709;0.081
+emo_00536;multimodal;es;¡Qué día tan lindo!;joy;0.497;0.868;0.269;0.184
+emo_00974;text;en;What a big surprise;surprise;0.319;0.239;0.591;0.197
+emo_01001;text;es;Me resulta repulsivo!!;disgust;0.236;-0.355;0.445;0.15
+emo_01873;audio;es;Siento mucha incertidumbre;fear;0.444;-0.389;0.391;0.075
+emo_00199;video;en;This is truly infuriating!!;anger;0.14;-0.348;0.925;0.343
+emo_00562;text;es;Entendido, gracias por la información!;neutral;0.215;0.009;0.379;0.065
+emo_00686;audio;es;Qué sorpresa más grande.;surprise;0.248;0.5;0.886;0.207
+emo_01214;video;en;I'm overwhelmed with sorrow!;sadness;0.482;-0.699;0.453;0.395
+emo_00591;text;es;Nada salió como esperaba!;sadness;0.343;-0.808;0.405;0.063
+emo_00520;text;en;That was really gross!!;disgust;0.212;-0.242;0.378;0.054
+emo_00309;video;es;Lo revisaré más tarde!!;neutral;0.059;-0.095;0.253;0.14
+emo_00605;text;es;¡Qué día tan lindo!!;joy;0.12;0.698;0.599;0.116
+emo_02155;text;es;Me invade la melancolía!!;sadness;0.338;-0.849;0.434;0.021
+emo_02260;text;pt;Isso é realmente revoltante!!;anger;0.312;-0.33;0.675;0.162
+emo_00060;text;es;Hoy me siento muy triste.;sadness;0.164;-0.487;0.652;0.071
+emo_00584;text;es;Esto me da mucho asco;disgust;0.116;-0.645;0.385;0.065
+emo_00860;text;en;I'm afraid to go out.;fear;0.123;-0.339;0.852;0.009
+emo_00208;audio;es;No puedo creer la falta de respeto;anger;0.208;-0.338;1.0;0.252
+emo_02018;video;en;I'm really happy about this!!;joy;0.438;0.617;0.701;0.243
+emo_00870;multimodal;en;I'm afraid to go out…;fear;0.443;-0.567;0.745;0.016
+emo_00786;multimodal;es;Lo revisaré más tarde…;neutral;0.321;-0.028;0.425;0.38
+emo_00907;video;en;This is truly infuriating!!;anger;0.43;-0.008;0.868;0.222
+emo_02428;multimodal;es;Nada salió como esperaba;sadness;0.131;-0.42;0.407;0.696
+emo_00793;audio;es;Lo revisaré más tarde…;neutral;0.08;0.038;0.417;0.584
+emo_00832;text;en;I'm mad about the situation.;anger;0.304;-0.557;0.948;0.181
+emo_00163;audio;es;Nada salió como esperaba;sadness;0.075;-0.748;0.755;0.106
+emo_01308;video;es;Hoy me siento muy triste.;sadness;0.195;-1.0;0.405;0.203
+emo_00527;text;pt;Tenho medo do que pode acontecer!;fear;0.423;-0.695;0.706;0.274
+emo_01577;text;es;Lo revisaré más tarde…;neutral;0.236;0.007;0.146;0.202
+emo_00257;multimodal;es;Estoy feliz por el resultado!;joy;0.337;0.493;0.362;0.439
+emo_00507;multimodal;pt;Isso é realmente revoltante!!;anger;0.133;-0.543;0.836;0.087
+emo_01957;audio;en;I'm scared of what might happen!;fear;0.249;-0.861;0.71;0.273
+emo_02121;video;en;I'll check it later;neutral;0.116;-0.106;0.229;0.272
+emo_02229;text;en;Noted, thanks for the info!;neutral;0.131;0.051;0.525;0.011
+emo_02165;text;en;This is so disgusting!!;disgust;0.336;-0.523;0.378;0.111
+emo_00863;audio;en;I'm really happy about this;joy;0.364;0.037;0.409;0.164
+emo_01676;text;pt;Fiquei sem palavras!;surprise;0.153;0.551;0.899;0.357
+emo_00021;audio;en;This is so disgusting!;disgust;0.466;-0.383;0.506;0.124
+emo_01405;audio;en;This result makes me smile!;joy;0.257;0.746;0.602;0.208
+emo_00440;text;es;Me dejó boquiabierta!;surprise;0.195;0.632;0.805;0.092
+emo_01088;text;en;This result makes me smile.;joy;0.079;0.779;0.382;0.136
+emo_00382;audio;en;I'm mad about the situation;anger;0.164;-0.505;1.0;0.052
+emo_02109;text;pt;Vou verificar depois.;neutral;0.06;-0.029;0.36;0.232
+emo_01262;video;en;I didn't see that coming!!;surprise;0.293;0.968;0.904;0.463
+emo_00539;text;es;No me animo a salir!;fear;0.227;-0.322;0.7;0.109
+emo_00882;audio;es;Tengo miedo de lo que pase…;fear;0.476;-0.454;0.894;0.116
+emo_00903;text;pt;Esse resultado me alegra.;joy;0.097;0.62;0.884;0.103
+emo_00084;text;es;Hoy me siento muy triste…;sadness;0.267;-0.484;0.272;0.07
+emo_02104;audio;es;No me animo a salir;fear;0.329;-1.0;0.654;0.139
+emo_01201;video;en;That was really gross.;disgust;0.721;-0.405;0.664;0.368
+emo_01310;video;es;Qué sorpresa más grande;surprise;0.126;0.127;0.708;0.475
+emo_01227;text;es;Me alegra muchísimo esta noticia;joy;0.485;0.199;0.505;0.075
+emo_02131;text;es;Nada salió como esperaba!!;sadness;0.304;-0.547;0.622;0.057
+emo_01750;text;pt;Não acredito na falta de respeito!;anger;0.04;-0.527;0.669;0.285
+emo_00271;video;es;Estoy feliz por el resultado!;joy;0.155;0.429;0.342;0.537
+emo_01272;video;pt;Entendido, obrigado pela informação;neutral;0.027;0.098;0.42;0.061
+emo_01260;audio;en;This result makes me smile!;joy;0.536;0.373;0.391;0.117
+emo_02061;text;en;I updated the file!!;neutral;0.104;0.045;0.34;0.132
+emo_02264;text;es;¡Qué día tan lindo!!!;joy;0.159;0.507;0.964;0.353
+emo_01600;video;es;Tengo miedo de lo que pase!;fear;0.403;-0.433;0.863;0.313
+emo_01961;text;es;Siento mucha incertidumbre!!;fear;0.193;-0.612;0.657;0.184
+emo_01030;video;es;¡Qué día tan lindo!!;joy;0.209;0.47;0.514;0.596
+emo_00430;text;es;Me resulta repulsivo!!;disgust;0.092;-0.358;0.408;0.064
+emo_02005;text;es;Hoy me siento muy triste…;sadness;0.089;-0.728;0.481;0.263
+emo_02194;audio;es;¡Qué día tan lindo!!!;joy;0.361;0.48;0.416;0.157
+emo_02205;video;es;Lo revisaré más tarde;neutral;0.024;0.029;0.359;0.857
+emo_00459;text;es;Entendido, gracias por la información…;neutral;0.215;0.039;0.366;0.089
+emo_00079;text;es;No puedo creer la falta de respeto;anger;0.188;-0.813;0.728;0.159
+emo_02430;video;pt;Acho repulsivo!!;disgust;0.184;-0.48;0.618;0.884
+emo_02133;audio;en;I find it repulsive!!;disgust;0.117;-0.229;0.377;0.265
+emo_00033;text;es;Tengo miedo de lo que pase;fear;0.197;-0.434;0.703;0.153
+emo_02125;multimodal;pt;Estou com muita raiva.;anger;0.221;-0.543;0.753;0.187
+emo_01350;text;es;Esto me da mucho asco;disgust;0.083;-0.511;0.497;0.116
+emo_02244;multimodal;pt;Tenho medo do que pode acontecer!!;fear;0.08;-0.689;0.852;0.32
+emo_00381;text;es;Hoy me siento muy triste!!;sadness;0.587;-0.414;0.292;0.13
+emo_00227;multimodal;es;Siento mucha incertidumbre;fear;0.461;-0.221;1.0;0.177
+emo_01995;video;en;Noted, thanks for the info.;neutral;0.122;0.033;0.506;0.055
+emo_01193;text;en;What a big surprise…;surprise;0.251;0.114;0.88;0.102
+emo_00716;multimodal;es;Me invade la melancolía;sadness;0.36;-0.122;0.37;0.06
+emo_01763;text;es;¡Qué día tan lindo!;joy;0.154;0.27;0.546;0.225
+emo_00687;audio;es;Esto es realmente indignante…;anger;0.074;-0.871;0.902;0.038
+emo_02132;text;es;Estoy furiosa con la situación!!;anger;0.342;-0.02;0.695;0.028
+emo_02485;text;es;No puedo creer la falta de respeto!;anger;0.138;-0.528;1.0;0.016
+emo_00306;multimodal;pt;Tenho medo do que pode acontecer!;fear;0.253;-1.0;0.504;0.09
+emo_00210;text;es;Estoy feliz por el resultado.;joy;0.087;0.664;0.76;0.193
+emo_02154;video;en;Noted, thanks for the info!!;neutral;0.107;0.104;0.157;0.23
+emo_01671;text;es;Nada salió como esperaba.;sadness;0.097;-0.465;0.631;0.097
+emo_02478;video;es;Estoy feliz por el resultado;joy;0.115;0.169;0.7;0.166
+emo_01072;text;es;Me invade la melancolía…;sadness;0.363;-0.907;0.242;0.045
+emo_01935;audio;es;Entendido, gracias por la información;neutral;0.157;-0.066;0.422;0.361
+emo_01138;text;es;Lo revisaré más tarde…;neutral;0.12;0.082;0.338;0.034
+emo_02008;video;es;Estoy feliz por el resultado;joy;0.544;0.432;0.403;0.296
+emo_00938;multimodal;es;Me alegra muchísimo esta noticia!;joy;0.314;0.738;0.75;0.283
+emo_00192;video;es;Me resulta repulsivo…;disgust;0.306;-0.659;0.327;0.445
+emo_01212;text;en;What a lovely day!!!;joy;0.149;0.394;0.835;0.082
+emo_01076;text;es;Estoy feliz por el resultado.;joy;0.282;0.881;0.44;0.101
+emo_02457;text;es;Siento mucha incertidumbre…;fear;0.215;-0.619;0.988;0.214
+emo_00484;audio;en;I didn't see that coming!;surprise;0.339;0.614;0.831;0.066
+emo_02384;text;es;Tengo miedo de lo que pase…;fear;0.17;-0.366;0.621;0.014
+emo_01605;text;es;Siento mucha incertidumbre!;fear;0.123;-0.327;0.742;0.081
+emo_00278;audio;es;Me invade la melancolía…;sadness;0.536;-0.372;0.439;0.164
+emo_01509;audio;en;I didn't see that coming!!;surprise;0.374;0.128;0.665;0.11
+emo_00222;audio;en;This is truly infuriating.;anger;0.253;-0.711;0.785;0.073
+emo_01230;text;es;Esto es realmente indignante…;anger;0.181;-0.933;0.808;0.112
+emo_00572;video;en;This result makes me smile.;joy;0.571;1.0;0.519;0.184
+emo_00412;multimodal;es;Nada salió como esperaba;sadness;0.13;-0.875;0.522;0.314
+emo_01314;video;en;Nothing went as planned!!;sadness;0.534;-0.776;0.508;0.171
+emo_01678;text;en;I'm overwhelmed with sorrow!!;sadness;0.308;-0.401;0.31;0.149
+emo_02179;audio;en;What a lovely day!;joy;0.579;0.726;0.591;0.364
+emo_00586;text;en;This result makes me smile;joy;0.431;0.725;0.66;0.106
+emo_01731;text;en;I'm mad about the situation!;anger;0.269;-0.789;0.556;0.163
+emo_02020;audio;es;¡No lo vi venir!.;surprise;0.097;0.492;0.637;0.216
+emo_02494;text;en;I'm scared of what might happen!!;fear;0.582;-1.0;0.871;0.076
+emo_01564;text;es;No me animo a salir.;fear;0.278;-0.35;0.769;0.224
+emo_00675;text;es;Entendido, gracias por la información!!;neutral;0.091;-0.027;0.338;0.169
+emo_01178;text;es;Estoy feliz por el resultado!!;joy;0.141;0.981;0.621;0.09
+emo_00856;text;es;Me dejó boquiabierta!!;surprise;0.284;0.384;0.626;0.056
+emo_00448;video;es;Siento mucha incertidumbre!!;fear;0.207;-0.998;0.765;0.484
+emo_01906;text;en;What a lovely day!!;joy;0.064;0.895;0.545;0.138
+emo_01531;text;en;I'm scared of what might happen…;fear;0.125;-0.52;0.923;0.173
+emo_00223;text;en;This result makes me smile!;joy;0.076;0.407;0.525;0.033
+emo_01725;audio;es;Tengo miedo de lo que pase;fear;0.002;-0.472;0.553;0.214
+emo_02226;text;es;Actualicé el archivo!;neutral;0.041;-0.029;0.402;0.039
+emo_01629;text;es;Siento mucha incertidumbre;fear;0.142;-0.722;0.624;0.064
+emo_01557;audio;en;I'm feeling very sad today!!;sadness;0.504;-0.344;0.564;0.167
+emo_00970;text;es;Qué sorpresa más grande;surprise;0.578;0.68;0.711;0.072
+emo_00046;audio;es;Tengo miedo de lo que pase.;fear;0.26;-0.554;0.631;0.258
+emo_02190;audio;pt;Tenho receio de sair;fear;0.227;-0.487;0.576;0.282
+emo_02365;audio;es;Esto es realmente indignante…;anger;0.504;-0.655;0.751;0.18
+emo_00295;text;es;Me dejó boquiabierta.;surprise;0.347;0.444;0.631;0.083
+emo_01160;text;pt;Eu não esperava por isso!.;surprise;0.525;0.544;0.74;0.011
+emo_00589;text;es;Entendido, gracias por la información;neutral;0.058;0.045;0.212;0.03
+emo_02054;multimodal;en;I'm mad about the situation.;anger;0.661;-0.799;0.932;0.388
+emo_00258;audio;en;I'm afraid to go out!!;fear;0.195;-0.959;0.607;0.601
+emo_02064;text;es;¡No lo vi venir!.;surprise;0.149;0.611;0.828;0.153
+emo_02467;text;pt;Eu não esperava por isso!!;surprise;0.555;1.0;0.691;0.121
+emo_00927;text;es;Qué sorpresa más grande!!;surprise;0.373;0.559;0.731;0.248
+emo_02119;text;es;Me resulta repulsivo!;disgust;0.483;-0.772;0.491;0.148
+emo_02298;text;en;This is truly infuriating;anger;0.338;-0.079;0.646;0.078
+emo_00437;text;en;I'm really happy about this…;joy;0.444;0.561;0.766;0.144
+emo_00977;audio;pt;Esse resultado me alegra!;joy;0.212;0.916;0.489;0.104
+emo_02037;text;es;Hoy me siento muy triste;sadness;0.062;-0.467;0.555;0.234
+emo_00394;video;en;I feel a lot of uncertainty!!;fear;0.286;-0.908;1.0;0.031
+emo_00426;audio;pt;Sinto muita incerteza;fear;0.482;-0.175;0.697;0.53
+emo_00535;video;es;Me alegra muchísimo esta noticia;joy;0.255;0.709;0.512;0.243
+emo_00031;audio;en;I'm feeling very sad today.;sadness;0.273;-0.348;0.517;0.187
+emo_01643;audio;es;Estoy furiosa con la situación!;anger;0.163;-0.234;0.603;0.302
+emo_02082;text;es;Qué sorpresa más grande!!;surprise;0.277;0.441;0.948;0.129
+emo_01147;video;es;Estoy furiosa con la situación;anger;0.449;-0.158;0.786;0.16
+emo_00747;text;es;Qué desagradable fue eso;disgust;0.51;-0.689;0.27;0.11
+emo_01751;audio;es;Me invade la melancolía.;sadness;0.116;-0.643;0.316;0.238
+emo_01985;text;es;¡No lo vi venir!…;surprise;0.276;0.783;0.728;0.093
+emo_01269;audio;es;Nada salió como esperaba;sadness;0.16;-0.19;0.591;0.343
+emo_02343;text;es;Qué desagradable fue eso;disgust;0.602;-0.466;0.366;0.004
+emo_01719;multimodal;en;I'm feeling very sad today;sadness;0.452;-0.265;0.453;0.314
+emo_02213;text;es;Hoy me siento muy triste…;sadness;0.298;-0.469;0.453;0.114
+emo_01413;text;es;Qué sorpresa más grande.;surprise;0.234;0.902;0.844;0.002
+emo_01712;text;es;Hoy me siento muy triste.;sadness;0.313;-0.279;0.405;0.166
+emo_02013;multimodal;es;Me invade la melancolía!;sadness;0.211;-0.597;0.242;0.257
+emo_00345;text;es;Lo revisaré más tarde!!;neutral;0.193;-0.019;0.211;0.054
+emo_00557;text;en;What a lovely day!!!;joy;0.487;0.548;0.875;0.034
+emo_01424;text;es;Me invade la melancolía.;sadness;0.295;-0.657;0.072;0.034
+emo_01038;video;es;Lo revisaré más tarde…;neutral;0.017;0.011;0.375;0.179
+emo_00681;video;es;Nada salió como esperaba.;sadness;0.311;-0.398;0.513;0.32
+emo_02230;text;es;Esto es realmente indignante!!;anger;0.18;-0.319;0.949;0.329
+emo_01107;text;en;I'm mad about the situation!!;anger;0.197;-0.664;0.97;0.34
+emo_00571;audio;en;I'll check it later;neutral;0.192;0.103;0.541;0.056
+emo_00353;audio;es;Hoy me siento muy triste!;sadness;0.141;-0.859;0.138;0.002
+emo_00092;video;en;I'm really happy about this!!;joy;0.738;0.635;0.716;0.032
+emo_01211;text;es;No puedo creer la falta de respeto!!;anger;0.416;-0.417;0.776;0.023
+emo_02107;video;en;This result makes me smile…;joy;0.332;0.525;0.821;0.144
+emo_01271;audio;es;Nada salió como esperaba!;sadness;0.151;-0.467;0.448;0.118
+emo_02277;video;es;Nada salió como esperaba.;sadness;0.606;-0.504;0.544;0.67
+emo_00262;multimodal;es;¡No lo vi venir!!!;surprise;0.024;0.517;0.639;0.059
+emo_01463;text;es;Lo revisaré más tarde;neutral;0.066;0.11;0.5;0.207
+emo_00749;multimodal;en;I updated the file!!;neutral;0.26;-0.028;0.316;0.188
+emo_01412;text;es;Hoy me siento muy triste!!;sadness;0.288;-0.621;0.278;0.047
+emo_01766;text;es;Entendido, gracias por la información!;neutral;0.127;-0.158;0.338;0.158
+emo_02438;text;es;Me invade la melancolía!!;sadness;0.248;-0.941;0.499;0.029
+emo_01384;text;es;Me invade la melancolía.;sadness;0.157;-0.847;0.276;0.007
+emo_01005;video;en;I'm really happy about this!!;joy;0.304;0.642;0.588;0.223
+emo_00568;text;pt;Fiquei sem palavras!;surprise;0.289;0.706;0.649;0.031
+emo_00323;audio;en;I'm mad about the situation…;anger;0.205;-0.606;0.583;0.43
+emo_01894;text;es;Esto es realmente indignante;anger;0.565;-0.273;0.757;0.003
+emo_02084;multimodal;en;This is truly infuriating…;anger;0.137;-0.442;0.661;0.314
+emo_00349;text;es;Estoy furiosa con la situación!!;anger;0.197;-0.789;0.709;0.06
+emo_01090;text;es;Me alegra muchísimo esta noticia.;joy;0.217;0.733;0.866;0.099
+emo_01851;text;en;I'm overwhelmed with sorrow;sadness;0.462;-0.624;0.701;0.394
+emo_00301;text;en;It left me speechless…;surprise;0.155;0.459;0.82;0.087
+emo_01659;text;pt;Esse resultado me alegra.;joy;0.076;0.58;0.57;0.021
+emo_01317;audio;es;Me dejó boquiabierta!;surprise;0.2;0.614;0.69;0.303
+emo_02015;audio;es;No puedo creer la falta de respeto…;anger;0.447;-0.656;1.0;0.581
+emo_01011;text;es;Qué sorpresa más grande!!;surprise;0.328;0.334;0.877;0.038
+emo_00965;text;es;No puedo creer la falta de respeto!;anger;0.319;-0.845;0.823;0.021
+emo_02370;video;en;I updated the file…;neutral;0.115;-0.076;0.298;0.446
+emo_02356;text;es;¡No lo vi venir!…;surprise;0.646;0.825;0.784;0.028
+emo_01129;text;en;What a lovely day!!!;joy;0.301;0.632;0.71;0.044
+emo_00316;audio;en;I can't believe the disrespect.;anger;0.199;-0.521;0.94;0.242
+emo_02070;text;en;What a lovely day!…;joy;0.245;0.504;0.49;0.129
+emo_00454;multimodal;es;No puedo creer la falta de respeto!;anger;0.352;-0.343;1.0;0.229
+emo_00914;text;es;Estoy furiosa con la situación.;anger;0.124;-0.956;0.775;0.053
+emo_00602;text;en;Nothing went as planned!;sadness;0.465;-0.503;0.363;0.024
+emo_00176;text;es;¡No lo vi venir!;surprise;0.306;0.764;0.72;0.363
+emo_00901;text;es;No me animo a salir…;fear;0.088;-0.461;0.892;0.287
+emo_02273;text;es;Esto me da mucho asco!;disgust;0.706;-0.222;0.45;0.132
+emo_01299;audio;es;Qué sorpresa más grande…;surprise;0.22;0.575;0.932;0.242
+emo_00038;text;es;Actualicé el archivo!;neutral;0.026;0.249;0.284;0.075
+emo_00975;text;en;Nothing went as planned.;sadness;0.231;-0.824;0.093;0.137
+emo_00124;text;pt;Estou com muita raiva!!;anger;0.347;-0.596;0.449;0.283
+emo_01742;video;es;¡Qué día tan lindo!.;joy;0.046;0.555;0.385;0.169
+emo_02419;text;en;I'm really happy about this;joy;0.482;1.0;0.673;0.133
+emo_00040;text;en;I updated the file.;neutral;0.056;0.074;0.209;0.158
+emo_02417;text;es;Hoy me siento muy triste!;sadness;0.071;-1.0;0.521;0.158
+emo_02010;text;pt;Que dia lindo!.;joy;0.074;0.275;0.482;0.085
+emo_01772;video;pt;Atualizei o arquivo.;neutral;0.165;0.004;0.415;0.535
+emo_01966;audio;es;Estoy feliz por el resultado!;joy;0.171;0.993;0.484;0.175
+emo_01499;text;es;Me invade la melancolía!;sadness;0.196;-1.0;0.398;0.033
+emo_00635;text;es;Me alegra muchísimo esta noticia.;joy;0.181;0.695;0.528;0.057
+emo_01967;text;es;Qué sorpresa más grande…;surprise;0.626;0.571;0.486;0.071
+emo_00580;text;pt;Não acredito na falta de respeito!!;anger;0.43;-0.409;0.768;0.061
+emo_01536;text;pt;Nada saiu como eu esperava!!;sadness;0.29;-0.203;0.305;0.049
+emo_00893;video;en;This is truly infuriating!;anger;0.508;-0.867;0.708;0.247
+emo_00781;audio;es;Esto me da mucho asco.;disgust;0.561;-0.797;0.335;0.199
+emo_00160;video;en;I'm feeling very sad today;sadness;0.558;-0.351;0.284;0.112
+emo_01653;text;en;Nothing went as planned…;sadness;0.174;-0.782;0.269;0.142
+emo_01152;video;es;Tengo miedo de lo que pase.;fear;0.141;-0.097;0.65;0.367
+emo_00062;text;en;Noted, thanks for the info;neutral;0.005;0.141;0.204;0.147
+emo_00850;audio;es;Estoy furiosa con la situación!!;anger;0.328;-0.496;0.779;0.072
+emo_01545;multimodal;es;Esto es realmente indignante!!;anger;0.256;-0.103;0.587;0.167
+emo_02411;audio;en;I'm mad about the situation!;anger;0.271;-0.461;0.683;0.036
+emo_01044;audio;es;Me alegra muchísimo esta noticia;joy;0.201;0.713;0.153;0.351
+emo_02204;text;es;Estoy feliz por el resultado!;joy;0.137;0.799;0.794;0.166
+emo_02167;audio;es;Me dejó boquiabierta.;surprise;0.406;0.249;0.586;0.449
+emo_00054;video;pt;Estou muito feliz com isso.;joy;0.429;0.811;0.446;0.824
+emo_01547;video;es;Siento mucha incertidumbre;fear;0.296;-0.853;0.904;0.115
+emo_00506;text;en;This result makes me smile!!;joy;0.224;0.671;0.472;0.142
+emo_00753;audio;en;I'm really happy about this…;joy;0.281;0.424;0.739;0.191
+emo_01380;audio;es;Actualicé el archivo.;neutral;0.129;0.114;0.428;0.483
+emo_01422;audio;es;Esto es realmente indignante!;anger;0.192;-0.393;0.602;0.031
+emo_01392;text;es;Estoy furiosa con la situación…;anger;0.277;-0.986;0.799;0.021
+emo_02375;audio;es;Me alegra muchísimo esta noticia…;joy;0.288;0.306;0.484;0.228
+emo_02284;text;es;Siento mucha incertidumbre!!;fear;0.161;-0.64;0.859;0.196
+emo_00772;video;es;Me dejó boquiabierta;surprise;0.366;0.755;0.961;0.597
+emo_02339;text;es;Esto me da mucho asco.;disgust;0.14;-0.693;0.357;0.24
+emo_02235;audio;es;Hoy me siento muy triste!;sadness;0.194;-0.254;0.328;0.489
+emo_01194;audio;es;Actualicé el archivo!!;neutral;0.009;0.091;0.172;0.501
+emo_01190;video;es;¡Qué día tan lindo!!;joy;0.258;0.871;0.687;0.327
+emo_01899;text;es;Me invade la melancolía.;sadness;0.209;-0.39;0.312;0.105
+emo_01819;audio;es;¡No lo vi venir!.;surprise;0.368;1.0;0.729;0.165
+emo_01866;multimodal;en;I'm overwhelmed with sorrow;sadness;0.071;-0.631;0.542;0.151
+emo_01191;text;en;That was really gross.;disgust;0.18;-0.405;0.577;0.027
+emo_00964;text;es;¡No lo vi venir!;surprise;0.044;0.799;0.778;0.194
+emo_01667;text;es;Me invade la melancolía…;sadness;0.264;-0.23;0.482;0.113
+emo_00399;video;es;Estoy furiosa con la situación!;anger;0.488;-0.401;0.702;0.538
+emo_00585;audio;en;I'm mad about the situation;anger;0.465;-0.43;0.754;0.154
+emo_00949;video;es;Esto me da mucho asco!;disgust;0.257;-0.538;0.318;0.015
+emo_00705;text;en;I updated the file;neutral;0.116;-0.156;0.292;0.343
+emo_00432;video;en;This result makes me smile…;joy;0.574;0.838;0.408;0.24
+emo_00293;video;es;Estoy feliz por el resultado…;joy;0.392;0.511;0.444;0.205
+emo_01852;video;es;Entendido, gracias por la información…;neutral;0.077;0.055;0.407;0.405
+emo_01445;video;es;Tengo miedo de lo que pase;fear;0.18;-0.634;0.696;0.096
+emo_01602;text;es;Tengo miedo de lo que pase!;fear;0.218;-0.48;0.803;0.101
+emo_00003;video;es;¡No lo vi venir!.;surprise;0.349;0.813;0.353;0.075
+emo_00577;text;pt;Acho repulsivo;disgust;0.485;-0.702;0.687;0.255
+emo_01791;text;es;¡No lo vi venir!…;surprise;0.092;0.728;0.688;0.043
+emo_00340;text;es;Estoy feliz por el resultado…;joy;0.203;0.912;0.658;0.006
+emo_01106;text;es;Me alegra muchísimo esta noticia!!;joy;0.48;0.389;0.237;0.011
+emo_00926;text;en;This is so disgusting.;disgust;0.119;-0.355;0.349;0.031
+emo_00266;video;pt;Estou com muita raiva!!;anger;0.077;-0.509;1.0;0.539
+emo_00377;video;es;No me animo a salir!!;fear;0.33;-1.0;0.639;0.392
+emo_00272;video;es;¡Qué día tan lindo!!!;joy;0.206;0.549;0.619;0.356
+emo_00697;text;pt;Não acredito na falta de respeito;anger;0.229;-0.443;0.69;0.351
+emo_01619;audio;es;No puedo creer la falta de respeto.;anger;0.504;-0.632;0.89;0.629
+emo_00245;text;en;That was really gross…;disgust;0.184;-0.789;0.421;0.058
+emo_01652;text;es;Actualicé el archivo!!;neutral;0.048;0.029;0.258;0.009
+emo_00477;text;en;I'm feeling very sad today.;sadness;0.301;-0.431;0.333;0.188
+emo_01179;video;en;What a lovely day!…;joy;0.311;0.695;0.64;0.679
+emo_01196;video;es;Estoy feliz por el resultado.;joy;0.361;0.532;0.551;0.115
+emo_01286;audio;es;No me animo a salir;fear;0.345;-0.214;0.648;0.489
+emo_01166;video;es;No puedo creer la falta de respeto!;anger;0.185;-0.539;0.743;0.22
+emo_02253;audio;en;Nothing went as planned.;sadness;0.521;-0.509;0.14;0.175
+emo_00251;text;es;No puedo creer la falta de respeto.;anger;0.408;-0.633;0.819;0.261
+emo_00414;audio;pt;Estou muito feliz com isso!!;joy;0.641;0.479;0.43;0.109
+emo_02412;text;es;No puedo creer la falta de respeto…;anger;0.179;-0.434;0.751;0.053
+emo_02081;text;pt;Hoje estou muito triste!;sadness;0.217;-0.539;0.537;0.085
+emo_00311;text;es;Hoy me siento muy triste!;sadness;0.195;-0.47;0.548;0.127
+emo_00894;text;es;¡Qué día tan lindo!.;joy;0.226;0.102;0.575;0.141
+emo_02423;video;es;Esto es realmente indignante!!;anger;0.469;-0.68;0.829;0.517
+emo_00016;text;pt;Estou muito feliz com isso!!;joy;0.543;0.751;0.537;0.022
+emo_00722;text;es;No puedo creer la falta de respeto…;anger;0.135;-0.601;1.0;0.067
+emo_02191;text;es;Tengo miedo de lo que pase!;fear;0.434;-0.496;0.648;0.218
+emo_00982;video;es;Estoy feliz por el resultado!!;joy;0.209;0.156;0.445;0.074
+emo_02105;video;en;I'm overwhelmed with sorrow…;sadness;0.446;-0.432;0.263;0.231
+emo_01974;audio;es;Esto es realmente indignante!;anger;0.466;-0.392;0.587;0.194
+emo_00364;audio;es;Me resulta repulsivo…;disgust;0.266;-0.647;0.53;0.153
+emo_01620;video;en;What a big surprise…;surprise;0.19;0.621;0.493;0.249
+emo_00183;multimodal;es;Me alegra muchísimo esta noticia!;joy;0.372;0.163;0.576;0.258
+emo_00986;text;es;Me alegra muchísimo esta noticia!;joy;0.292;0.778;0.887;0.213
+emo_01388;text;en;What a big surprise!;surprise;0.438;0.481;0.758;0.002
+emo_02120;video;en;I feel a lot of uncertainty…;fear;0.527;-0.644;0.65;0.206
+emo_02076;video;es;¡Qué día tan lindo!.;joy;0.217;1.0;0.617;0.19
+emo_00188;audio;es;Hoy me siento muy triste…;sadness;0.389;-0.746;0.347;0.231
+emo_00620;video;es;¡Qué día tan lindo!;joy;0.175;0.854;0.589;0.74
+emo_01122;multimodal;es;Estoy feliz por el resultado!!;joy;0.565;0.465;0.354;0.192
+emo_00615;video;es;Esto es realmente indignante!!;anger;0.051;-0.646;0.753;0.163
+emo_02196;text;en;I feel a lot of uncertainty.;fear;0.466;-0.771;0.854;0.058
+emo_00995;text;en;I'm really happy about this!;joy;0.221;0.147;0.557;0.172
+emo_02034;multimodal;es;No me animo a salir!;fear;0.2;-0.382;0.768;0.345
+emo_00372;text;pt;Estou cheia de melancolia.;sadness;0.343;-0.373;0.568;0.119
+emo_01339;text;pt;Estou com muita raiva!!;anger;0.418;-0.501;0.771;0.098
+emo_00594;text;en;I updated the file!!;neutral;0.071;-0.012;0.409;0.021
+emo_00727;text;es;Estoy feliz por el resultado!!;joy;0.235;-0.183;0.803;0.126
+emo_01843;text;en;What a lovely day!…;joy;0.6;0.68;0.419;0.032
+emo_00688;text;es;Entendido, gracias por la información;neutral;0.046;-0.113;0.1;0.153
+emo_01661;audio;es;Tengo miedo de lo que pase.;fear;0.26;-0.655;0.762;0.29
+emo_00137;audio;pt;Tenho receio de sair;fear;0.599;-0.252;0.748;0.196
+emo_00629;text;pt;Tenho receio de sair;fear;0.195;-0.533;0.931;0.109
+emo_00335;text;es;Actualicé el archivo!!;neutral;0.039;-0.081;0.383;0.039
+emo_01481;video;en;I'm scared of what might happen!;fear;0.051;-0.31;0.581;0.573
+emo_02237;video;es;Siento mucha incertidumbre!;fear;0.301;-0.946;0.671;0.068
+emo_01110;text;pt;Entendido, obrigado pela informação!;neutral;0.1;-0.129;0.349;0.03
+emo_01361;multimodal;en;What a lovely day!…;joy;0.415;0.855;0.763;0.105
+emo_01787;audio;en;I updated the file…;neutral;0.07;-0.098;0.355;0.396
+emo_00711;video;es;Me alegra muchísimo esta noticia…;joy;0.171;0.77;0.577;0.377
+emo_01040;text;es;Entendido, gracias por la información!;neutral;0.392;-0.024;0.483;0.04
+emo_01309;text;es;No me animo a salir…;fear;0.04;-0.784;0.883;0.143
+emo_01775;video;en;I can't believe the disrespect.;anger;0.416;-0.461;0.566;0.092
+emo_02299;text;es;Nada salió como esperaba!!;sadness;0.119;-0.321;0.525;0.008
+emo_01113;text;es;Lo revisaré más tarde.;neutral;0.222;0.008;0.267;0.116
+emo_00466;text;en;This is truly infuriating.;anger;0.465;-0.618;0.752;0.134
+emo_01360;audio;en;I find it repulsive…;disgust;0.203;-0.422;0.313;0.216
+emo_02472;multimodal;en;I'm really happy about this!;joy;0.118;0.405;0.36;0.198
+emo_02146;video;en;That was really gross!!;disgust;0.038;-0.506;0.581;0.712
+emo_01105;multimodal;es;Me alegra muchísimo esta noticia;joy;0.664;0.638;0.599;0.433
+emo_01387;video;pt;Sinto muita incerteza;fear;0.088;-0.765;0.802;0.47
+emo_02000;text;es;Tengo miedo de lo que pase.;fear;0.23;-0.634;0.715;0.046
+emo_01452;audio;en;I updated the file!!;neutral;0.251;0.027;0.441;0.145
+emo_02092;multimodal;es;Actualicé el archivo;neutral;0.306;0.036;0.381;0.123
+emo_01860;video;es;Tengo miedo de lo que pase!;fear;0.27;-0.412;0.639;0.255
+emo_01171;audio;es;Estoy feliz por el resultado!!;joy;0.085;1.0;1.0;0.226
+emo_02099;video;es;Nada salió como esperaba…;sadness;0.177;-0.779;0.403;0.57
+emo_00817;audio;es;¡Qué día tan lindo!;joy;0.297;0.569;0.822;0.191
+emo_01068;text;en;Nothing went as planned;sadness;0.138;-0.794;0.291;0.037
+emo_00275;audio;es;No puedo creer la falta de respeto.;anger;0.234;-0.55;0.464;0.69
+emo_01702;text;es;Me dejó boquiabierta…;surprise;0.308;0.334;0.59;0.094
+emo_00866;audio;en;I can't believe the disrespect.;anger;0.214;-0.535;0.713;0.323
+emo_00102;audio;es;Siento mucha incertidumbre!;fear;0.519;-1.0;0.876;0.148
+emo_01614;text;es;Me alegra muchísimo esta noticia!;joy;0.022;0.926;0.771;0.043
+emo_00108;video;es;Estoy feliz por el resultado.;joy;0.301;0.477;0.69;0.402
+emo_02489;audio;en;I feel a lot of uncertainty!!;fear;0.148;-0.693;0.628;0.446
+emo_01484;text;es;Estoy feliz por el resultado!!;joy;0.219;0.535;0.593;0.012
+emo_01362;text;en;I can't believe the disrespect!;anger;0.449;-0.376;0.801;0.076
+emo_01223;text;pt;Esse resultado me alegra!!;joy;0.177;0.211;0.266;0.07
+emo_01369;text;en;I can't believe the disrespect!!;anger;0.251;-0.666;0.609;0.02
+emo_02173;text;en;Nothing went as planned…;sadness;0.147;-0.134;0.372;0.075
+emo_02373;audio;es;¡Qué día tan lindo!!;joy;0.468;0.386;0.904;0.102
+emo_01500;video;es;Qué sorpresa más grande!!;surprise;0.448;0.421;0.531;0.366
+emo_00713;text;es;No puedo creer la falta de respeto;anger;0.164;-0.369;0.858;0.021
+emo_00073;text;es;Estoy furiosa con la situación!;anger;0.205;-0.282;0.576;0.401
+emo_01801;multimodal;es;¡Qué día tan lindo!.;joy;0.248;0.341;0.631;0.341
+emo_02404;text;es;No puedo creer la falta de respeto…;anger;0.31;-0.362;0.586;0.077
+emo_00482;audio;es;Me invade la melancolía.;sadness;0.169;-0.689;0.219;0.331
+emo_01666;video;es;¡No lo vi venir!!!;surprise;0.146;0.626;0.629;0.376
+emo_01420;multimodal;en;I can't believe the disrespect!!;anger;0.207;-0.585;0.965;0.036
+emo_01172;multimodal;es;No me animo a salir…;fear;0.461;-0.551;0.716;0.198
+emo_02023;multimodal;en;I'll check it later…;neutral;0.058;0.104;0.427;0.058
+emo_01442;text;en;What a lovely day!;joy;0.258;0.821;0.594;0.166
+emo_00406;video;es;Actualicé el archivo.;neutral;0.307;-0.134;0.448;0.102
+emo_00758;audio;es;Estoy furiosa con la situación;anger;0.224;-0.885;0.988;0.054
+emo_01363;audio;es;Hoy me siento muy triste!;sadness;0.12;-0.262;0.247;0.08
+emo_01621;text;es;¡Qué día tan lindo!!!;joy;0.081;0.136;0.582;0.045
+emo_01612;audio;es;Qué sorpresa más grande;surprise;0.576;0.492;0.724;0.114
+emo_02221;video;es;Actualicé el archivo…;neutral;0.026;-0.07;0.113;0.132
+emo_00744;audio;en;Noted, thanks for the info…;neutral;0.01;-0.016;0.462;0.179
+emo_00807;multimodal;es;Me invade la melancolía…;sadness;0.351;-0.799;0.349;0.069
+emo_02309;text;es;Qué sorpresa más grande;surprise;0.115;0.478;0.873;0.013
+emo_01318;video;en;I'm afraid to go out;fear;0.318;-0.364;0.866;0.654
+emo_01897;audio;es;Qué sorpresa más grande;surprise;0.265;0.559;0.62;0.086
+emo_01507;audio;es;Qué sorpresa más grande.;surprise;0.475;0.836;0.79;0.311
+emo_00149;text;es;No me animo a salir!!;fear;0.316;-0.652;0.956;0.033
+emo_02112;text;es;Entendido, gracias por la información!!;neutral;0.097;0.13;0.468;0.107
+emo_01437;text;es;Tengo miedo de lo que pase!!;fear;0.346;-0.244;0.73;0.261
+emo_00693;audio;pt;Isso me dá nojo!;disgust;0.767;-0.538;0.61;0.117
+emo_00819;text;en;I updated the file!!;neutral;0.179;0.196;0.328;0.058
+emo_01757;multimodal;pt;Eu não esperava por isso!…;surprise;0.228;0.434;0.546;0.347
+emo_01654;text;es;Me alegra muchísimo esta noticia…;joy;0.588;0.123;0.481;0.008
+emo_01715;text;en;What a big surprise.;surprise;0.347;0.38;0.56;0.416
+emo_00702;text;es;Nada salió como esperaba;sadness;0.082;-0.433;0.863;0.115
+emo_02212;video;es;Estoy feliz por el resultado.;joy;0.473;0.269;0.702;0.561
+emo_00922;text;en;Noted, thanks for the info!!;neutral;0.076;0.021;0.249;0.014
+emo_00906;video;en;I'm scared of what might happen…;fear;0.147;-0.648;0.597;0.377
+emo_00455;text;pt;Isso me dá nojo.;disgust;0.038;-0.604;0.371;0.019
+emo_02394;text;es;Siento mucha incertidumbre;fear;0.303;-0.472;0.555;0.002
+emo_01794;audio;pt;Nada saiu como eu esperava;sadness;0.233;-0.628;0.525;0.323
+emo_01229;multimodal;es;¡No lo vi venir!.;surprise;0.641;0.768;0.523;0.272
+emo_00168;text;en;This result makes me smile…;joy;0.455;0.879;0.403;0.04
+emo_00731;text;es;Qué sorpresa más grande!!;surprise;0.299;0.32;0.953;0.275
+emo_01579;audio;en;Nothing went as planned…;sadness;0.152;-0.775;0.553;0.194
+emo_00027;text;es;Me invade la melancolía!;sadness;0.121;-0.895;0.451;0.077
+emo_01345;video;es;Estoy furiosa con la situación.;anger;0.087;-0.587;0.747;0.131
+emo_01524;text;en;What a lovely day!…;joy;0.41;0.602;0.838;0.032
+emo_00998;text;en;What a big surprise!!;surprise;0.299;0.496;0.704;0.16
+emo_01177;video;es;Siento mucha incertidumbre;fear;0.303;-0.989;0.756;0.169
+emo_01041;audio;es;Siento mucha incertidumbre!!;fear;0.485;-0.751;0.709;0.321
+emo_01622;text;es;Esto es realmente indignante!!;anger;0.341;-0.572;0.58;0.165
+emo_01256;text;es;Siento mucha incertidumbre!;fear;0.306;-0.594;0.909;0.054
+emo_01888;text;es;Me invade la melancolía!;sadness;0.081;-0.658;0.794;0.079
+emo_00042;text;en;I'm scared of what might happen!!;fear;0.528;-0.883;0.769;0.101
+emo_01245;video;es;¡No lo vi venir!!!;surprise;0.267;0.377;0.885;0.315
+emo_01627;text;en;I didn't see that coming!!!;surprise;0.185;1.0;0.638;0.217
+emo_02195;text;es;Qué sorpresa más grande!!;surprise;0.598;0.844;0.706;0.044
+emo_01376;video;es;¡Qué día tan lindo!!!;joy;0.173;0.338;0.347;0.413
+emo_01923;audio;es;¡Qué día tan lindo!.;joy;0.212;1.0;0.656;0.105
+emo_00610;audio;en;I can't believe the disrespect!!;anger;0.329;-0.299;0.872;0.367
+emo_01133;text;es;Tengo miedo de lo que pase…;fear;0.088;-0.342;0.76;0.068
+emo_02003;multimodal;es;¡No lo vi venir!.;surprise;0.115;0.297;0.8;0.225
+emo_00442;multimodal;en;This result makes me smile!!;joy;0.283;0.289;0.49;0.116
+emo_01353;text;en;This result makes me smile;joy;0.249;0.487;0.589;0.344
+emo_01943;video;es;Esto me da mucho asco;disgust;0.556;-0.688;0.313;0.203
+emo_00494;text;es;Me invade la melancolía;sadness;0.203;-0.866;0.435;0.024
+emo_01976;multimodal;es;No puedo creer la falta de respeto!;anger;0.47;-0.621;0.758;0.313
+emo_00237;text;pt;Que coisa desagradável…;disgust;0.332;-0.619;0.577;0.076
+emo_00552;video;es;No puedo creer la falta de respeto!!;anger;0.069;-0.462;0.945;0.144
+emo_00521;audio;es;¡No lo vi venir!.;surprise;0.365;0.542;0.679;0.301
+emo_02297;text;es;Estoy feliz por el resultado;joy;0.301;0.713;0.659;0.021
+emo_01233;text;es;Siento mucha incertidumbre!;fear;0.054;-0.696;0.632;0.075
+emo_01139;text;es;Tengo miedo de lo que pase;fear;0.326;-0.531;0.699;0.001
+emo_00721;multimodal;es;Me alegra muchísimo esta noticia!;joy;0.386;0.655;0.499;0.601
+emo_01908;text;es;Qué sorpresa más grande.;surprise;0.207;0.445;0.948;0.085
+emo_02209;text;en;I'm mad about the situation!;anger;0.534;-0.561;0.873;0.089
+emo_00059;text;es;Siento mucha incertidumbre!;fear;0.287;-0.483;0.552;0.065
+emo_00632;video;en;I feel a lot of uncertainty.;fear;0.228;-1.0;0.833;0.104
+emo_01182;text;es;Estoy feliz por el resultado!!;joy;0.518;0.472;0.383;0.052
+emo_01645;text;pt;Hoje estou muito triste!;sadness;0.13;-0.319;0.391;0.115
+emo_00593;text;es;Me alegra muchísimo esta noticia.;joy;0.222;0.663;1.0;0.075
+emo_02177;text;es;Lo revisaré más tarde.;neutral;0.148;0.001;0.43;0.144
+emo_00940;audio;pt;Hoje estou muito triste!;sadness;0.038;-0.631;0.336;0.131
+emo_02326;multimodal;es;Estoy feliz por el resultado!!;joy;0.392;0.54;0.573;0.208
+emo_01250;audio;en;What a lovely day!…;joy;0.48;0.857;0.322;0.187
+emo_00905;text;en;I'm really happy about this.;joy;0.188;0.206;0.772;0.069
+emo_01947;text;es;Estoy feliz por el resultado!!;joy;0.284;0.541;0.652;0.087
+emo_02399;audio;es;Me resulta repulsivo…;disgust;0.554;-0.855;0.504;0.409
+emo_02014;text;en;I'm really happy about this…;joy;0.355;0.658;0.733;0.109
+emo_01423;text;en;I'm really happy about this!!;joy;0.075;0.195;0.222;0.316
+emo_01996;audio;en;I'm afraid to go out.;fear;0.541;-0.794;0.55;0.095
+emo_01912;video;es;Entendido, gracias por la información.;neutral;0.036;-0.109;0.391;0.605
+emo_00707;text;en;I'll check it later…;neutral;0.067;0.039;0.32;0.036
+emo_01023;multimodal;es;¡No lo vi venir!.;surprise;0.436;0.626;0.76;0.307
+emo_00746;video;es;Me resulta repulsivo…;disgust;0.381;-0.884;0.393;0.503
+emo_01830;text;en;I can't believe the disrespect.;anger;0.066;-0.698;0.858;0.111
+emo_01713;video;es;Me resulta repulsivo!;disgust;0.3;-0.548;0.122;0.602
+emo_00514;video;es;Me resulta repulsivo;disgust;0.504;-0.58;0.481;0.305
+emo_00082;audio;en;This result makes me smile.;joy;0.58;0.754;0.767;0.188
+emo_02216;text;es;No me animo a salir;fear;0.415;-0.305;1.0;0.1
+emo_00915;audio;en;I'm mad about the situation…;anger;0.384;-0.492;0.705;0.558
+emo_02302;audio;es;Estoy furiosa con la situación.;anger;0.155;-0.954;0.829;0.196
+emo_01818;video;es;Entendido, gracias por la información…;neutral;0.092;-0.142;0.542;0.339
+emo_00151;multimodal;es;Nada salió como esperaba.;sadness;0.06;-0.358;0.547;0.324
+emo_00775;video;en;What a lovely day!!!;joy;0.396;0.498;0.528;0.243
+emo_00330;text;es;No puedo creer la falta de respeto.;anger;0.225;-0.241;0.72;0.024
+emo_00007;text;en;What a big surprise;surprise;0.272;0.267;0.898;0.251
+emo_00944;video;pt;Entendido, obrigado pela informação;neutral;0.003;-0.079;0.466;0.547
+emo_01595;video;es;Me dejó boquiabierta…;surprise;0.197;0.612;0.826;0.23
+emo_00735;text;es;Me resulta repulsivo;disgust;0.103;-0.311;0.454;0.058
+emo_00910;text;es;¡Qué día tan lindo!…;joy;0.433;0.304;0.74;0.022
+emo_00469;text;pt;Eu não esperava por isso!…;surprise;0.401;0.223;0.793;0.13
+emo_00182;text;en;What a big surprise;surprise;0.177;0.855;0.613;0.105
+emo_00165;text;en;This result makes me smile…;joy;0.284;0.711;0.634;0.161
+emo_00452;audio;en;I'm overwhelmed with sorrow;sadness;0.148;-0.594;0.468;0.549
+emo_00491;text;es;¡Qué día tan lindo!…;joy;0.1;0.444;0.683;0.092
+emo_01917;video;es;Nada salió como esperaba!;sadness;0.305;-0.71;0.244;0.643
+emo_01144;audio;es;Entendido, gracias por la información…;neutral;0.104;-0.048;0.261;0.523
+emo_01698;text;es;Hoy me siento muy triste.;sadness;0.273;-0.845;0.098;0.096
+emo_01112;text;es;Me invade la melancolía!;sadness;0.444;-0.438;0.783;0.154
+emo_02381;video;es;Estoy furiosa con la situación.;anger;0.328;-0.142;0.675;0.242
+emo_01476;audio;pt;Vou verificar depois!;neutral;0.043;-0.063;0.387;0.065
+emo_01488;audio;es;Estoy furiosa con la situación…;anger;0.087;-0.377;0.541;0.087
+emo_01714;text;es;¡No lo vi venir!!!;surprise;0.407;0.272;0.794;0.096
+emo_01821;text;es;Estoy furiosa con la situación…;anger;0.179;-0.62;0.841;0.112
+emo_02080;video;en;I didn't see that coming!!!;surprise;0.096;0.811;0.874;0.076
+emo_01850;audio;en;What a lovely day!;joy;0.35;0.485;0.303;0.064
+emo_01733;audio;es;Lo revisaré más tarde…;neutral;0.083;-0.022;0.333;0.211
+emo_01793;audio;es;Esto es realmente indignante!!;anger;0.39;-0.605;0.65;0.358
+emo_00328;audio;es;¡Qué día tan lindo!!!;joy;0.051;0.191;0.52;0.243
+emo_00443;text;es;Me alegra muchísimo esta noticia;joy;0.569;0.469;0.461;0.165
+emo_01593;text;es;No puedo creer la falta de respeto…;anger;0.112;-0.592;0.678;0.065
+emo_01382;text;en;I'm afraid to go out!!;fear;0.151;-0.243;0.759;0.083
+emo_00833;text;es;¡No lo vi venir!;surprise;0.311;0.898;0.78;0.034
+emo_02468;text;en;I find it repulsive!;disgust;0.059;-0.464;0.489;0.149
+emo_01892;text;es;Entendido, gracias por la información.;neutral;0.307;0.056;0.258;0.27
+emo_01311;text;en;I'm overwhelmed with sorrow!!;sadness;0.422;-0.462;0.395;0.019
+emo_00087;video;es;Qué sorpresa más grande;surprise;0.482;0.45;0.742;0.291
+emo_02441;audio;es;Siento mucha incertidumbre!!;fear;0.522;-0.782;0.623;0.087
+emo_00778;video;es;Estoy feliz por el resultado!;joy;0.599;0.549;0.391;0.344
+emo_02427;text;es;Estoy feliz por el resultado.;joy;0.27;0.616;0.682;0.037
+emo_00055;audio;es;No puedo creer la falta de respeto…;anger;0.096;-0.022;0.819;0.268
+emo_01876;audio;es;Estoy furiosa con la situación…;anger;0.199;-0.802;0.674;0.272
+emo_01288;text;es;Estoy furiosa con la situación…;anger;0.293;-0.954;0.809;0.144
+emo_01732;audio;es;Nada salió como esperaba!;sadness;0.492;-0.639;0.381;0.6
+emo_01802;video;pt;Que dia lindo!…;joy;0.207;1.0;0.496;0.213
+emo_01246;audio;es;Tengo miedo de lo que pase;fear;0.611;-0.7;0.609;0.195
+emo_00114;video;en;This is so disgusting…;disgust;0.42;-0.324;0.465;0.665
+emo_02342;text;pt;Estou com muita raiva…;anger;0.012;-0.753;0.911;0.186
+emo_00988;text;es;Entendido, gracias por la información;neutral;0.201;0.136;0.564;0.112
+emo_02262;audio;pt;Esse resultado me alegra!!;joy;0.204;0.703;0.526;0.268
+emo_02074;video;en;What a lovely day!;joy;0.201;0.615;0.278;0.15
+emo_01010;text;es;Me invade la melancolía!;sadness;0.421;-0.505;0.365;0.197
+emo_01199;video;pt;Esse resultado me alegra!!;joy;0.248;1.0;0.689;0.745
+emo_00590;text;es;Qué desagradable fue eso;disgust;0.231;-0.376;0.225;0.08
+emo_00769;text;en;I'm feeling very sad today…;sadness;0.411;-0.511;0.267;0.025
+emo_00018;audio;es;Hoy me siento muy triste.;sadness;0.07;-0.644;0.294;0.045
+emo_01043;text;es;Estoy furiosa con la situación!!;anger;0.409;-0.346;0.767;0.102
+emo_02041;video;es;Qué sorpresa más grande!!;surprise;0.169;0.706;0.679;0.735
+emo_00286;text;es;Qué desagradable fue eso…;disgust;0.216;-0.384;0.137;0.014
+emo_00429;text;en;This is so disgusting.;disgust;0.417;-0.915;0.222;0.149
+emo_01922;text;pt;Estou muito feliz com isso.;joy;0.551;0.132;0.377;0.1
+emo_01357;multimodal;es;Tengo miedo de lo que pase;fear;0.597;-0.417;0.478;0.07
+emo_00670;text;es;Me dejó boquiabierta.;surprise;0.117;1.0;0.797;0.09
+emo_00032;text;en;I feel a lot of uncertainty;fear;0.296;-0.535;0.567;0.098
+emo_00723;text;es;Me dejó boquiabierta!;surprise;0.182;0.907;0.892;0.191
+emo_00952;audio;en;I'm really happy about this!!;joy;0.099;0.54;0.723;0.253
+emo_01765;text;en;I didn't see that coming!;surprise;0.518;0.024;0.662;0.056
+emo_00215;video;es;No puedo creer la falta de respeto.;anger;0.768;-0.685;0.849;0.566
+emo_01790;audio;en;I'm afraid to go out!;fear;0.085;-0.488;0.938;0.109
+emo_01165;text;es;Hoy me siento muy triste!;sadness;0.317;-0.956;0.567;0.231
+emo_00327;audio;en;What a lovely day!!;joy;0.2;0.381;0.679;0.186
+emo_00561;video;es;Hoy me siento muy triste!!;sadness;0.294;-0.748;0.541;0.673
+emo_01087;audio;es;¡No lo vi venir!…;surprise;0.217;0.507;0.653;0.334
+emo_01831;multimodal;es;Entendido, gracias por la información;neutral;0.065;0.036;0.322;0.346
+emo_00342;text;en;Noted, thanks for the info!!;neutral;0.149;-0.145;0.32;0.129
+emo_00148;audio;es;Actualicé el archivo…;neutral;0.083;-0.159;0.302;0.503
+emo_01841;text;es;Lo revisaré más tarde!;neutral;0.075;0.231;0.214;0.028
+emo_01108;video;es;¡Qué día tan lindo!.;joy;0.436;0.19;0.363;0.579
+emo_00849;audio;es;Me invade la melancolía;sadness;0.473;-1.0;0.475;0.566
+emo_00967;video;es;Actualicé el archivo…;neutral;0.001;0.049;0.253;0.681
+emo_01073;text;en;I'm really happy about this.;joy;0.219;0.282;0.793;0.087
+emo_00156;text;es;Me invade la melancolía!!;sadness;0.046;-0.806;0.0;0.06
+emo_02142;audio;es;Me alegra muchísimo esta noticia!!;joy;0.194;0.663;0.653;0.545
+emo_02111;text;es;¡No lo vi venir!.;surprise;0.627;0.603;0.93;0.097
+emo_01003;video;pt;Vou verificar depois;neutral;0.035;0.037;0.328;0.596
+emo_01845;multimodal;es;Lo revisaré más tarde!!;neutral;0.03;-0.108;0.354;0.052
+emo_02093;text;es;Esto me da mucho asco;disgust;0.312;-0.755;0.437;0.032
+emo_01849;video;en;I feel a lot of uncertainty.;fear;0.098;-0.751;0.827;0.693
+emo_02210;multimodal;en;It left me speechless!;surprise;0.223;0.811;0.786;0.325
+emo_02353;audio;en;I'm mad about the situation…;anger;0.294;-0.437;0.611;0.173
+emo_01204;text;en;That was really gross!;disgust;0.266;-0.64;0.193;0.086
+emo_01633;audio;en;I find it repulsive;disgust;0.311;-0.358;0.519;0.331
+emo_02346;audio;es;Nada salió como esperaba!!;sadness;0.432;-0.892;0.677;0.244
+emo_01394;audio;es;Esto me da mucho asco.;disgust;0.179;-0.187;0.241;0.311
+emo_02352;multimodal;es;Me alegra muchísimo esta noticia;joy;0.432;0.807;0.455;0.267
+emo_02289;text;es;Entendido, gracias por la información;neutral;0.24;0.058;0.292;0.078
+emo_01981;text;es;Estoy feliz por el resultado;joy;0.185;1.0;0.764;0.097
+emo_02243;audio;es;Estoy feliz por el resultado…;joy;0.271;0.598;0.567;0.368
+emo_00939;text;pt;Hoje estou muito triste.;sadness;0.299;-0.451;0.382;0.052
+emo_02245;video;es;Hoy me siento muy triste…;sadness;0.384;-0.536;0.4;0.308
+emo_00347;audio;en;What a lovely day!!;joy;0.566;0.288;0.966;0.237
+emo_02085;audio;en;That was really gross.;disgust;0.244;-0.719;0.523;0.054
+emo_02475;audio;es;Esto es realmente indignante…;anger;0.332;-0.499;1.0;0.198
+emo_01419;text;en;It left me speechless…;surprise;0.493;0.748;0.944;0.069
+emo_00386;video;pt;Estou com muita raiva.;anger;0.104;-0.38;0.752;0.045
+emo_01581;text;en;I updated the file;neutral;0.093;0.025;0.297;0.166
+emo_02098;audio;es;¡Qué día tan lindo!…;joy;0.084;0.419;0.491;0.419
+emo_00244;text;es;Actualicé el archivo!;neutral;0.053;0.136;0.31;0.119
+emo_01623;audio;en;I can't believe the disrespect.;anger;0.155;-0.419;0.878;0.195
+emo_00937;text;es;Esto me da mucho asco!;disgust;0.196;-0.399;0.682;0.134
+emo_02222;audio;es;Hoy me siento muy triste!;sadness;0.185;0.339;0.077;0.07
+emo_00313;text;en;I updated the file;neutral;0.01;-0.101;0.456;0.047
+emo_02440;text;en;This result makes me smile.;joy;0.297;0.662;0.72;0.079
+emo_01525;text;en;I'm really happy about this…;joy;0.122;0.733;0.606;0.042
+emo_01333;text;en;I'm scared of what might happen!;fear;0.244;-0.306;0.855;0.005
+emo_00969;audio;en;Noted, thanks for the info!!;neutral;0.227;0.095;0.438;0.208
+emo_00661;text;es;Me alegra muchísimo esta noticia.;joy;0.226;0.374;0.471;0.019
+emo_00936;text;es;Qué sorpresa más grande.;surprise;0.435;0.396;0.704;0.17
+emo_00371;text;en;This is truly infuriating…;anger;0.537;-0.495;0.612;0.091
+emo_00567;text;es;Esto me da mucho asco…;disgust;0.387;-0.477;0.809;0.058
+emo_01958;text;es;Qué desagradable fue eso!!;disgust;0.39;-0.53;0.743;0.063
+emo_00825;audio;en;I'm really happy about this!!;joy;0.746;1.0;0.472;0.075
+emo_00983;text;es;Actualicé el archivo.;neutral;0.326;-0.175;0.171;0.015
+emo_01980;video;es;¡Qué día tan lindo!…;joy;0.117;0.645;0.55;0.09
+emo_01478;video;es;Estoy feliz por el resultado!;joy;0.443;0.873;0.496;0.055
+emo_02149;text;en;I'm mad about the situation!!;anger;0.294;-0.436;0.477;0.104
+emo_00814;multimodal;es;Nada salió como esperaba…;sadness;0.4;-0.804;0.391;0.479
+emo_00779;video;es;Me dejó boquiabierta…;surprise;0.411;0.964;0.873;0.17
+emo_01321;text;es;No me animo a salir;fear;0.071;-0.677;1.0;0.008
+emo_01522;multimodal;es;¡Qué día tan lindo!;joy;0.308;0.208;0.737;0.023
+emo_01053;multimodal;es;Tengo miedo de lo que pase.;fear;0.535;-0.993;1.0;0.206
+emo_01814;text;en;I didn't see that coming!…;surprise;0.333;0.492;0.707;0.087
+emo_01014;text;en;I'm mad about the situation!!;anger;0.189;-0.496;0.587;0.125
+emo_01402;text;es;Entendido, gracias por la información…;neutral;0.059;-0.149;0.102;0.212
+emo_01710;audio;es;Actualicé el archivo.;neutral;0.061;-0.039;0.342;0.14
+emo_02072;audio;en;This is truly infuriating;anger;0.544;-0.312;0.775;0.164
+emo_01754;text;es;Me alegra muchísimo esta noticia.;joy;0.373;0.173;0.385;0.093
+emo_00127;video;es;No me animo a salir;fear;0.469;-0.47;0.554;0.398
+emo_00888;text;es;Lo revisaré más tarde…;neutral;0.092;-0.12;0.411;0.053
+emo_02030;audio;es;Estoy feliz por el resultado;joy;0.443;0.686;0.528;0.299
+emo_01348;text;es;Actualicé el archivo;neutral;0.027;0.039;0.291;0.092
+emo_01008;video;es;¡Qué día tan lindo!;joy;0.293;0.938;0.928;0.157
+emo_00356;audio;es;Esto es realmente indignante.;anger;0.404;-0.742;0.44;0.083
+emo_01004;video;es;No me animo a salir!!;fear;0.151;-0.842;0.79;0.086
+emo_00683;text;es;Entendido, gracias por la información.;neutral;0.135;-0.158;0.33;0.008
+emo_00828;text;es;Me alegra muchísimo esta noticia;joy;0.477;0.149;0.77;0.055
+emo_01492;text;es;Me invade la melancolía!;sadness;0.401;-0.429;0.505;0.146
+emo_00985;video;es;Estoy feliz por el resultado!!;joy;0.118;0.797;0.599;0.579
+emo_01234;text;es;Estoy feliz por el resultado!!;joy;0.16;0.86;0.687;0.059
+emo_02122;audio;en;This result makes me smile…;joy;0.371;0.203;0.863;0.329
+emo_00141;multimodal;es;Siento mucha incertidumbre!!;fear;0.187;-0.998;1.0;0.123
+emo_00218;video;pt;Que grande surpresa…;surprise;0.307;0.42;1.0;0.66
+emo_02049;audio;en;I'm really happy about this;joy;0.034;0.612;0.581;0.118
+emo_01655;text;es;Nada salió como esperaba!!;sadness;0.199;-0.497;0.719;0.033
+emo_02219;video;es;Lo revisaré más tarde!!;neutral;0.065;0.019;0.746;0.423
+emo_01701;multimodal;en;I'm afraid to go out!;fear;0.261;-0.566;0.829;0.148
+emo_01454;audio;es;Hoy me siento muy triste…;sadness;0.454;-0.845;0.264;0.087
+emo_00023;text;es;Lo revisaré más tarde;neutral;0.154;-0.093;0.392;0.063
+emo_00712;audio;en;I'll check it later!!;neutral;0.0;0.046;0.205;0.039
+emo_01158;video;es;Qué sorpresa más grande…;surprise;0.348;0.707;0.79;0.75
+emo_01685;text;es;Me resulta repulsivo.;disgust;0.321;-0.195;0.162;0.363
+emo_00872;text;es;Nada salió como esperaba!;sadness;0.566;-0.4;0.557;0.04
+emo_01462;audio;es;Esto me da mucho asco.;disgust;0.159;-0.337;0.562;0.445
+emo_00011;text;es;Me alegra muchísimo esta noticia…;joy;0.156;0.68;0.519;0.114
+emo_01741;video;en;What a lovely day!;joy;0.281;0.614;0.954;0.347
+emo_02357;multimodal;es;Lo revisaré más tarde!;neutral;0.042;0.092;0.196;0.096
+emo_02324;text;es;Me resulta repulsivo;disgust;0.047;-0.504;0.116;0.042
+emo_01316;audio;es;Actualicé el archivo!!;neutral;0.038;-0.045;0.403;0.088
+emo_00755;text;es;Entendido, gracias por la información!!;neutral;0.2;0.151;0.362;0.131
+emo_00627;text;en;I can't believe the disrespect.;anger;0.027;-0.725;1.0;0.162
+emo_01729;video;es;Lo revisaré más tarde.;neutral;0.08;-0.021;0.23;0.081
+emo_01469;video;es;Actualicé el archivo.;neutral;0.195;-0.004;0.357;0.284
+emo_00130;audio;es;¡No lo vi venir!.;surprise;0.026;0.747;0.645;0.485
+emo_00844;multimodal;es;Me alegra muchísimo esta noticia!!;joy;0.339;0.389;0.653;0.139
+emo_00324;text;es;Actualicé el archivo;neutral;0.149;-0.082;0.291;0.039
+emo_02157;text;en;This is truly infuriating…;anger;0.219;-0.646;0.916;0.034
+emo_01449;multimodal;es;Estoy feliz por el resultado!;joy;0.591;0.274;0.647;0.168
+emo_01285;text;en;This result makes me smile!;joy;0.436;0.677;0.577;0.132
+emo_02422;text;en;I find it repulsive!;disgust;0.234;-0.679;0.55;0.021
+emo_00015;text;en;What a lovely day!;joy;0.384;0.846;0.615;0.189
+emo_02047;text;es;Me dejó boquiabierta.;surprise;0.274;0.342;0.595;0.189
+emo_00216;text;es;No me animo a salir;fear;0.234;-0.437;0.687;0.081
+emo_01625;text;en;What a big surprise;surprise;0.328;0.18;0.826;0.132
+emo_01938;video;en;What a big surprise;surprise;0.61;0.688;0.815;0.225
+emo_01183;audio;en;I'm really happy about this…;joy;0.242;0.765;0.512;0.329
+emo_01651;text;es;¡Qué día tan lindo!.;joy;0.138;0.772;0.935;0.036
+emo_01562;text;es;Nada salió como esperaba!!;sadness;0.048;-0.925;0.42;0.057
+emo_00865;text;pt;Que coisa desagradável;disgust;0.3;-0.49;0.228;0.132
+emo_00517;text;en;What a big surprise;surprise;0.042;0.487;0.792;0.348
+emo_00598;text;es;Qué desagradable fue eso…;disgust;0.395;-0.253;0.714;0.146
+emo_00196;text;es;¡No lo vi venir!!;surprise;0.029;0.719;0.807;0.029
+emo_01278;multimodal;es;Hoy me siento muy triste!;sadness;0.471;-0.741;0.553;0.106
+emo_00289;text;pt;Estou muito feliz com isso.;joy;0.108;0.673;0.407;0.033
+emo_00951;audio;es;Me alegra muchísimo esta noticia;joy;0.104;0.198;0.742;0.286
+emo_02351;audio;pt;Estou cheia de melancolia;sadness;0.098;-0.067;0.55;0.609
+emo_01855;multimodal;es;Me alegra muchísimo esta noticia!!;joy;0.398;0.458;0.582;0.062
+emo_02382;video;es;¡Qué día tan lindo!!;joy;0.285;0.803;0.478;0.109
+emo_01121;video;en;What a lovely day!!!;joy;0.192;0.288;0.599;0.338
+emo_01573;video;es;Me alegra muchísimo esta noticia!;joy;0.162;0.46;0.334;0.12
+emo_00550;video;es;Estoy feliz por el resultado!;joy;0.067;0.679;0.497;0.087
+emo_00157;audio;en;This result makes me smile…;joy;0.296;0.627;0.487;0.075
+emo_00420;video;es;Me invade la melancolía…;sadness;0.242;-0.511;0.314;0.127
+emo_00923;video;en;What a lovely day!…;joy;0.226;0.357;0.912;0.134
+emo_01642;video;es;Me dejó boquiabierta;surprise;0.167;0.634;0.973;0.249
+emo_00478;audio;es;Qué desagradable fue eso…;disgust;0.127;-1.0;0.354;0.646
+emo_01606;audio;en;What a lovely day!!!;joy;0.443;0.46;0.58;0.381
+emo_02270;audio;es;Me invade la melancolía.;sadness;0.126;-0.592;0.513;0.268
+emo_01472;video;es;Me dejó boquiabierta;surprise;0.111;0.303;1.0;0.407
+emo_00554;audio;es;No me animo a salir!!;fear;0.251;-0.49;0.832;0.318
+emo_01203;text;es;Lo revisaré más tarde…;neutral;0.162;-0.018;0.133;0.126
+emo_00391;multimodal;es;¡Qué día tan lindo!…;joy;0.187;0.453;0.574;0.047
+emo_00579;text;es;Lo revisaré más tarde!;neutral;0.115;-0.113;0.47;0.266
+emo_02314;video;es;Me invade la melancolía.;sadness;0.56;-0.92;0.267;0.455
+emo_02368;audio;es;Tengo miedo de lo que pase!;fear;0.417;-0.212;0.887;0.118
+emo_02267;audio;en;This result makes me smile.;joy;0.276;0.82;0.639;0.286
+emo_00821;video;es;¡No lo vi venir!!!;surprise;0.301;0.625;0.989;0.167
+emo_02486;multimodal;es;Me resulta repulsivo…;disgust;0.415;-0.647;0.482;0.228
+emo_01007;audio;pt;Não acredito na falta de respeito!;anger;0.411;-0.431;0.689;0.212
+emo_01249;multimodal;es;¡No lo vi venir!;surprise;0.585;0.954;0.649;0.098
+emo_02059;audio;pt;Atualizei o arquivo;neutral;0.15;-0.046;0.214;0.171
+emo_00665;text;es;Tengo miedo de lo que pase…;fear;0.7;-0.896;0.417;0.09
+emo_02463;audio;es;Entendido, gracias por la información;neutral;0.009;-0.002;0.514;0.433
+emo_00143;text;en;I feel a lot of uncertainty;fear;0.054;-0.46;0.771;0.045
+emo_02175;text;es;¡Qué día tan lindo!…;joy;0.079;0.82;0.691;0.197
+emo_01826;audio;pt;Eu não esperava por isso!!!;surprise;0.127;0.693;0.955;0.752
+emo_00422;video;en;I'm overwhelmed with sorrow!!;sadness;0.3;-0.559;0.46;0.035
+emo_00800;multimodal;en;What a lovely day!!;joy;0.449;0.602;0.366;0.063
+emo_00616;multimodal;en;It left me speechless!;surprise;0.345;0.624;0.532;0.258
+emo_01319;text;en;That was really gross!;disgust;0.374;-0.727;0.431;0.113
+emo_00296;audio;es;Me alegra muchísimo esta noticia!!;joy;0.33;0.85;0.659;0.353
+emo_00402;multimodal;en;I'll check it later!;neutral;0.048;-0.114;0.459;0.385
+emo_00089;video;es;Siento mucha incertidumbre.;fear;0.061;-0.417;0.782;0.712
+emo_02036;text;es;Qué sorpresa más grande.;surprise;0.138;0.855;0.829;0.053
+emo_02460;text;en;I'm overwhelmed with sorrow…;sadness;0.397;-0.546;0.522;0.091
+emo_00132;text;en;I can't believe the disrespect!!;anger;0.338;-0.305;0.686;0.053
+emo_01574;video;en;I updated the file.;neutral;0.291;-0.121;0.466;0.5
+emo_01563;video;en;What a lovely day!;joy;0.231;0.47;0.375;0.294
+emo_01829;video;es;Esto me da mucho asco!;disgust;0.586;-0.683;0.688;0.386
+emo_01403;text;pt;Esse resultado me alegra.;joy;0.284;0.567;0.413;0.151
+emo_02053;text;es;Lo revisaré más tarde.;neutral;0.094;0.063;0.424;0.024
+emo_02168;text;en;I'm mad about the situation!;anger;0.247;-0.405;0.815;0.129
+emo_02002;text;es;¡Qué día tan lindo!;joy;0.401;0.58;0.525;0.155
+emo_00725;audio;es;Estoy feliz por el resultado!;joy;0.08;0.393;0.497;0.331
+emo_01315;text;es;Me invade la melancolía;sadness;0.316;-0.314;0.039;0.079
+emo_01768;text;es;Hoy me siento muy triste!!;sadness;0.098;-0.513;0.49;0.054
+emo_00270;text;en;I'm overwhelmed with sorrow…;sadness;0.64;-0.748;0.256;0.082
+emo_01781;text;es;Me invade la melancolía!!;sadness;0.097;-0.291;0.466;0.24
+emo_02068;text;es;Estoy furiosa con la situación.;anger;0.59;-0.995;0.63;0.29
+emo_01373;video;es;Actualicé el archivo!;neutral;0.013;-0.18;0.368;0.337
+emo_00918;multimodal;en;I find it repulsive…;disgust;0.33;-0.628;0.551;0.189
+emo_01611;video;es;Lo revisaré más tarde;neutral;0.234;-0.019;0.456;0.166
+emo_01320;text;es;Me alegra muchísimo esta noticia.;joy;0.537;0.378;0.455;0.107
+emo_02139;text;en;I find it repulsive!!;disgust;0.197;-0.971;0.318;0.024
+emo_02022;audio;es;Me dejó boquiabierta…;surprise;0.261;0.784;0.65;0.176
+emo_01594;text;pt;Fiquei sem palavras…;surprise;0.139;-0.297;0.93;0.025
+emo_02491;text;pt;Estou muito feliz com isso.;joy;0.559;0.509;0.339;0.016
+emo_00376;text;es;¡No lo vi venir!!;surprise;0.304;0.233;0.969;0.034
+emo_00334;text;es;Nada salió como esperaba!;sadness;0.033;-0.654;0.306;0.148
+emo_01792;video;es;Me invade la melancolía…;sadness;0.457;-0.695;0.492;0.369
+emo_02349;audio;en;That was really gross.;disgust;0.047;-0.445;0.285;0.232
+emo_01119;text;en;I'm feeling very sad today.;sadness;0.245;-0.46;0.479;0.036
+emo_01443;audio;es;Me dejó boquiabierta…;surprise;0.18;0.163;0.511;0.209
+emo_00911;audio;es;Estoy furiosa con la situación!!;anger;0.378;-0.8;0.729;0.366
+emo_00777;text;en;I feel a lot of uncertainty!;fear;0.371;-0.524;0.754;0.238
+emo_01744;text;es;Actualicé el archivo!;neutral;0.044;0.067;0.286;0.145
+emo_00329;text;es;No puedo creer la falta de respeto…;anger;0.032;-0.666;0.806;0.078
+emo_01343;video;es;Esto me da mucho asco!!;disgust;0.116;-0.763;0.371;0.213
+emo_00321;audio;pt;Nada saiu como eu esperava;sadness;0.328;-0.603;0.412;0.106
+emo_02011;text;es;Hoy me siento muy triste!!;sadness;0.436;-0.542;0.665;0.1
+emo_00013;video;es;Siento mucha incertidumbre.;fear;0.231;-0.402;0.659;0.647
+emo_00898;video;en;I'm feeling very sad today;sadness;0.255;-0.579;0.537;0.518
+emo_00172;text;es;Tengo miedo de lo que pase!;fear;0.498;-0.451;0.882;0.104
+emo_00261;audio;es;Estoy feliz por el resultado.;joy;0.109;-0.004;0.987;0.257
+emo_02403;text;es;Siento mucha incertidumbre!;fear;0.086;-0.623;0.488;0.072
+emo_00690;text;en;I find it repulsive.;disgust;0.156;-0.334;0.357;0.189
+emo_00902;text;es;Tengo miedo de lo que pase!;fear;0.707;-0.524;0.4;0.064
+emo_00259;audio;en;I'm mad about the situation!!;anger;0.151;-0.208;0.955;0.292
+emo_00845;text;es;Entendido, gracias por la información!!;neutral;0.077;-0.037;0.419;0.045
+emo_02303;audio;pt;Hoje estou muito triste;sadness;0.247;-0.71;0.515;0.21
+emo_00139;text;pt;Isso me dá nojo;disgust;0.244;-0.817;0.547;0.048
+emo_00320;text;es;No me animo a salir!!;fear;0.218;-0.454;0.415;0.085
+emo_00654;video;es;Nada salió como esperaba;sadness;0.253;-1.0;0.468;0.242
+emo_02203;text;en;I can't believe the disrespect…;anger;0.5;-0.729;0.594;0.145
+emo_01815;text;pt;Não acredito na falta de respeito…;anger;0.383;-0.606;0.979;0.063
+emo_00559;video;es;Me invade la melancolía.;sadness;0.281;-0.575;0.297;0.474
+emo_00140;multimodal;en;Noted, thanks for the info.;neutral;0.376;-0.044;0.496;0.263
+emo_00113;multimodal;es;Tengo miedo de lo que pase!;fear;0.692;-0.662;0.806;0.238
+emo_00532;multimodal;es;¡Qué día tan lindo!…;joy;0.402;0.659;0.8;0.15
+emo_00225;text;es;Estoy furiosa con la situación.;anger;0.193;-0.648;0.661;0.04
+emo_00724;video;es;¡Qué día tan lindo!…;joy;0.087;0.614;0.564;0.308
+emo_02320;text;es;Lo revisaré más tarde.;neutral;0.128;-0.175;0.513;0.139
+emo_02137;text;es;Lo revisaré más tarde.;neutral;0.126;0.082;0.311;0.02
+emo_01434;audio;es;No puedo creer la falta de respeto;anger;0.262;-0.234;0.828;0.517
+emo_00326;video;en;I feel a lot of uncertainty;fear;0.428;-0.527;0.793;0.426
+emo_01324;text;es;Me invade la melancolía;sadness;0.388;-0.4;0.517;0.06
+emo_01940;text;es;Nada salió como esperaba;sadness;0.291;-0.279;0.675;0.056
+emo_01459;text;es;¡Qué día tan lindo!;joy;0.041;0.295;0.674;0.109
+emo_01928;text;es;Qué desagradable fue eso.;disgust;0.272;-0.475;0.295;0.046
+emo_02249;audio;es;Me alegra muchísimo esta noticia.;joy;0.422;0.454;0.824;0.378
+emo_00715;text;es;Qué desagradable fue eso!!;disgust;0.227;-0.75;0.459;0.016
+emo_00847;text;es;¡Qué día tan lindo!…;joy;0.349;0.724;0.505;0.054
+emo_00194;audio;es;Lo revisaré más tarde…;neutral;0.07;-0.172;0.247;0.354
+emo_01926;text;es;Estoy feliz por el resultado;joy;0.538;0.279;0.975;0.166
+emo_00574;audio;es;Esto me da mucho asco!!;disgust;0.083;-0.564;0.451;0.592
+emo_00947;text;en;I'm overwhelmed with sorrow…;sadness;0.091;-0.398;0.324;0.094
+emo_00504;video;en;I'm mad about the situation.;anger;0.329;-1.0;0.64;0.293
+emo_01808;text;en;I'm mad about the situation.;anger;0.377;-0.317;0.741;0.18
+emo_02408;text;es;Entendido, gracias por la información;neutral;0.479;0.025;0.197;0.015
+emo_00646;video;es;Hoy me siento muy triste!!;sadness;0.39;-0.555;0.0;0.512
+emo_00004;audio;pt;Hoje estou muito triste;sadness;0.398;-0.273;0.385;0.061
+emo_01778;text;es;Esto es realmente indignante;anger;0.106;-0.827;0.835;0.103
+emo_00468;video;es;¡No lo vi venir!.;surprise;0.451;0.691;0.74;0.668
+emo_01346;text;en;This result makes me smile;joy;0.3;0.667;0.183;0.228
+emo_00006;text;es;Me alegra muchísimo esta noticia…;joy;0.257;0.519;0.831;0.043
+emo_02032;audio;es;Nada salió como esperaba.;sadness;0.305;-0.648;0.181;0.307
+emo_00920;text;es;Tengo miedo de lo que pase…;fear;0.151;-0.439;0.507;0.094
+emo_00548;audio;es;Estoy feliz por el resultado!;joy;0.259;0.325;0.496;0.43
+emo_00229;video;es;Me alegra muchísimo esta noticia!!;joy;0.015;0.988;0.523;0.585
+emo_01064;text;es;Siento mucha incertidumbre!!;fear;0.547;-0.303;0.84;0.125
+emo_00543;text;es;Entendido, gracias por la información!!;neutral;0.104;-0.179;0.321;0.27
+emo_00243;multimodal;es;Estoy furiosa con la situación!;anger;0.493;-0.254;0.918;0.451
+emo_00899;text;es;Lo revisaré más tarde;neutral;0.13;0.062;0.208;0.072
+emo_01755;multimodal;es;¡Qué día tan lindo!;joy;0.477;0.366;0.773;0.071
+emo_01161;video;es;Estoy feliz por el resultado!;joy;0.233;0.894;0.664;0.365
+emo_01833;audio;es;No puedo creer la falta de respeto;anger;0.215;-0.587;0.648;0.198
+emo_01689;audio;en;I feel a lot of uncertainty!;fear;0.231;-0.646;0.744;0.099
+emo_01810;text;en;Nothing went as planned…;sadness;0.102;-0.121;0.647;0.043
+emo_00843;text;en;What a lovely day!!;joy;0.259;0.989;0.448;0.027
+emo_01374;text;en;I updated the file!!;neutral;0.095;0.025;0.608;0.377
+emo_02108;multimodal;es;Hoy me siento muy triste;sadness;0.15;-0.531;0.067;0.097
+emo_02113;text;es;Esto es realmente indignante!!;anger;0.294;-0.167;0.53;0.351
+emo_01527;text;es;¡Qué día tan lindo!;joy;0.37;0.566;0.428;0.122
+emo_00277;video;es;¡Qué día tan lindo!…;joy;0.129;0.311;0.322;0.065
+emo_00662;multimodal;es;Me alegra muchísimo esta noticia;joy;0.709;0.364;0.767;0.295
+emo_01827;text;es;Me alegra muchísimo esta noticia!!;joy;0.32;0.854;0.736;0.044
+emo_02117;text;en;I didn't see that coming!!!;surprise;0.714;0.677;0.855;0.033
+emo_02358;text;pt;Atualizei o arquivo;neutral;0.051;0.091;0.241;0.048
+emo_01859;video;es;Actualicé el archivo!!;neutral;0.134;0.197;0.539;0.637
+emo_00315;video;es;Esto es realmente indignante!!;anger;0.278;-0.584;0.534;0.177
+emo_01467;multimodal;es;No me animo a salir!!;fear;0.287;-0.635;0.762;0.251
+emo_01344;video;es;Qué sorpresa más grande.;surprise;0.456;0.311;0.731;0.329
+emo_01846;text;es;Estoy feliz por el resultado!;joy;0.426;0.758;0.533;0.106
+emo_00692;text;pt;Estou muito feliz com isso…;joy;0.302;0.334;0.47;0.023
+emo_01542;text;es;Qué sorpresa más grande.;surprise;0.119;0.4;0.814;0.244
+emo_00613;audio;en;I didn't see that coming!!!;surprise;0.303;0.786;0.812;0.149
+emo_00425;text;es;Esto es realmente indignante.;anger;0.042;-0.881;0.828;0.127
+emo_01578;audio;es;Nada salió como esperaba…;sadness;0.03;-0.557;0.623;0.198
+emo_00595;video;es;Me invade la melancolía.;sadness;0.075;-0.574;0.407;0.524
+emo_02476;video;es;Estoy furiosa con la situación.;anger;0.498;-0.442;0.732;0.16
+emo_01951;text;es;¡No lo vi venir!!;surprise;0.477;0.52;0.841;0.146
+emo_00623;text;es;Qué sorpresa más grande.;surprise;0.388;1.0;0.816;0.334
+emo_01806;video;es;¡No lo vi venir!…;surprise;0.128;0.458;0.711;0.708
+emo_01494;text;es;¡Qué día tan lindo!.;joy;0.189;0.467;0.538;0.109
+emo_02239;text;es;Me resulta repulsivo!;disgust;0.195;-0.206;0.445;0.078
+emo_00228;text;es;Lo revisaré más tarde.;neutral;0.015;-0.101;0.387;0.126
+emo_02323;audio;es;Esto es realmente indignante;anger;0.309;-0.818;0.72;0.409
+emo_01170;text;es;Estoy feliz por el resultado…;joy;0.384;0.36;0.315;0.018
+emo_02038;text;en;I'm mad about the situation!;anger;0.385;-0.726;0.57;0.145
+emo_01703;text;es;Hoy me siento muy triste!;sadness;0.208;-0.73;0.845;0.114
+emo_00067;text;es;Estoy furiosa con la situación!!;anger;0.232;-0.839;0.769;0.087
+emo_01418;text;es;Entendido, gracias por la información!;neutral;0.154;0.168;0.344;0.056
+emo_02255;video;en;Nothing went as planned.;sadness;0.541;-0.47;0.537;0.651
+emo_00025;text;en;I updated the file;neutral;0.064;-0.094;0.355;0.077
+emo_01236;text;es;¡No lo vi venir!…;surprise;0.385;0.121;0.762;0.073
+emo_02464;audio;en;Nothing went as planned.;sadness;0.422;-0.565;0.098;0.115
+emo_00145;text;es;Esto es realmente indignante!!;anger;0.445;-0.72;0.842;0.129
+emo_00537;video;es;Estoy feliz por el resultado.;joy;0.578;0.672;0.586;0.48
+emo_00812;video;en;I'll check it later;neutral;0.005;0.037;0.235;0.263
+emo_01736;video;es;Siento mucha incertidumbre;fear;0.197;-1.0;0.66;0.099
+emo_01498;text;es;¡Qué día tan lindo!;joy;0.375;0.545;0.567;0.121
+emo_00086;text;en;I can't believe the disrespect!;anger;0.06;-0.492;0.863;0.065
+emo_01255;audio;es;Esto es realmente indignante…;anger;0.226;-0.517;1.0;0.381
+emo_02208;video;es;No puedo creer la falta de respeto!;anger;0.373;-0.591;0.925;0.279
+emo_02362;text;en;I'm mad about the situation;anger;0.146;-0.418;0.786;0.103
+emo_02067;text;es;¡Qué día tan lindo!!;joy;0.407;0.572;0.749;0.17
+emo_01670;video;es;¡Qué día tan lindo!!!;joy;0.55;0.521;0.653;0.036
+emo_00485;audio;es;Esto me da mucho asco!;disgust;0.194;-0.361;0.165;0.084
+emo_02227;text;pt;Fiquei sem palavras!;surprise;0.325;0.42;0.788;0.039
+emo_02387;text;es;Me alegra muchísimo esta noticia!!;joy;0.039;0.587;0.768;0.026
+emo_00739;text;en;This result makes me smile!!;joy;0.283;0.735;0.737;0.08
+emo_01771;text;en;This result makes me smile;joy;0.324;0.505;0.584;0.032
+emo_02189;video;es;No puedo creer la falta de respeto.;anger;0.043;-1.0;0.666;0.538
+emo_02462;video;es;Hoy me siento muy triste…;sadness;0.204;-0.526;0.497;0.139
+emo_01743;video;en;I'm afraid to go out.;fear;0.328;-0.792;0.462;0.307
+emo_00363;text;pt;Sinto muita incerteza.;fear;0.43;-0.629;0.857;0.026
+emo_00750;audio;en;I find it repulsive;disgust;0.302;-0.343;0.363;0.108
+emo_02106;text;en;This result makes me smile…;joy;0.084;0.666;0.526;0.171
+emo_01647;text;es;Entendido, gracias por la información.;neutral;0.059;-0.198;0.381;0.123
+emo_01027;video;pt;Atualizei o arquivo;neutral;0.043;-0.045;0.498;0.259
+emo_01031;text;es;Siento mucha incertidumbre;fear;0.18;-0.62;0.645;0.067
+emo_01869;text;es;Siento mucha incertidumbre;fear;0.432;-0.184;0.755;0.175
+emo_01336;audio;es;Me dejó boquiabierta.;surprise;0.301;0.435;0.771;0.32
+emo_02060;audio;pt;Vou verificar depois.;neutral;0.093;-0.047;0.327;0.082
+emo_01895;audio;pt;Isso é realmente revoltante…;anger;0.157;-0.658;0.72;0.315
+emo_00666;text;es;¡No lo vi venir!!!;surprise;0.174;0.575;0.727;0.052
+emo_00365;multimodal;es;No puedo creer la falta de respeto;anger;0.488;-0.96;0.615;0.259
+emo_02293;text;es;¡Qué día tan lindo!!;joy;0.211;0.669;0.517;0.056
+emo_01240;text;es;Lo revisaré más tarde!;neutral;0.059;-0.105;0.361;0.176
+emo_00078;text;en;I'm overwhelmed with sorrow.;sadness;0.35;-0.399;0.382;0.18
+emo_00028;audio;pt;Esse resultado me alegra…;joy;0.224;0.832;0.65;0.657
+emo_00474;video;en;This is so disgusting.;disgust;0.344;-0.47;0.405;0.442
+emo_00526;text;es;¡Qué día tan lindo!…;joy;0.639;0.526;0.278;0.073
+emo_00726;video;en;That was really gross…;disgust;0.467;-0.838;0.191;0.103
+emo_00056;multimodal;pt;Acho repulsivo!;disgust;0.135;-0.339;0.385;0.027
+emo_00639;text;es;Me alegra muchísimo esta noticia!;joy;0.431;0.68;0.341;0.151
+emo_00303;audio;pt;Que grande surpresa.;surprise;0.28;0.596;0.726;0.042
+emo_00719;text;en;What a lovely day!…;joy;0.269;0.712;0.652;0.062
+emo_01872;text;es;Me alegra muchísimo esta noticia…;joy;0.301;0.526;1.0;0.077
+emo_00625;audio;en;I'm really happy about this.;joy;0.117;0.787;0.454;0.272
+emo_00008;video;es;¡No lo vi venir!;surprise;0.404;0.258;0.64;0.336
+emo_01281;audio;es;¡No lo vi venir!;surprise;0.139;0.359;0.756;0.091
+emo_00804;audio;es;¡No lo vi venir!.;surprise;0.346;0.405;0.934;0.267
+emo_01050;text;es;Actualicé el archivo;neutral;0.006;0.006;0.411;0.17
+emo_00337;video;pt;Nada saiu como eu esperava.;sadness;0.078;-0.445;0.471;0.242
+emo_01597;text;es;¡Qué día tan lindo!!!;joy;0.306;0.327;0.692;0.1
+emo_00048;audio;es;Siento mucha incertidumbre!;fear;0.127;-0.47;0.813;0.128
+emo_02153;video;es;Entendido, gracias por la información!!;neutral;0.164;0.016;0.341;0.225
+emo_00107;text;es;Hoy me siento muy triste…;sadness;0.49;-0.293;0.661;0.081
+emo_00350;audio;es;Qué desagradable fue eso;disgust;0.216;-0.474;0.685;0.288
+emo_01080;multimodal;es;Nada salió como esperaba…;sadness;0.509;-0.598;0.514;0.313
+emo_00239;audio;pt;Estou muito feliz com isso!;joy;0.435;0.506;0.584;0.167
+emo_00214;text;es;Qué sorpresa más grande.;surprise;0.466;0.321;0.958;0.001
+emo_01145;text;en;It left me speechless.;surprise;0.322;0.376;0.703;0.056
+emo_02380;video;en;I'm really happy about this!!;joy;0.415;-0.004;0.828;0.383
+emo_01762;video;en;This result makes me smile.;joy;0.433;0.527;0.55;0.062
+emo_00794;audio;es;Actualicé el archivo!;neutral;0.208;-0.116;0.224;0.427
+emo_01097;text;es;¡Qué día tan lindo!.;joy;0.628;0.419;0.442;0.026
+emo_02207;text;en;Nothing went as planned!;sadness;0.518;-0.36;0.393;0.024
+emo_01740;text;es;Entendido, gracias por la información!!;neutral;0.115;-0.161;0.344;0.209
+emo_02223;text;es;Estoy feliz por el resultado.;joy;0.068;0.694;1.0;0.234
+emo_00346;audio;es;Siento mucha incertidumbre.;fear;0.58;-0.416;0.795;0.555
+emo_00524;video;es;No puedo creer la falta de respeto!!;anger;0.123;-0.899;0.811;0.257
+emo_00233;audio;es;Qué desagradable fue eso!;disgust;0.547;-0.778;0.475;0.175
+emo_00645;text;es;No me animo a salir!;fear;0.164;-0.606;1.0;0.173
+emo_01918;audio;es;Lo revisaré más tarde!;neutral;0.194;-0.186;0.469;0.107
+emo_02171;audio;es;No puedo creer la falta de respeto;anger;0.325;-0.621;0.574;0.237
+emo_01429;audio;en;Nothing went as planned.;sadness;0.347;-0.396;0.413;0.613
+emo_00534;audio;es;Qué sorpresa más grande;surprise;0.374;0.772;0.831;0.404
+emo_02172;text;en;Noted, thanks for the info!;neutral;0.13;0.017;0.472;0.021
+emo_00604;text;es;Me resulta repulsivo;disgust;0.109;-0.393;0.524;0.183
+emo_01490;text;en;I find it repulsive.;disgust;0.289;-0.382;0.442;0.127
+emo_01858;text;en;I'm feeling very sad today…;sadness;0.139;-0.518;0.366;0.037
+emo_01427;text;en;I'll check it later!!;neutral;0.284;0.236;0.269;0.125
+emo_01075;multimodal;en;I'm feeling very sad today;sadness;0.196;-0.498;0.871;0.257
+emo_02006;video;es;Nada salió como esperaba;sadness;0.509;-0.136;0.369;0.295
+emo_00061;text;en;I updated the file!!;neutral;0.179;-0.006;0.261;0.24
+emo_01941;text;en;I didn't see that coming!;surprise;0.327;0.858;0.773;0.011
+emo_00093;video;es;¡No lo vi venir!…;surprise;0.524;0.418;0.948;0.069
+emo_00667;text;pt;Que coisa desagradável!;disgust;0.27;-0.729;0.619;0.009
+emo_01721;text;es;Me dejó boquiabierta!;surprise;0.307;0.911;0.941;0.013
+emo_02247;text;es;Me resulta repulsivo!;disgust;0.099;-1.0;0.205;0.048
+emo_00281;video;es;Entendido, gracias por la información.;neutral;0.042;0.19;0.097;0.363
+emo_01720;text;es;Nada salió como esperaba…;sadness;0.12;-0.788;0.462;0.03
+emo_01726;text;en;This result makes me smile!!;joy;0.42;0.105;0.456;0.183
+emo_00360;audio;es;Estoy furiosa con la situación;anger;0.516;-0.683;0.739;0.157
+emo_01749;video;es;Entendido, gracias por la información!!;neutral;0.083;-0.049;0.277;0.369
+emo_01544;text;en;I'm overwhelmed with sorrow…;sadness;0.313;-0.231;0.399;0.383
+emo_01398;text;en;Nothing went as planned;sadness;0.272;-0.232;0.257;0.053
+emo_01804;text;es;No puedo creer la falta de respeto.;anger;0.224;-0.706;0.624;0.074
+emo_00848;multimodal;es;¡No lo vi venir!!;surprise;0.036;0.193;0.917;0.014
+emo_01207;audio;en;Nothing went as planned…;sadness;0.208;-0.651;0.54;0.204
+emo_02263;video;en;I find it repulsive!!;disgust;0.283;-0.512;0.649;0.045
+emo_00761;text;es;Me dejó boquiabierta…;surprise;0.051;0.736;0.734;0.01
+emo_00111;text;en;I updated the file;neutral;0.09;-0.076;0.218;0.109
+emo_00043;text;en;What a lovely day!!;joy;0.299;0.3;0.42;0.072
+emo_00126;text;pt;Tenho receio de sair;fear;0.309;-0.547;0.939;0.283
+emo_00205;audio;en;I updated the file;neutral;0.087;0.057;0.213;0.15
+emo_01474;text;en;Noted, thanks for the info.;neutral;0.006;-0.025;0.471;0.02
+emo_00053;multimodal;en;I'm really happy about this!;joy;0.37;0.3;0.618;0.439
+emo_00546;text;en;I'm really happy about this!;joy;0.076;0.705;0.502;0.254
+emo_00069;text;en;I updated the file!;neutral;0.026;-0.108;0.549;0.232
+emo_02224;text;es;Me invade la melancolía…;sadness;0.084;-0.621;0.832;0.119
+emo_01952;text;es;Esto es realmente indignante.;anger;0.645;-0.711;0.62;0.308
+emo_02198;video;es;Me dejó boquiabierta…;surprise;0.285;0.603;0.661;0.777
+emo_01909;text;es;¡No lo vi venir!.;surprise;0.467;0.625;0.785;0.034
+emo_01425;multimodal;pt;Estou com muita raiva…;anger;0.351;-0.368;0.821;0.52
+emo_00184;video;es;Lo revisaré más tarde.;neutral;0.01;-0.049;0.444;0.718
+emo_00138;video;en;I'm really happy about this…;joy;0.263;0.236;0.561;0.502
+emo_00900;text;es;No me animo a salir…;fear;0.591;-0.474;0.821;0.097
+emo_00797;multimodal;en;I'm really happy about this;joy;0.376;0.705;0.72;0.08
+emo_00133;text;es;Me alegra muchísimo esta noticia!!;joy;0.142;0.655;0.75;0.121
+emo_00081;video;es;Estoy feliz por el resultado…;joy;0.138;1.0;0.593;0.27
+emo_01587;audio;es;Esto es realmente indignante…;anger;0.207;-0.871;0.641;0.084
+emo_02158;text;es;Esto es realmente indignante;anger;0.248;-1.0;0.673;0.11
+emo_00759;video;es;Estoy furiosa con la situación…;anger;0.373;-0.604;0.885;0.382
+emo_00542;audio;pt;Que coisa desagradável…;disgust;0.312;-0.85;0.574;0.235
+emo_01020;text;es;Estoy feliz por el resultado.;joy;0.562;0.649;0.542;0.129
+emo_01767;video;en;I'll check it later!;neutral;0.085;0.213;0.277;0.767
+emo_00984;text;pt;Estou muito feliz com isso;joy;0.393;0.608;0.308;0.157
+emo_02232;text;es;No puedo creer la falta de respeto…;anger;0.259;-0.253;0.799;0.008
+emo_00166;video;es;Entendido, gracias por la información…;neutral;0.004;0.059;0.57;0.174
+emo_00249;multimodal;en;This is truly infuriating!!;anger;0.255;-0.344;0.599;0.109
+emo_01332;video;en;I find it repulsive…;disgust;0.208;-0.518;0.443;0.182
+emo_00447;multimodal;es;Hoy me siento muy triste;sadness;0.024;-0.01;0.306;0.112
+emo_01777;audio;es;Me dejó boquiabierta!!;surprise;0.504;0.345;0.326;0.136
+emo_00859;audio;en;What a lovely day!…;joy;0.469;0.274;0.58;0.491
+emo_01359;text;es;Lo revisaré más tarde.;neutral;0.167;-0.132;0.257;0.081
+emo_01862;audio;en;I updated the file!;neutral;0.12;-0.007;0.241;0.322
+emo_00098;text;es;Me invade la melancolía!!;sadness;0.033;-0.689;0.795;0.361
+emo_02308;audio;pt;Estou cheia de melancolia.;sadness;0.396;-0.717;0.352;0.542
+emo_00806;video;es;Estoy feliz por el resultado.;joy;0.277;0.83;0.815;0.709
+emo_00738;video;pt;Nada saiu como eu esperava.;sadness;0.13;-0.186;0.062;0.911
+emo_02101;multimodal;es;Estoy feliz por el resultado.;joy;0.278;0.172;0.551;0.521
+emo_01886;text;es;Lo revisaré más tarde;neutral;0.154;0.183;0.409;0.109
+emo_02001;text;es;¡Qué día tan lindo!.;joy;0.116;0.705;0.843;0.091
+emo_00103;text;en;I feel a lot of uncertainty…;fear;0.18;-0.294;0.924;0.019
+emo_00435;text;en;I'm scared of what might happen!;fear;0.355;-0.7;0.747;0.061
+emo_00075;video;es;Lo revisaré más tarde.;neutral;0.011;0.055;0.329;0.26
+emo_00578;multimodal;es;Lo revisaré más tarde…;neutral;0.106;0.056;0.328;0.357
+emo_01847;text;en;This is truly infuriating!!;anger;0.517;-0.616;0.667;0.135
+emo_02313;text;es;Nada salió como esperaba.;sadness;0.582;-0.583;0.479;0.096
+emo_01231;video;es;Tengo miedo de lo que pase.;fear;0.363;-0.512;0.711;0.133
+emo_00919;video;es;Nada salió como esperaba.;sadness;0.408;-1.0;0.476;0.347
+emo_01327;text;es;Lo revisaré más tarde.;neutral;0.013;-0.026;0.508;0.13
+emo_02316;text;pt;Entendido, obrigado pela informação!;neutral;0.125;0.023;0.177;0.099
+emo_02287;multimodal;en;I'm scared of what might happen.;fear;0.204;-0.561;0.631;0.145
+emo_02246;audio;es;Me alegra muchísimo esta noticia!!;joy;0.22;0.678;0.497;0.321
+emo_00763;text;es;Entendido, gracias por la información…;neutral;0.056;0.166;0.36;0.193
+emo_02116;text;es;Lo revisaré más tarde;neutral;0.253;0.076;0.423;0.066
+emo_00990;video;es;Me dejó boquiabierta!!;surprise;0.156;0.702;0.827;0.489
+emo_00389;video;en;I'm afraid to go out…;fear;0.388;-0.512;1.0;0.648
+emo_00236;video;en;This result makes me smile…;joy;0.197;0.561;0.671;0.464
+emo_02495;audio;es;Lo revisaré más tarde…;neutral;0.012;0.121;0.337;0.335
+emo_00268;video;es;Estoy furiosa con la situación!;anger;0.464;-0.667;0.988;0.343
+emo_01330;text;es;¡Qué día tan lindo!!!;joy;0.348;0.35;0.726;0.073
+emo_02304;text;es;Lo revisaré más tarde!!;neutral;0.08;-0.037;0.295;0.035
+emo_00118;text;es;Esto es realmente indignante…;anger;0.31;-0.837;0.701;0.019
+emo_00438;video;es;¡No lo vi venir!!;surprise;0.113;0.753;0.719;0.326
+emo_00674;audio;es;Hoy me siento muy triste!;sadness;0.279;-0.579;0.167;0.335
+emo_00250;video;en;This is truly infuriating…;anger;0.084;-0.554;0.65;0.359
+emo_02129;video;en;I'm overwhelmed with sorrow;sadness;0.267;-0.735;0.313;0.191
+emo_01575;text;en;This result makes me smile!!;joy;0.304;0.683;0.323;0.037
+emo_02497;audio;es;Me alegra muchísimo esta noticia…;joy;0.424;0.352;0.622;0.079
+emo_00095;video;es;Estoy feliz por el resultado!!;joy;0.415;0.745;0.985;0.145
+emo_01898;text;es;Estoy feliz por el resultado;joy;0.271;0.203;0.644;0.127
+emo_00034;multimodal;es;Siento mucha incertidumbre!;fear;0.262;-0.875;1.0;0.012
+emo_02135;video;es;Estoy furiosa con la situación;anger;0.334;-0.893;0.762;0.527
+emo_02285;text;es;¡Qué día tan lindo!.;joy;0.111;0.583;0.451;0.074
+emo_00449;text;es;Tengo miedo de lo que pase;fear;0.206;-0.493;0.969;0.032
+emo_01470;video;es;¡No lo vi venir!!!;surprise;0.494;0.797;0.924;0.584
+emo_01796;text;es;Nada salió como esperaba;sadness;0.471;-0.546;0.42;0.118
+emo_00717;video;es;¡Qué día tan lindo!!!;joy;0.068;0.884;0.669;0.279
+emo_01942;text;en;Noted, thanks for the info!!;neutral;0.155;0.12;0.237;0.081
+emo_02176;video;en;I can't believe the disrespect!;anger;0.366;-0.637;0.779;0.365
+emo_00001;text;en;I can't believe the disrespect;anger;0.435;-0.739;0.495;0.14
+emo_00457;text;en;Nothing went as planned…;sadness;0.105;-0.883;0.481;0.213
+emo_01102;multimodal;es;Qué sorpresa más grande.;surprise;0.107;0.282;0.815;0.05
+emo_01109;audio;pt;Que dia lindo!…;joy;0.121;0.267;0.566;0.115
+emo_01883;audio;es;Hoy me siento muy triste.;sadness;0.254;-0.591;0.413;0.21
+emo_00083;text;es;¡No lo vi venir!!;surprise;0.085;0.529;0.897;0.094
+emo_01482;text;en;This is truly infuriating.;anger;0.09;-0.658;0.647;0.067
+emo_01977;text;es;Me dejó boquiabierta.;surprise;0.161;0.886;0.808;0.143
+emo_00677;text;en;I feel a lot of uncertainty;fear;0.373;-0.363;0.682;0.066
+emo_02043;audio;es;Qué desagradable fue eso!!;disgust;0.609;-0.834;0.515;0.021
+emo_02127;audio;es;Estoy feliz por el resultado…;joy;0.23;0.501;0.738;0.632
+emo_01047;text;es;Estoy feliz por el resultado!!;joy;0.102;0.423;0.661;0.063
+emo_01461;text;es;Nada salió como esperaba…;sadness;0.368;-1.0;0.359;0.205
+emo_00771;text;es;Tengo miedo de lo que pase.;fear;0.313;-0.346;0.714;0.311
+emo_01669;text;es;¡Qué día tan lindo!!!;joy;0.562;0.855;0.329;0.035
+emo_02025;text;en;I'm afraid to go out!;fear;0.287;-0.894;0.83;0.093
+emo_01964;text;es;Esto me da mucho asco…;disgust;0.089;-0.33;0.703;0.087
+emo_00518;video;es;Qué sorpresa más grande…;surprise;0.216;0.305;0.848;0.587
+emo_00823;text;en;That was really gross…;disgust;0.502;-0.662;0.645;0.086
+emo_00405;text;es;Me invade la melancolía;sadness;0.199;-0.78;0.224;0.087
+emo_00385;video;es;Me resulta repulsivo.;disgust;0.153;-0.732;0.512;0.326
+emo_01992;text;en;I'm overwhelmed with sorrow!;sadness;0.464;-0.209;0.367;0.023
+emo_02425;text;es;Esto es realmente indignante!!;anger;0.069;0.006;0.891;0.051
+emo_00105;multimodal;es;Hoy me siento muy triste.;sadness;0.104;-1.0;0.178;0.644
+emo_01634;video;en;I'm afraid to go out.;fear;0.391;-0.668;0.819;0.267
+emo_02385;text;es;Me resulta repulsivo!!;disgust;0.433;-0.169;0.781;0.061
+emo_00689;video;en;This result makes me smile.;joy;0.261;0.455;0.389;0.398
+emo_02211;video;es;Esto es realmente indignante.;anger;0.02;-0.899;0.66;0.413
+emo_00827;text;en;I'm scared of what might happen!;fear;0.365;-0.496;0.913;0.191
+emo_01241;video;pt;Vou verificar depois;neutral;0.149;0.063;0.349;0.198
+emo_00063;video;es;Esto es realmente indignante.;anger;0.265;-0.271;0.808;0.14
+emo_01306;video;pt;Isso é realmente revoltante!;anger;0.089;-0.781;0.662;0.453
+emo_00853;text;pt;Que grande surpresa;surprise;0.255;0.397;0.919;0.083
+emo_02321;multimodal;es;Me invade la melancolía!!;sadness;0.201;-0.838;0.447;0.629
+emo_00177;audio;es;Lo revisaré más tarde…;neutral;0.003;0.173;0.328;0.545
+emo_01263;text;es;¡Qué día tan lindo!…;joy;0.291;0.406;0.427;0.053
+emo_00224;text;es;Nada salió como esperaba.;sadness;0.416;-0.72;0.49;0.08
+emo_00146;text;es;Lo revisaré más tarde!!;neutral;0.145;-0.069;0.556;0.003
+emo_01089;multimodal;es;Me resulta repulsivo…;disgust;0.483;-0.716;0.579;0.241
+emo_00374;audio;es;Me dejó boquiabierta…;surprise;0.105;0.532;0.863;0.422
+emo_01825;audio;en;I'm really happy about this.;joy;0.276;0.729;0.313;0.493
+emo_02110;multimodal;es;Esto es realmente indignante.;anger;0.474;-0.494;0.704;0.133
+emo_01143;audio;es;Me alegra muchísimo esta noticia!!;joy;0.407;0.942;0.702;0.355
+emo_02393;text;en;I didn't see that coming!!!;surprise;0.396;0.575;0.633;0.066
+emo_02164;video;en;This is so disgusting.;disgust;0.343;-1.0;0.658;0.056
+emo_01275;text;en;I feel a lot of uncertainty!;fear;0.496;-0.914;0.73;0.121
+emo_01266;text;es;No puedo creer la falta de respeto!!;anger;0.177;-0.667;0.711;0.04
+emo_02234;video;pt;Tenho receio de sair;fear;0.367;-0.31;0.718;0.074
+emo_01949;text;es;Lo revisaré más tarde;neutral;0.045;0.141;0.213;0.244
+emo_00010;video;en;I can't believe the disrespect…;anger;0.522;-0.464;0.915;0.695
+emo_00450;text;pt;Que dia lindo!!!;joy;0.399;0.479;0.624;0.05
+emo_01839;multimodal;es;Estoy feliz por el resultado;joy;0.194;0.862;0.839;0.337
+emo_00709;text;es;Qué desagradable fue eso…;disgust;0.745;-0.124;0.432;0.032
+emo_00256;audio;es;No puedo creer la falta de respeto!;anger;0.472;-0.17;0.676;0.334
+emo_00883;text;es;Me invade la melancolía.;sadness;0.339;-0.555;0.334;0.337
+emo_01618;audio;es;Me invade la melancolía.;sadness;0.303;-0.773;0.526;0.621
+emo_00390;video;en;I'll check it later!!;neutral;0.009;0.021;0.251;0.125
+emo_02016;text;es;Lo revisaré más tarde.;neutral;0.066;-0.22;0.247;0.019
+emo_02396;text;es;Me alegra muchísimo esta noticia;joy;0.262;0.502;0.826;0.081
+emo_01582;text;es;Lo revisaré más tarde…;neutral;0.056;-0.027;0.251;0.102
+emo_00909;text;es;Nada salió como esperaba.;sadness;0.483;-0.264;0.333;0.06
+emo_00925;text;en;I'm feeling very sad today!;sadness;0.328;-0.911;0.4;0.009
+emo_00752;multimodal;es;Qué sorpresa más grande!;surprise;0.053;0.605;0.642;0.078
+emo_01890;multimodal;es;No puedo creer la falta de respeto.;anger;0.148;-0.249;1.0;0.078
+emo_00461;text;es;Qué sorpresa más grande!;surprise;0.131;0.57;0.749;0.192
+emo_01748;text;es;¡Qué día tan lindo!.;joy;0.515;0.369;0.638;0.422
+emo_01948;text;en;I'm overwhelmed with sorrow!!;sadness;0.743;-0.724;0.445;0.042
+emo_01225;text;es;Estoy feliz por el resultado!;joy;0.378;0.505;0.261;0.041
+emo_01169;text;es;Estoy feliz por el resultado!;joy;0.319;0.551;0.683;0.051
+emo_00959;text;en;It left me speechless.;surprise;0.579;0.548;0.713;0.028
+emo_00502;audio;en;I'm really happy about this!!;joy;0.161;0.667;0.671;0.321
+emo_01728;multimodal;en;I'm really happy about this…;joy;0.124;1.0;0.807;0.068
+emo_00740;text;es;Esto es realmente indignante;anger;0.18;-0.574;0.723;0.076
+emo_00041;text;en;It left me speechless.;surprise;0.44;0.679;0.867;0.053
+emo_00869;video;es;Qué sorpresa más grande…;surprise;0.154;0.35;1.0;0.27
+emo_00732;video;en;I'm feeling very sad today!!;sadness;0.317;-0.508;0.587;0.847
+emo_00540;text;es;Estoy furiosa con la situación!!;anger;0.332;-0.331;0.875;0.044
+emo_01202;text;en;I'm mad about the situation…;anger;0.434;-0.783;0.968;0.018
+emo_01340;text;en;I'm overwhelmed with sorrow…;sadness;0.345;-0.919;0.498;0.073
+emo_00698;audio;en;This is truly infuriating;anger;0.112;-0.621;0.714;0.208
+emo_02345;multimodal;es;Esto es realmente indignante;anger;0.595;-0.819;0.852;0.06
+emo_02088;audio;es;Siento mucha incertidumbre;fear;0.375;-0.164;0.557;0.071
+emo_02077;text;es;Tengo miedo de lo que pase;fear;0.282;-0.428;0.776;0.143
+emo_01372;text;es;Me invade la melancolía!!;sadness;0.403;-0.256;0.356;0.172
+emo_01146;video;es;¡Qué día tan lindo!…;joy;0.314;1.0;0.516;0.449
+emo_01032;audio;en;I'm overwhelmed with sorrow.;sadness;0.042;-0.374;0.404;0.117
+emo_00373;text;en;This is truly infuriating!;anger;0.475;-0.703;0.679;0.153
+emo_00668;text;es;Me dejó boquiabierta…;surprise;0.353;0.189;0.572;0.176
+emo_01432;audio;es;Actualicé el archivo…;neutral;0.436;-0.169;0.475;0.575
+emo_02184;text;es;Me dejó boquiabierta.;surprise;0.335;0.294;0.66;0.049
+emo_00358;audio;es;Actualicé el archivo.;neutral;0.074;0.012;0.326;0.121
+emo_00968;text;en;This result makes me smile…;joy;0.267;0.5;0.676;0.066
+emo_00784;text;en;What a lovely day!!!;joy;0.119;0.378;0.703;0.01
+emo_00736;video;es;Qué desagradable fue eso!!;disgust;0.609;-0.6;0.402;0.219
+emo_01354;video;pt;Tenho medo do que pode acontecer;fear;0.09;-0.452;0.89;0.466
+emo_01036;audio;es;Hoy me siento muy triste;sadness;0.182;-0.527;0.379;0.715
+emo_00971;audio;es;Me dejó boquiabierta!!;surprise;0.351;0.632;0.535;0.07
+emo_00471;text;es;Esto me da mucho asco!!;disgust;0.097;-0.254;0.497;0.101
+emo_00656;text;en;What a lovely day!…;joy;0.296;0.922;0.681;0.229
+emo_02354;video;es;Siento mucha incertidumbre…;fear;0.295;-0.658;0.846;0.313
+emo_01910;text;es;Esto es realmente indignante…;anger;0.356;-0.914;0.717;0.253
+emo_02331;text;en;What a lovely day!!;joy;0.079;0.586;0.6;0.004
+emo_01397;text;es;Esto es realmente indignante!;anger;0.453;-0.485;1.0;0.03
+emo_01537;text;pt;Isso me dá nojo;disgust;0.167;-0.673;0.436;0.219
+emo_01984;text;es;¡No lo vi venir!.;surprise;0.203;0.949;0.744;0.07
+emo_02182;text;es;Esto es realmente indignante.;anger;0.296;-0.468;0.709;0.082
+emo_01550;audio;es;Estoy furiosa con la situación!!;anger;0.046;-0.799;0.583;0.302
+emo_01329;audio;en;I'm mad about the situation!!;anger;0.165;-0.429;0.941;0.484
+emo_01257;text;es;Tengo miedo de lo que pase;fear;0.213;-0.62;0.761;0.133
+emo_02162;audio;en;This is truly infuriating.;anger;0.332;-0.273;0.828;0.145
+emo_01426;multimodal;es;Estoy feliz por el resultado!;joy;0.105;0.927;0.681;0.138
+emo_01465;multimodal;es;¡No lo vi venir!!!;surprise;0.252;0.465;0.386;0.399
+emo_01556;text;es;Qué desagradable fue eso!;disgust;0.391;-0.035;0.553;0.127
+emo_02156;text;es;Me dejó boquiabierta!;surprise;0.029;0.226;0.525;0.045
+emo_01251;video;en;I can't believe the disrespect;anger;0.404;-0.836;0.71;0.418
+emo_01700;audio;en;I'm overwhelmed with sorrow!;sadness;0.374;-0.234;0.458;0.121
+emo_01253;text;es;Nada salió como esperaba…;sadness;0.208;-0.512;0.418;0.183
+emo_02426;multimodal;es;Nada salió como esperaba…;sadness;0.273;-0.528;0.381;0.06
+emo_02319;text;en;This is truly infuriating…;anger;0.112;-0.094;0.778;0.043
+emo_01237;video;en;This is so disgusting!!;disgust;0.434;-0.599;0.533;0.708
+emo_00886;text;en;This is truly infuriating…;anger;0.33;-1.0;0.91;0.024
+emo_00080;text;en;I can't believe the disrespect!;anger;0.604;-0.53;0.74;0.139
+emo_01173;audio;en;What a lovely day!!!;joy;0.326;0.766;0.512;0.14
+emo_00815;video;es;¡Qué día tan lindo!!!;joy;0.171;0.366;0.88;0.284
+emo_01853;video;es;Entendido, gracias por la información;neutral;0.151;0.031;0.517;0.265
+emo_01971;text;pt;Que dia lindo!.;joy;0.418;0.441;0.84;0.045
+emo_00672;video;es;Nada salió como esperaba…;sadness;0.322;-1.0;0.387;0.526
+emo_02187;video;es;No me animo a salir;fear;0.15;-0.664;0.864;0.232
+emo_02442;audio;es;¡Qué día tan lindo!!;joy;0.452;0.515;0.74;0.305
+emo_00058;text;es;Nada salió como esperaba…;sadness;0.485;-0.569;0.359;0.023
+emo_00134;text;es;Me alegra muchísimo esta noticia!;joy;0.198;0.494;0.73;0.169
+emo_01141;video;es;Estoy furiosa con la situación!;anger;0.241;-0.448;0.735;0.047
+emo_00934;audio;es;Lo revisaré más tarde.;neutral;0.038;0.378;0.267;0.309
+emo_00929;audio;en;I feel a lot of uncertainty;fear;0.203;-0.974;0.476;0.582
+emo_00824;text;es;Qué sorpresa más grande…;surprise;0.401;0.354;0.889;0.033
+emo_01433;text;en;I'll check it later.;neutral;0.035;0.039;0.344;0.096
+emo_01393;text;en;It left me speechless;surprise;0.434;1.0;1.0;0.021
+emo_01532;audio;es;Actualicé el archivo.;neutral;0.013;0.081;0.385;0.393
+emo_01215;audio;pt;Que grande surpresa;surprise;0.14;0.543;0.884;0.369
+emo_00505;audio;es;Me invade la melancolía!!;sadness;0.147;-0.498;0.779;0.585
+emo_02470;audio;es;Me invade la melancolía!;sadness;0.493;-0.764;0.147;0.162
+emo_00348;text;es;Nada salió como esperaba!!;sadness;0.112;-0.393;0.572;0.143
+emo_00387;text;es;No puedo creer la falta de respeto…;anger;0.109;-0.752;0.867;0.065
+emo_01025;multimodal;es;Estoy feliz por el resultado!;joy;0.517;0.375;0.839;0.211
+emo_01959;audio;es;Me resulta repulsivo!!;disgust;0.215;-0.334;0.36;0.085
+emo_01385;audio;en;I'm mad about the situation.;anger;0.63;-0.585;0.594;0.462
+emo_00895;audio;pt;Isso é realmente revoltante!;anger;0.218;-0.389;0.589;0.164
+emo_00829;video;es;Me invade la melancolía;sadness;0.446;-0.681;0.478;0.442
+emo_02435;multimodal;es;Me alegra muchísimo esta noticia!!;joy;0.286;0.254;0.594;0.43
+emo_00476;multimodal;es;No puedo creer la falta de respeto!!;anger;0.051;-0.835;0.788;0.239
+emo_01684;video;es;Me invade la melancolía!!;sadness;0.355;-0.631;0.133;0.433
+emo_02141;video;pt;Vou verificar depois.;neutral;0.028;0.106;0.36;0.264
+emo_02328;text;es;Me dejó boquiabierta;surprise;0.379;1.0;0.72;0.024
+emo_02126;audio;en;This is truly infuriating…;anger;0.382;-0.318;0.954;0.264
+emo_02090;text;en;What a lovely day!!;joy;0.205;0.751;0.567;0.224
+emo_00653;audio;en;I'm really happy about this.;joy;0.571;0.114;0.906;0.297
+emo_00173;audio;en;What a lovely day!.;joy;0.218;1.0;0.896;0.054
+emo_01475;text;es;Me resulta repulsivo…;disgust;0.124;-0.572;0.451;0.076
+emo_01150;video;pt;Vou verificar depois…;neutral;0.109;-0.061;0.48;0.268
+emo_00039;audio;en;It left me speechless;surprise;0.382;0.495;0.766;0.358
+emo_01555;text;en;It left me speechless.;surprise;0.228;0.542;1.0;0.092
+emo_02386;audio;en;Nothing went as planned.;sadness;0.347;-0.597;0.403;0.394
+emo_00714;text;en;Noted, thanks for the info!!;neutral;0.002;0.03;0.249;0.026
+emo_00091;text;en;This result makes me smile;joy;0.125;0.585;0.7;0.068
+emo_00167;text;es;Me alegra muchísimo esta noticia!!;joy;0.603;0.522;0.533;0.037
+emo_01206;video;en;Noted, thanks for the info.;neutral;0.025;0.109;0.454;0.149
+emo_00876;text;en;I'm feeling very sad today!;sadness;0.136;-0.91;0.29;0.176
+emo_00445;video;en;What a lovely day!!!;joy;0.443;0.717;0.732;0.677
+emo_02152;text;en;This result makes me smile;joy;0.248;0.515;0.787;0.021
+emo_02292;text;pt;Que dia lindo!;joy;0.385;0.541;0.694;0.037
+emo_02484;text;en;I'm mad about the situation.;anger;0.675;-0.835;0.823;0.013
+emo_01094;audio;es;Tengo miedo de lo que pase;fear;0.482;-0.504;0.744;0.266
+emo_01828;multimodal;pt;Esse resultado me alegra…;joy;0.097;0.764;0.709;0.282
+emo_01156;video;es;Me alegra muchísimo esta noticia.;joy;0.121;0.251;0.871;0.435
+emo_01325;multimodal;es;Me alegra muchísimo esta noticia!!;joy;0.109;0.57;0.517;0.159
+emo_00217;text;en;I'm mad about the situation…;anger;0.259;-0.963;0.987;0.103
+emo_01351;video;es;Estoy feliz por el resultado;joy;0.242;-0.051;0.689;0.601
+emo_00511;audio;es;Me alegra muchísimo esta noticia!;joy;0.123;0.128;0.615;0.456
+emo_01681;text;es;Esto me da mucho asco!;disgust;0.681;-1.0;0.44;0.014
+emo_00500;multimodal;en;I'm afraid to go out!;fear;0.121;-0.807;0.807;0.099
+emo_02458;audio;en;I'm mad about the situation…;anger;0.224;-0.557;0.85;0.119
+emo_01857;video;es;Tengo miedo de lo que pase.;fear;0.454;-0.501;0.664;0.271
+emo_01389;multimodal;en;I'm feeling very sad today…;sadness;0.559;-0.209;0.578;0.301
+emo_01520;multimodal;es;¡Qué día tan lindo!…;joy;0.233;0.984;0.326;0.619
+emo_01672;video;pt;Eu não esperava por isso!…;surprise;0.323;0.521;0.887;0.437
+emo_00339;text;en;Noted, thanks for the info!!;neutral;0.074;-0.08;0.271;0.057
+emo_02332;text;en;I'll check it later!!;neutral;0.131;-0.058;0.278;0.118
+emo_01189;text;es;Me alegra muchísimo esta noticia;joy;0.328;0.549;0.637;0.122
+emo_00029;audio;es;Qué sorpresa más grande…;surprise;0.451;0.817;0.738;0.138
+emo_01541;video;en;I'm really happy about this!;joy;0.202;0.564;0.747;0.412
+emo_01218;audio;es;Nada salió como esperaba.;sadness;0.107;-0.219;0.569;0.033
+emo_02031;text;es;Esto me da mucho asco!;disgust;0.729;-0.569;0.548;0.069
+emo_00795;text;pt;Isso é realmente revoltante.;anger;0.321;-0.321;0.799;0.145
+emo_00946;text;en;I'm feeling very sad today.;sadness;0.17;-0.409;0.36;0.306
+emo_01417;text;en;I can't believe the disrespect.;anger;0.141;-0.707;0.698;0.1
+emo_00170;audio;es;Qué sorpresa más grande!;surprise;0.059;0.63;0.841;0.138
+emo_02095;text;es;Me invade la melancolía!!;sadness;0.225;-0.824;0.351;0.301
+emo_01677;text;es;Tengo miedo de lo que pase!!;fear;0.307;-1.0;0.561;0.131
+emo_01198;multimodal;en;It left me speechless!;surprise;0.212;0.299;0.809;0.356
+emo_01543;audio;es;Actualicé el archivo!!;neutral;0.079;0.048;0.463;0.391
+emo_01254;text;en;This result makes me smile!!;joy;0.174;0.896;0.375;0.01
+emo_01277;text;en;I'm overwhelmed with sorrow…;sadness;0.466;-0.534;0.558;0.071
+emo_00913;audio;es;Esto me da mucho asco!;disgust;0.251;-0.883;0.415;0.688
+emo_00492;audio;en;It left me speechless!!;surprise;0.507;0.427;0.821;0.182
+emo_00954;multimodal;es;Siento mucha incertidumbre;fear;0.082;-1.0;0.773;0.395
+emo_01098;text;es;Me dejó boquiabierta!!;surprise;0.337;0.096;0.859;0.213
+emo_01033;text;es;Me dejó boquiabierta!;surprise;0.387;0.803;0.909;0.281
+emo_00588;text;es;No puedo creer la falta de respeto!;anger;0.097;-0.379;0.888;0.123
+emo_00751;text;es;Nada salió como esperaba…;sadness;0.28;-0.652;0.378;0.023
+emo_00658;text;es;Me dejó boquiabierta!!;surprise;0.374;0.805;0.633;0.21
+emo_01867;text;es;Esto es realmente indignante.;anger;0.323;-0.667;0.876;0.029
+emo_00235;text;pt;Estou com muita raiva!;anger;0.063;-0.53;0.814;0.081
+emo_00733;audio;es;Qué desagradable fue eso!!;disgust;0.417;-0.438;0.412;0.118
+emo_02493;video;es;Hoy me siento muy triste!!;sadness;0.058;-0.485;0.552;0.468
+emo_01187;audio;pt;Eu não esperava por isso!…;surprise;0.221;0.736;0.73;0.196
+emo_01157;text;es;Me dejó boquiabierta…;surprise;0.234;0.797;0.506;0.101
+emo_02454;text;en;I'm afraid to go out…;fear;0.208;-0.203;0.645;0.009
+emo_01247;text;en;What a lovely day!!!;joy;0.283;0.732;0.682;0.098
+emo_02449;text;en;This is so disgusting.;disgust;0.288;-0.405;0.477;0.078
+emo_00935;text;en;I'm mad about the situation;anger;0.332;-0.513;0.545;0.127
+emo_01210;multimodal;pt;Esse resultado me alegra.;joy;0.37;0.496;0.697;0.583
+emo_01066;video;en;What a big surprise…;surprise;0.308;0.635;0.84;0.34
+emo_01717;text;es;Estoy feliz por el resultado!!;joy;0.091;0.683;0.5;0.014
+emo_00109;text;en;It left me speechless.;surprise;0.245;0.252;0.743;0.034
+emo_01063;video;es;Esto es realmente indignante!;anger;0.173;-0.606;0.775;0.051
+emo_00569;multimodal;es;¡No lo vi venir!!!;surprise;0.256;0.553;0.509;0.055
+emo_01168;audio;es;Actualicé el archivo!;neutral;0.112;0.012;0.322;0.13
+emo_01175;audio;en;I'm mad about the situation;anger;0.401;-0.11;0.608;0.112
+emo_01589;text;en;What a lovely day!!!;joy;0.118;0.459;0.572;0.052
+emo_01508;audio;es;Actualicé el archivo;neutral;0.016;0.163;0.261;0.444
+emo_01493;text;en;This is truly infuriating;anger;0.189;-0.532;0.813;0.131
+emo_00891;video;es;Esto me da mucho asco!!;disgust;0.157;-0.273;0.182;0.309
+emo_00948;multimodal;en;This result makes me smile!!;joy;0.177;0.874;0.519;0.253
+emo_01049;video;es;Me dejó boquiabierta!;surprise;0.438;0.639;0.95;0.154
+emo_02058;text;en;I'm overwhelmed with sorrow!!;sadness;0.372;-1.0;0.357;0.181
+emo_00885;video;es;No puedo creer la falta de respeto!!;anger;0.474;-0.616;0.698;0.251
+emo_00144;text;en;I didn't see that coming!!!;surprise;0.363;0.428;0.88;0.182
+emo_02453;audio;es;Me invade la melancolía.;sadness;0.171;-0.671;0.659;0.505
+emo_00851;text;es;¡Qué día tan lindo!;joy;0.181;0.841;0.572;0.04
+emo_00718;multimodal;es;Hoy me siento muy triste;sadness;0.131;-0.744;0.598;0.626
+emo_02372;video;es;No me animo a salir.;fear;0.307;-0.768;0.847;0.228
+emo_00265;video;es;Actualicé el archivo…;neutral;0.335;-0.001;0.29;0.045
+emo_00076;video;en;I'm mad about the situation;anger;0.124;-0.191;0.957;0.09
+emo_00396;multimodal;en;I'm overwhelmed with sorrow…;sadness;0.82;-0.859;0.654;0.372
+emo_02118;audio;en;This result makes me smile!!;joy;0.135;0.388;0.903;0.242
+emo_02336;text;es;Me invade la melancolía!;sadness;0.274;-0.388;0.454;0.111
+emo_00397;video;es;Estoy feliz por el resultado!!;joy;0.164;0.331;0.533;0.09
+emo_01366;text;es;Siento mucha incertidumbre!;fear;0.363;-0.731;0.494;0.028
+emo_02078;text;es;Tengo miedo de lo que pase.;fear;0.187;-0.835;0.736;0.115
+emo_01904;text;es;Esto me da mucho asco!;disgust;0.145;-0.54;0.563;0.076
+emo_00596;text;en;This is truly infuriating.;anger;0.408;-0.56;0.773;0.201
+emo_01297;text;es;Hoy me siento muy triste…;sadness;0.219;-0.715;0.671;0.296
+emo_01822;text;pt;Tenho receio de sair;fear;0.294;-0.748;0.543;0.231
+emo_00873;audio;es;Siento mucha incertidumbre!!;fear;0.22;-0.573;0.706;0.297
+emo_01549;text;en;This result makes me smile!!;joy;0.069;0.835;0.86;0.067
+emo_00037;text;en;I feel a lot of uncertainty.;fear;0.398;-0.582;0.786;0.009
+emo_02274;audio;en;What a lovely day!.;joy;0.472;0.133;0.084;0.774
+emo_02124;text;en;I'll check it later;neutral;0.092;0.003;0.296;0.206
+emo_00978;text;es;Me alegra muchísimo esta noticia;joy;0.662;0.641;0.634;0.044
+emo_01572;text;en;I'm really happy about this!;joy;0.334;0.613;0.544;0.244
+emo_01123;video;es;Me alegra muchísimo esta noticia.;joy;0.205;0.601;0.813;0.131
+emo_01893;video;en;I updated the file!;neutral;0.022;-0.112;0.269;0.799
+emo_00676;multimodal;es;¡Qué día tan lindo!.;joy;0.088;0.384;0.765;0.355
+emo_00729;text;es;Estoy feliz por el resultado…;joy;0.401;0.341;0.79;0.078
+emo_00413;multimodal;en;I didn't see that coming!!;surprise;0.582;0.111;0.728;0.213
+emo_01517;audio;en;What a big surprise;surprise;0.54;0.139;0.883;0.395
+emo_01650;video;en;I didn't see that coming!.;surprise;0.594;0.348;0.682;0.217
+emo_00826;multimodal;en;Nothing went as planned!;sadness;0.424;-0.595;0.498;0.081
+emo_00617;text;en;I updated the file!;neutral;0.001;0.135;0.465;0.018
+emo_00115;audio;es;Hoy me siento muy triste!;sadness;0.408;-0.581;0.418;0.457
+emo_00418;text;en;I'm overwhelmed with sorrow…;sadness;0.501;-0.495;0.656;0.108
+emo_01626;audio;en;This result makes me smile…;joy;0.377;0.6;0.5;0.358
+emo_02451;text;es;No me animo a salir!;fear;0.381;-0.266;0.701;0.025
+emo_00090;text;en;I'm really happy about this.;joy;0.229;0.552;0.536;0.264
+emo_02083;text;en;I'm mad about the situation!;anger;0.219;-0.882;0.642;0.191
+emo_00754;text;es;Me dejó boquiabierta.;surprise;0.228;1.0;0.549;0.015
+emo_01631;video;es;Esto es realmente indignante!;anger;0.451;-0.158;0.637;0.118
+emo_00012;multimodal;en;This is so disgusting…;disgust;0.102;-0.386;0.481;0.171
+emo_00285;audio;en;This is truly infuriating!!;anger;0.39;-0.574;0.563;0.169
+emo_01067;text;es;Esto es realmente indignante.;anger;0.007;-0.399;0.889;0.005
+emo_01192;audio;es;Qué desagradable fue eso.;disgust;0.025;-0.111;0.807;0.364
+emo_01441;multimodal;en;I'm overwhelmed with sorrow!!;sadness;0.217;-0.464;0.47;0.15
+emo_02338;text;es;Hoy me siento muy triste;sadness;0.569;-0.237;0.62;0.125
+emo_02410;text;es;Tengo miedo de lo que pase!;fear;0.257;-1.0;0.477;0.006
+emo_02258;text;en;What a lovely day!.;joy;0.199;0.774;0.455;0.013
+emo_01569;audio;en;I'm mad about the situation!;anger;0.264;-0.557;0.67;0.499
+emo_02144;text;es;Hoy me siento muy triste!;sadness;0.116;-0.487;0.575;0.104
+emo_01688;text;es;Nada salió como esperaba;sadness;0.535;-0.451;0.333;0.019
+emo_00852;video;es;Entendido, gracias por la información!;neutral;0.066;-0.031;0.263;0.47
+emo_00896;text;pt;Nada saiu como eu esperava.;sadness;0.327;-1.0;0.239;0.018
+emo_00497;audio;es;Tengo miedo de lo que pase;fear;0.213;-0.749;0.874;0.137
+emo_01783;text;es;Estoy furiosa con la situación.;anger;0.027;-0.494;0.759;0.02
+emo_00336;text;pt;Atualizei o arquivo.;neutral;0.065;0.04;0.379;0.015
+emo_00516;text;es;Qué sorpresa más grande!;surprise;0.512;0.455;0.848;0.24
+emo_01349;multimodal;en;I'm scared of what might happen.;fear;0.035;-0.541;1.0;0.284
+emo_01016;multimodal;pt;Fiquei sem palavras!!;surprise;0.159;0.379;0.823;0.583
+emo_02432;video;es;No puedo creer la falta de respeto.;anger;0.264;-0.431;0.843;0.073
+emo_01782;multimodal;en;I'm mad about the situation!!;anger;0.138;-0.549;0.454;0.604
+emo_01786;video;es;Entendido, gracias por la información…;neutral;0.176;-0.034;0.303;0.229
+emo_02071;video;es;Me invade la melancolía!!;sadness;0.264;-0.617;0.709;0.386
+emo_00357;text;es;Me alegra muchísimo esta noticia;joy;0.441;0.741;0.769;0.016
+emo_02379;text;es;Siento mucha incertidumbre.;fear;0.12;-0.64;0.658;0.043
+emo_01313;audio;es;Esto me da mucho asco…;disgust;0.328;-0.785;0.608;0.313
+emo_01636;text;es;Hoy me siento muy triste!!;sadness;0.099;-0.803;0.372;0.039
+emo_00551;audio;es;Me invade la melancolía…;sadness;0.497;-0.251;0.616;0.085
+emo_01228;text;es;Actualicé el archivo…;neutral;0.106;0.063;0.317;0.17
+emo_02231;video;es;Me alegra muchísimo esta noticia!;joy;0.598;0.906;0.378;0.2
+emo_00958;text;en;I'm overwhelmed with sorrow.;sadness;0.104;-0.401;0.668;0.057
+emo_01774;multimodal;es;Estoy feliz por el resultado.;joy;0.247;0.5;0.704;0.025
+emo_01009;text;en;I'm scared of what might happen!;fear;0.278;-0.595;1.0;0.03
+emo_01093;audio;es;Nada salió como esperaba…;sadness;0.179;-0.622;0.584;0.519
+emo_02225;text;es;Actualicé el archivo!!;neutral;0.001;0.09;0.367;0.201
+emo_00997;multimodal;en;I'm mad about the situation!!;anger;0.251;-0.609;0.926;0.389
+emo_01680;audio;es;Tengo miedo de lo que pase…;fear;0.149;-0.702;0.714;0.338
+emo_00154;text;es;¡No lo vi venir!!;surprise;0.261;0.862;0.62;0.118
+emo_00581;text;en;This result makes me smile;joy;0.444;0.988;0.679;0.057
+emo_01471;audio;pt;Que coisa desagradável!;disgust;0.439;-0.628;0.432;0.217
+emo_00704;text;en;I'm overwhelmed with sorrow;sadness;0.626;-0.796;0.272;0.026
+emo_01213;text;en;I'm mad about the situation…;anger;0.159;-0.295;0.648;0.42
+emo_00897;text;en;Noted, thanks for the info.;neutral;0.221;0.098;0.361;0.141
+emo_00488;text;es;Esto me da mucho asco!!;disgust;0.353;-0.965;0.543;0.111
+emo_00560;audio;pt;Tenho receio de sair!!;fear;0.347;-0.44;0.931;0.528
+emo_01142;text;pt;Nada saiu como eu esperava!;sadness;0.084;-0.178;0.272;0.095
+emo_01120;text;es;Esto me da mucho asco;disgust;0.396;-0.047;0.313;0.092
+emo_00513;multimodal;es;Lo revisaré más tarde!!;neutral;0.034;-0.116;0.411;0.051
+emo_00634;audio;es;¡Qué día tan lindo!!!;joy;0.514;0.382;0.492;0.322
+emo_02151;text;es;Me dejó boquiabierta!!;surprise;0.179;0.387;0.552;0.012
+emo_01665;multimodal;en;I'll check it later.;neutral;0.03;-0.049;0.204;0.543
+emo_01013;multimodal;pt;Entendido, obrigado pela informação!!;neutral;0.064;0.07;0.311;0.655
+emo_01932;audio;es;Me alegra muchísimo esta noticia;joy;0.357;0.595;1.0;0.256
+emo_01151;video;en;I'm afraid to go out…;fear;0.015;-0.823;0.764;0.726
+emo_02341;video;pt;Vou verificar depois!;neutral;0.048;0.159;0.446;0.147
+emo_00117;video;es;Esto es realmente indignante…;anger;0.12;-0.943;0.709;0.18
+emo_00741;text;es;Entendido, gracias por la información;neutral;0.22;0.194;0.465;0.066
+emo_02305;multimodal;en;This result makes me smile;joy;0.366;0.767;0.74;0.331
+emo_01975;text;en;I'm scared of what might happen!!;fear;0.487;-0.559;0.459;0.284
+emo_01082;text;en;I'll check it later.;neutral;0.118;-0.014;0.314;0.067
+emo_01811;audio;es;Qué sorpresa más grande…;surprise;0.313;0.29;0.617;0.253
+emo_00831;text;en;Noted, thanks for the info!;neutral;0.262;0.046;0.414;0.114
+emo_00120;audio;es;Hoy me siento muy triste!!;sadness;0.325;-0.589;0.164;0.157
+emo_00657;text;pt;Isso me dá nojo;disgust;0.174;-0.541;0.575;0.081
+emo_02378;video;en;I can't believe the disrespect!!;anger;0.454;-0.385;0.448;0.158
+emo_02240;text;en;I'm mad about the situation;anger;0.697;-0.751;0.646;0.004
+emo_02445;text;en;I'm overwhelmed with sorrow…;sadness;0.093;-0.678;0.393;0.199
+emo_00636;text;en;I'm really happy about this…;joy;0.173;-0.001;0.457;0.082
+emo_00370;text;es;¡Qué día tan lindo!.;joy;0.32;0.723;0.482;0.125
+emo_00269;text;es;¡No lo vi venir!!!;surprise;0.199;0.874;0.745;0.108
+emo_00047;text;es;Esto es realmente indignante!;anger;0.319;-0.684;0.864;0.373
+emo_00992;audio;en;I feel a lot of uncertainty;fear;0.112;-0.332;0.969;0.543
+emo_00877;video;en;Noted, thanks for the info…;neutral;0.248;-0.005;0.148;0.48
+emo_00774;text;es;Esto me da mucho asco!!;disgust;0.117;-0.621;0.107;0.261
+emo_01220;text;es;¡Qué día tan lindo!;joy;0.175;0.593;0.416;0.154
+emo_01127;text;es;Estoy furiosa con la situación…;anger;0.189;-0.72;0.674;0.019
+emo_00005;text;es;Actualicé el archivo…;neutral;0.176;-0.111;0.334;0.027
+emo_01596;audio;es;Hoy me siento muy triste!!;sadness;0.25;-0.319;0.509;0.25
+emo_01078;audio;es;Tengo miedo de lo que pase!;fear;0.232;-0.423;0.706;0.184
+emo_00838;text;en;This is truly infuriating!!;anger;0.069;-0.564;0.623;0.118
+emo_00682;text;es;Esto es realmente indignante!!;anger;0.04;-0.636;0.83;0.247
+emo_01716;multimodal;en;I can't believe the disrespect!;anger;0.574;-0.381;0.883;0.41
+emo_01149;video;es;Siento mucha incertidumbre…;fear;0.096;-0.978;0.755;0.272
+emo_00575;video;es;Qué desagradable fue eso!;disgust;0.756;-0.264;0.275;0.742
+emo_00051;multimodal;es;Me alegra muchísimo esta noticia!!;joy;0.384;0.817;0.55;0.319
+emo_00854;video;es;Actualicé el archivo;neutral;0.114;-0.017;0.273;0.279
+emo_01983;text;es;Lo revisaré más tarde!;neutral;0.088;-0.091;0.35;0.035
+emo_01824;video;es;Actualicé el archivo.;neutral;0.235;0.05;0.366;0.675
+emo_00834;text;es;Esto es realmente indignante!;anger;0.374;-0.961;0.694;0.067
+emo_01116;audio;es;Qué desagradable fue eso.;disgust;0.272;-0.837;0.324;0.234
+emo_01167;video;en;This is truly infuriating!!;anger;0.203;-0.915;0.909;0.456
+emo_01907;multimodal;pt;Nada saiu como eu esperava!!;sadness;0.581;-0.542;0.795;0.157
+emo_00972;multimodal;en;What a lovely day!!;joy;0.659;0.121;0.661;0.307
+emo_00400;video;es;Entendido, gracias por la información!!;neutral;0.076;0.022;0.204;0.429
+emo_00020;text;en;I didn't see that coming!!!;surprise;0.115;0.227;1.0;0.008
+emo_00685;multimodal;es;Me alegra muchísimo esta noticia;joy;0.334;0.337;0.778;0.009
+emo_00036;video;en;I'm feeling very sad today!;sadness;0.111;-0.672;0.284;0.23
+emo_02363;text;es;Tengo miedo de lo que pase!;fear;0.329;-0.93;0.59;0.057
+emo_00525;video;es;Tengo miedo de lo que pase.;fear;0.242;-0.349;0.63;0.602
+emo_00921;video;en;I'm really happy about this!;joy;0.498;0.042;0.495;0.463
+emo_01842;text;es;Estoy feliz por el resultado;joy;0.391;0.472;0.658;0.07
+emo_01891;text;es;Estoy furiosa con la situación!!;anger;0.242;-0.932;1.0;0.32
+emo_00538;text;pt;Vou verificar depois!;neutral;0.082;-0.034;0.501;0.247
+emo_01706;text;es;Qué sorpresa más grande…;surprise;0.226;0.824;0.521;0.084
+emo_02444;video;es;Esto me da mucho asco!!;disgust;0.123;-0.456;0.139;0.232
+emo_00246;multimodal;en;I'm afraid to go out;fear;0.308;-0.502;0.628;0.205
+emo_00785;text;es;Estoy feliz por el resultado!!;joy;0.751;0.746;0.517;0.275
+emo_01410;video;es;Lo revisaré más tarde…;neutral;0.336;-0.017;0.101;0.317
+emo_00155;multimodal;en;This is so disgusting;disgust;0.078;-0.233;0.368;0.286
+emo_01687;multimodal;es;Me invade la melancolía.;sadness;0.142;-0.519;0.605;0.487
+emo_00626;text;en;It left me speechless!;surprise;0.322;0.732;0.552;0.123
+emo_02397;text;es;Estoy feliz por el resultado…;joy;0.534;0.329;0.762;0.045
+emo_01347;text;pt;Hoje estou muito triste!!;sadness;0.086;-0.732;0.35;0.047
+emo_00570;text;en;Noted, thanks for the info…;neutral;0.198;0.049;0.208;0.123
+emo_01759;text;es;Entendido, gracias por la información;neutral;0.212;0.031;0.423;0.012
+emo_01817;text;en;I'm feeling very sad today!;sadness;0.116;-0.338;0.467;0.067
+emo_02066;video;en;I'm afraid to go out…;fear;0.54;-0.732;0.802;0.313
+emo_00128;video;en;I'm feeling very sad today!!;sadness;0.095;-0.301;0.127;0.417
+emo_02480;video;es;Estoy furiosa con la situación!;anger;0.179;-1.0;0.746;0.396
+emo_02007;text;en;I feel a lot of uncertainty!!;fear;0.561;-0.761;0.633;0.097
+emo_00981;text;es;Me resulta repulsivo!!;disgust;0.412;-0.769;0.525;0.116
+emo_00191;text;es;Hoy me siento muy triste;sadness;0.367;-0.63;0.608;0.108
+emo_01140;audio;es;Qué sorpresa más grande.;surprise;0.407;0.199;0.829;0.514
+emo_00993;text;en;I can't believe the disrespect.;anger;0.332;-0.607;0.927;0.049
+emo_00700;text;es;Me invade la melancolía!;sadness;0.577;-0.349;0.132;0.227
+emo_00607;text;en;Noted, thanks for the info;neutral;0.082;0.108;0.355;0.077
+emo_00181;text;es;Estoy furiosa con la situación.;anger;0.1;-0.617;0.648;0.027
+emo_00302;audio;pt;Que dia lindo!…;joy;0.193;0.23;0.778;0.103
+emo_01061;video;es;No puedo creer la falta de respeto.;anger;0.791;-0.794;0.887;0.155
+emo_02355;video;en;This result makes me smile!!;joy;0.401;0.567;0.573;0.471
+emo_02398;text;es;Actualicé el archivo!;neutral;0.089;0.099;0.318;0.048
+emo_01070;text;en;I'm overwhelmed with sorrow…;sadness;0.157;-0.643;0.538;0.069
+emo_02206;multimodal;es;¡Qué día tan lindo!;joy;0.542;0.194;0.495;0.401
+emo_01244;video;es;Me dejó boquiabierta;surprise;0.318;0.669;0.638;0.084
+emo_00017;text;es;¡Qué día tan lindo!!;joy;0.187;0.447;0.792;0.186
+emo_02483;multimodal;en;This is truly infuriating…;anger;0.413;-0.725;0.47;0.238
+emo_00547;text;es;¡Qué día tan lindo!!;joy;0.185;0.77;0.865;0.136
+emo_00659;audio;en;I updated the file!;neutral;0.191;-0.118;0.374;0.357
+emo_02252;multimodal;es;Lo revisaré más tarde.;neutral;0.456;0.031;0.259;0.212
+emo_02282;text;es;¡Qué día tan lindo!!!;joy;0.317;0.867;0.114;0.239
+emo_01505;text;es;Estoy feliz por el resultado!!;joy;0.378;0.37;0.47;0.115
+emo_00960;video;en;What a big surprise!!;surprise;0.085;0.901;0.447;0.396
+emo_00798;audio;es;Entendido, gracias por la información!;neutral;0.03;0.067;0.295;0.046
+emo_00226;text;es;Estoy feliz por el resultado;joy;0.305;0.537;0.569;0.022
+emo_02075;video;en;I'm mad about the situation…;anger;0.325;-0.582;0.849;0.347
+emo_01800;text;es;Tengo miedo de lo que pase!;fear;0.494;-0.443;0.618;0.016
+emo_02469;text;pt;Tenho medo do que pode acontecer;fear;0.515;-0.104;0.738;0.006
+emo_02086;text;pt;Que dia lindo!!!;joy;0.156;0.33;0.719;0.025
+emo_01694;text;en;It left me speechless!;surprise;0.402;0.677;0.9;0.142
+emo_01046;audio;es;Qué sorpresa más grande.;surprise;0.157;0.307;0.808;0.202
+emo_00470;multimodal;es;Hoy me siento muy triste.;sadness;0.404;-0.472;0.542;0.148
+emo_00955;text;pt;Estou muito feliz com isso!!;joy;0.346;0.817;0.716;0.282
+emo_02479;text;es;Lo revisaré más tarde!!;neutral;0.087;-0.121;0.391;0.156
+emo_00640;text;es;¡Qué día tan lindo!!;joy;0.363;0.605;0.647;0.137
+emo_02317;text;pt;Esse resultado me alegra!!;joy;0.087;0.391;0.593;0.11
+emo_01219;audio;es;Nada salió como esperaba;sadness;0.163;-0.371;0.374;0.051
+emo_01159;video;en;I'm really happy about this;joy;0.342;0.233;0.633;0.179
+emo_01416;multimodal;es;No puedo creer la falta de respeto.;anger;0.394;-0.59;0.874;0.036
+emo_02261;video;es;Hoy me siento muy triste.;sadness;0.056;-0.621;0.375;0.162
+emo_01528;text;es;Qué sorpresa más grande!!;surprise;0.183;0.467;0.588;0.027
+emo_02461;multimodal;es;Estoy furiosa con la situación!!;anger;0.138;-0.885;0.598;0.156
+emo_01301;text;es;¡No lo vi venir!…;surprise;0.416;0.861;0.665;0.036
+emo_02391;text;es;Qué desagradable fue eso;disgust;0.35;-0.848;0.491;0.028
+emo_01604;text;es;¡No lo vi venir!.;surprise;0.418;0.53;0.638;0.333
+emo_00161;text;es;No me animo a salir;fear;0.139;-0.996;0.964;0.02
+emo_01705;text;es;Estoy furiosa con la situación…;anger;0.105;-0.432;0.692;0.024
+emo_00957;audio;es;Hoy me siento muy triste…;sadness;0.447;-0.599;0.475;0.057
+emo_02431;audio;es;Me invade la melancolía!!;sadness;0.561;-0.538;0.1;0.162
+emo_00878;audio;es;Me resulta repulsivo!!;disgust;0.192;-1.0;0.581;0.129
+emo_01920;text;es;Esto es realmente indignante!;anger;0.412;-0.61;0.698;0.04
+emo_01885;text;en;I updated the file;neutral;0.178;0.021;0.452;0.175
+emo_02201;multimodal;es;Hoy me siento muy triste…;sadness;0.33;-0.827;0.404;0.42
+emo_00099;text;es;Esto es realmente indignante…;anger;0.351;-0.576;0.798;0.051
+emo_02361;text;en;This is so disgusting!!;disgust;0.064;-0.907;0.413;0.042
+emo_00254;text;es;Estoy feliz por el resultado!;joy;0.269;0.489;0.751;0.011
+emo_00104;audio;es;Nada salió como esperaba;sadness;0.295;-0.264;0.641;0.193
+emo_01446;text;es;No me animo a salir…;fear;0.292;-0.466;0.704;0.045
+emo_01444;text;es;¡Qué día tan lindo!!!;joy;0.398;0.758;0.647;0.082
+emo_01649;video;en;This is so disgusting!;disgust;0.144;-0.913;0.659;0.183
+emo_00587;text;es;Estoy furiosa con la situación.;anger;0.247;-0.626;0.563;0.006
+emo_00628;video;es;Me invade la melancolía;sadness;0.269;-0.663;0.463;0.279
+emo_01697;text;es;Esto me da mucho asco…;disgust;0.356;-0.483;0.463;0.017
+emo_02102;audio;en;What a lovely day!!;joy;0.356;0.061;0.845;0.28
+emo_02200;text;pt;Atualizei o arquivo;neutral;0.047;-0.143;0.277;0.399
+emo_00404;video;es;Me invade la melancolía!;sadness;0.581;-1.0;0.039;0.546
+emo_01155;audio;es;Estoy feliz por el resultado!;joy;0.455;0.524;0.701;0.21
+emo_02256;audio;en;I feel a lot of uncertainty;fear;0.324;-0.734;0.865;0.495
+emo_01683;audio;en;I updated the file;neutral;0.207;0.042;0.431;0.263
+emo_02057;text;en;What a big surprise…;surprise;0.203;0.546;0.705;0.053
+emo_02374;text;es;No me animo a salir!!;fear;0.402;-0.429;0.898;0.195
+emo_00453;text;en;I'm really happy about this.;joy;0.132;0.718;0.763;0.086
+emo_01328;video;es;Esto es realmente indignante!!;anger;0.15;-0.396;0.63;0.065
+emo_02050;text;en;I'm mad about the situation;anger;0.419;-0.654;0.921;0.017
+emo_00881;text;es;Me alegra muchísimo esta noticia!;joy;0.169;0.371;0.664;0.136
+emo_02433;multimodal;pt;Esse resultado me alegra…;joy;0.465;0.05;0.727;0.197
+emo_00624;text;es;Me dejó boquiabierta!;surprise;0.087;0.55;0.612;0.092
+emo_02312;video;en;I'm scared of what might happen;fear;0.206;-0.155;0.961;0.09
+emo_01788;audio;es;Me dejó boquiabierta…;surprise;0.122;0.68;0.739;0.475
+emo_00263;text;en;I'm afraid to go out!!;fear;0.186;-0.556;0.976;0.169
+emo_01635;multimodal;es;Siento mucha incertidumbre!;fear;0.173;-0.646;1.0;0.308
+emo_01439;text;es;Me alegra muchísimo esta noticia.;joy;0.261;0.342;0.713;0.031
+emo_02199;audio;es;Actualicé el archivo!!;neutral;0.12;-0.007;0.332;0.435
+emo_01970;text;en;I'm mad about the situation!!;anger;0.514;-0.437;0.861;0.229
+emo_01803;text;en;What a lovely day!!;joy;0.501;0.634;0.757;0.036
+emo_00641;text;es;No me animo a salir!;fear;0.344;-0.287;0.851;0.09
+emo_02459;text;es;Me invade la melancolía!!;sadness;0.215;-0.461;0.282;0.112
+emo_01960;video;es;Entendido, gracias por la información;neutral;0.31;0.007;0.268;0.747
+emo_00489;multimodal;en;I'm afraid to go out!;fear;0.199;-0.224;0.761;0.25
+emo_01844;audio;en;This result makes me smile;joy;0.31;0.551;0.949;0.207
+emo_01735;text;es;Estoy feliz por el resultado!!;joy;0.213;0.474;0.362;0.185
+emo_00147;audio;pt;Que coisa desagradável!!;disgust;0.157;-0.396;0.431;0.172
+emo_01535;text;es;¡Qué día tan lindo!!;joy;0.524;0.042;0.523;0.127
+emo_01987;video;es;No puedo creer la falta de respeto;anger;0.382;-0.498;0.998;0.345
+emo_01370;text;es;Me dejó boquiabierta!!;surprise;0.211;0.12;0.532;0.081
+emo_02448;text;en;I'm overwhelmed with sorrow.;sadness;0.692;-0.582;0.444;0.103
+emo_00660;audio;es;No me animo a salir!!;fear;0.432;-0.479;0.74;0.408
+emo_01795;text;es;Esto es realmente indignante!!;anger;0.33;-0.228;0.819;0.165
+emo_00187;video;es;Me resulta repulsivo…;disgust;0.507;-0.553;0.216;0.173
+emo_01148;audio;es;Estoy furiosa con la situación…;anger;0.237;-0.433;0.544;0.15
+emo_00609;audio;es;No puedo creer la falta de respeto!;anger;0.055;-0.586;0.836;0.462
+emo_02192;multimodal;es;No puedo creer la falta de respeto!;anger;0.391;-0.521;0.523;0.034
+emo_01931;audio;en;I'm overwhelmed with sorrow…;sadness;0.247;-0.676;0.856;0.185
+emo_00198;video;es;¡Qué día tan lindo!;joy;0.358;0.765;0.285;0.511
+emo_00294;text;es;¡Qué día tan lindo!;joy;0.111;0.772;0.463;0.117
+emo_00767;video;es;Nada salió como esperaba!;sadness;0.083;-0.366;0.494;0.192
+emo_00401;text;es;Hoy me siento muy triste!;sadness;0.385;-0.469;0.397;0.147
+emo_00123;text;es;Estoy feliz por el resultado!!;joy;0.107;0.518;0.38;0.032
+emo_00203;text;es;Esto me da mucho asco!!;disgust;0.109;-0.522;0.548;0.174
+emo_00836;text;en;I'm afraid to go out.;fear;0.26;0.019;0.86;0.033
+emo_02295;text;es;Me alegra muchísimo esta noticia…;joy;0.376;0.595;0.314;0.205
+emo_01440;audio;es;Tengo miedo de lo que pase.;fear;0.351;-1.0;0.759;0.132
+emo_01734;text;pt;Estou cheia de melancolia.;sadness;0.86;-0.062;0.599;0.05
+emo_01696;text;es;Me dejó boquiabierta!!;surprise;0.448;0.975;0.971;0.11
+emo_01708;text;es;Tengo miedo de lo que pase!!;fear;0.096;-0.759;0.708;0.159
+emo_02429;text;en;I find it repulsive;disgust;0.19;-0.554;0.458;0.068
+emo_01154;audio;es;¡Qué día tan lindo!!;joy;0.14;1.0;0.653;0.472
+emo_01662;audio;es;Estoy furiosa con la situación!!;anger;0.265;-0.949;0.582;0.36
+emo_01760;audio;es;Me invade la melancolía!;sadness;0.495;-1.0;0.458;0.127
+emo_00855;text;es;No puedo creer la falta de respeto…;anger;0.269;-0.151;1.0;0.408
+emo_01590;video;es;¡No lo vi venir!;surprise;0.429;0.382;0.816;0.491
+emo_02268;video;es;No puedo creer la falta de respeto!;anger;0.138;-0.239;0.603;0.339
+emo_00642;text;pt;Eu não esperava por isso!!!;surprise;0.409;0.577;0.579;0.214
+emo_00002;multimodal;en;This is truly infuriating!;anger;0.353;-0.425;0.534;0.188
+emo_02161;audio;es;Me dejó boquiabierta…;surprise;0.241;0.727;0.744;0.322
+emo_00699;text;es;Lo revisaré más tarde.;neutral;0.148;-0.016;0.517;0.004
+emo_01637;text;en;Noted, thanks for the info!;neutral;0.192;-0.025;0.123;0.206
+emo_01292;text;es;No puedo creer la falta de respeto…;anger;0.328;-0.645;0.76;0.327
+emo_02383;multimodal;en;Noted, thanks for the info…;neutral;0.015;-0.202;0.434;0.087
+emo_01521;text;es;Me invade la melancolía…;sadness;0.164;-0.639;0.575;0.11
+emo_01854;video;pt;Eu não esperava por isso!.;surprise;0.03;0.506;1.0;0.681
+emo_01137;video;pt;Não acredito na falta de respeito!!;anger;0.22;-0.657;0.634;0.423
+emo_02416;multimodal;pt;Tenho receio de sair!!;fear;0.19;-0.779;0.901;0.083
+emo_01632;text;es;Estoy feliz por el resultado;joy;0.168;0.137;0.351;0.121
+emo_01999;text;es;Nada salió como esperaba…;sadness;0.303;-0.441;0.243;0.218
+emo_00664;text;es;Tengo miedo de lo que pase;fear;0.415;-0.58;0.952;0.291
+emo_00684;audio;es;Estoy feliz por el resultado…;joy;0.232;0.149;0.723;0.311
+emo_01258;text;es;Qué desagradable fue eso.;disgust;0.337;-1.0;0.69;0.024
+emo_00318;text;es;Entendido, gracias por la información!!;neutral;0.104;-0.116;0.395;0.426
+emo_00649;video;en;I feel a lot of uncertainty!;fear;0.251;-0.434;0.643;0.27
+emo_01435;text;es;Me dejó boquiabierta;surprise;0.549;0.744;0.847;0.249
+emo_01480;text;es;Estoy feliz por el resultado;joy;0.098;0.663;0.588;0.093
+emo_00710;audio;en;Noted, thanks for the info…;neutral;0.046;0.084;0.215;0.605
+emo_01283;audio;es;¡No lo vi venir!!!;surprise;0.118;0.289;0.994;0.319
+emo_01769;text;en;Noted, thanks for the info.;neutral;0.02;-0.074;0.347;0.012
+emo_00973;video;en;It left me speechless;surprise;0.437;0.56;0.758;0.391
+emo_01307;video;es;Me invade la melancolía!!;sadness;0.471;-0.681;0.474;0.733
+emo_01401;text;es;Me resulta repulsivo!!;disgust;0.206;-0.22;0.522;0.084
+emo_01409;audio;es;Estoy furiosa con la situación!;anger;0.219;-0.799;0.834;0.487
+emo_02238;text;es;Lo revisaré más tarde!;neutral;0.019;0.05;0.478;0.092
+emo_01497;audio;es;Me invade la melancolía!!;sadness;0.302;-0.736;0.515;0.265
+emo_02039;text;es;Tengo miedo de lo que pase;fear;0.53;-0.647;0.925;0.01
+emo_01530;audio;es;Me dejó boquiabierta…;surprise;0.314;0.714;0.69;0.238
+emo_01664;text;es;Qué sorpresa más grande;surprise;0.294;0.559;0.85;0.018
+emo_01355;text;en;I'll check it later!!;neutral;0.039;-0.065;0.652;0.077
+emo_02439;audio;en;Nothing went as planned…;sadness;0.404;-0.997;0.923;0.262
+emo_02455;audio;es;Actualicé el archivo!;neutral;0.091;-0.223;0.321;0.54
+emo_01644;audio;en;I'll check it later…;neutral;0.066;0.323;0.536;0.196
+emo_01052;audio;es;Lo revisaré más tarde!;neutral;0.014;0.127;0.055;0.297
+emo_00796;video;es;Qué sorpresa más grande…;surprise;0.19;0.387;0.892;0.288
+emo_01598;text;es;Nada salió como esperaba…;sadness;0.523;-0.16;0.559;0.11
+emo_01820;text;es;Me resulta repulsivo!;disgust;0.115;-0.264;0.497;0.162
+emo_01723;text;en;What a big surprise!!;surprise;0.357;0.699;0.586;0.036
+emo_01184;multimodal;es;Actualicé el archivo…;neutral;0.25;-0.144;0.369;0.312
+emo_01060;audio;es;Qué sorpresa más grande!!;surprise;0.224;0.682;0.657;0.632
+emo_00541;multimodal;es;¡Qué día tan lindo!.;joy;0.351;0.548;0.48;0.13
+emo_01679;text;es;No me animo a salir…;fear;0.255;-1.0;0.693;0.025
+emo_02407;text;pt;Acho repulsivo!!;disgust;0.29;-0.452;0.636;0.053
+emo_01758;text;es;No me animo a salir!!;fear;0.269;-0.522;1.0;0.141
+emo_01924;text;en;I'm scared of what might happen.;fear;0.151;-0.278;0.731;0.328
+emo_00096;text;en;I can't believe the disrespect.;anger;0.367;-0.184;0.884;0.096
+emo_01021;audio;es;Esto es realmente indignante.;anger;0.478;-0.51;0.817;0.607
+emo_00564;text;en;I'm overwhelmed with sorrow!!;sadness;0.158;-0.613;0.183;0.207
+emo_00864;text;es;Estoy furiosa con la situación;anger;0.057;-0.655;0.574;0.417
+emo_01485;text;en;I'm really happy about this!;joy;0.191;0.269;0.45;0.038
+emo_01882;video;es;Me alegra muchísimo esta noticia!!;joy;0.351;0.643;0.969;0.082
+emo_01039;text;en;What a lovely day!…;joy;0.272;0.652;0.538;0.065
+emo_00207;text;es;Me dejó boquiabierta.;surprise;0.183;1.0;0.615;0.051
+emo_00393;text;en;Noted, thanks for the info;neutral;0.096;0.04;0.476;0.054
+emo_00871;text;es;Me alegra muchísimo esta noticia!;joy;0.325;0.066;0.629;0.215
+emo_00398;text;es;Estoy furiosa con la situación;anger;0.265;-0.49;0.75;0.061
+emo_02401;text;es;¡Qué día tan lindo!!;joy;0.337;0.554;0.566;0.12
+emo_01029;text;pt;Acho repulsivo!!;disgust;0.133;-0.445;0.253;0.177
+emo_01486;text;pt;Isso é realmente revoltante…;anger;0.485;-0.868;0.963;0.07
+emo_00961;text;es;Esto es realmente indignante…;anger;0.174;-0.393;0.372;0.065
+emo_01571;audio;es;Siento mucha incertidumbre!!;fear;0.39;-0.695;0.975;0.04
+emo_01896;video;en;I'll check it later!;neutral;0.032;0.053;0.555;0.544
+emo_02147;text;en;It left me speechless;surprise;0.413;0.379;0.802;0.021
+emo_00805;text;es;Nada salió como esperaba…;sadness;0.203;-0.25;0.569;0.107
+emo_01752;text;es;Siento mucha incertidumbre;fear;0.019;-0.377;0.874;0.055
+emo_00503;text;es;Me invade la melancolía!!;sadness;0.076;0.129;0.259;0.109
+emo_00780;audio;en;I'm feeling very sad today;sadness;0.598;-0.676;0.749;0.499
+emo_01864;audio;es;Estoy feliz por el resultado!;joy;0.24;0.424;0.509;0.439
+emo_00201;audio;es;Hoy me siento muy triste!;sadness;0.381;-0.991;0.585;0.317
+emo_02183;text;pt;Fiquei sem palavras.;surprise;0.336;0.646;1.0;0.03
+emo_02089;video;en;Nothing went as planned!!;sadness;0.079;-0.669;0.234;0.32
+emo_02279;audio;es;Qué sorpresa más grande!;surprise;0.212;0.595;0.523;0.162
+emo_01797;video;es;Entendido, gracias por la información!!;neutral;0.112;0.016;0.412;0.276
+emo_00379;video;es;¡No lo vi venir!…;surprise;0.146;-0.07;0.898;0.094
+emo_02337;text;es;¡Qué día tan lindo!;joy;0.328;0.54;0.367;0.022
+emo_00419;audio;es;Estoy furiosa con la situación!!;anger;0.604;-0.375;1.0;0.174
+emo_01699;multimodal;es;¡No lo vi venir!;surprise;0.535;0.102;1.0;0.264
+emo_00392;text;en;I feel a lot of uncertainty!;fear;0.133;-0.47;0.534;0.117
+emo_01523;text;en;I didn't see that coming!;surprise;0.401;0.414;0.688;0.025
+emo_01163;text;es;Nada salió como esperaba.;sadness;0.205;-0.13;0.27;0.003
+emo_01496;audio;es;Estoy feliz por el resultado…;joy;0.057;0.119;0.573;0.553
+emo_02028;multimodal;pt;Entendido, obrigado pela informação!!;neutral;0.074;-0.055;0.384;0.075
+emo_01153;audio;en;I'm really happy about this!!;joy;0.3;0.169;0.534;0.34
+emo_01368;multimodal;en;This result makes me smile.;joy;0.342;0.424;0.569;0.286
+emo_00065;text;es;Me dejó boquiabierta!!;surprise;0.445;0.139;0.861;0.007
+emo_02063;video;en;This is so disgusting!;disgust;0.246;-0.955;0.539;0.484
+emo_01181;multimodal;en;I'm afraid to go out;fear;0.097;-0.583;0.738;0.38
+emo_00493;text;es;Siento mucha incertidumbre;fear;0.457;-0.547;0.787;0.076
+emo_00380;text;es;Me invade la melancolía!;sadness;0.19;-0.833;0.371;0.006
+emo_02236;audio;es;Esto es realmente indignante!;anger;0.321;-0.373;0.733;0.468
+emo_00764;video;es;Estoy feliz por el resultado!;joy;0.69;0.534;0.852;0.478
+emo_02265;audio;es;Qué sorpresa más grande!!;surprise;0.15;0.685;0.619;0.21
+emo_00792;audio;en;I find it repulsive…;disgust;0.362;-0.728;0.498;0.147
+emo_01077;text;es;Nada salió como esperaba.;sadness;0.257;-0.459;0.24;0.112
+emo_00879;text;es;Estoy furiosa con la situación!;anger;0.551;-0.964;0.545;0.122
+emo_00338;video;es;No me animo a salir…;fear;0.06;-0.697;0.679;0.561
+emo_02344;text;es;Estoy furiosa con la situación!;anger;0.569;-0.446;0.767;0.236
+emo_01017;text;es;¡Qué día tan lindo!;joy;0.377;0.092;0.722;0.116
+emo_01276;text;pt;Que coisa desagradável…;disgust;0.225;-0.652;0.318;0.079
+emo_00456;text;en;I'm really happy about this…;joy;0.176;0.633;0.603;0.317
+emo_00816;audio;en;What a lovely day!;joy;0.577;0.353;0.65;0.215
+emo_02318;text;en;That was really gross.;disgust;0.286;0.038;0.421;0.058
+emo_00996;text;es;Qué desagradable fue eso;disgust;0.488;-0.661;0.325;0.145
+emo_01982;video;es;Tengo miedo de lo que pase…;fear;0.35;-0.208;0.797;0.634
+emo_00202;text;pt;Entendido, obrigado pela informação!;neutral;0.072;0.028;0.313;0.165
+emo_00162;audio;en;This result makes me smile.;joy;0.353;0.72;0.625;0.408
+emo_01580;audio;es;No me animo a salir!!;fear;0.333;-0.153;0.993;0.503
+emo_00703;text;es;Tengo miedo de lo que pase!!;fear;0.151;-0.054;0.94;0.091
+emo_01501;audio;es;Me alegra muchísimo esta noticia!;joy;0.226;0.78;0.599;0.256
+emo_01130;text;en;I'm feeling very sad today;sadness;0.412;-0.229;0.65;0.062
+emo_01022;text;es;Me dejó boquiabierta!!;surprise;0.172;0.921;0.698;0.211
+emo_01586;text;es;Esto es realmente indignante…;anger;0.328;-0.55;1.0;0.074
+emo_01956;multimodal;es;Me invade la melancolía…;sadness;0.174;-0.766;0.246;0.107
+emo_02254;video;es;Entendido, gracias por la información!!;neutral;0.117;0.061;0.491;0.421
+emo_00035;multimodal;en;What a lovely day!!;joy;0.284;0.898;0.587;0.432
+emo_00776;text;en;Nothing went as planned.;sadness;0.442;-0.674;0.832;0.015
+emo_01479;video;es;No me animo a salir…;fear;0.258;-0.867;0.912;0.144
+emo_01391;text;en;I'm really happy about this!;joy;0.145;0.066;0.565;0.164
+emo_02140;video;en;I'm really happy about this!!;joy;0.202;0.733;0.728;0.127
+emo_01364;audio;es;Esto es realmente indignante…;anger;0.158;-0.686;0.962;0.508
+emo_02042;audio;es;Esto es realmente indignante!!;anger;0.315;-0.438;0.731;0.148
+emo_00242;multimodal;es;Esto es realmente indignante…;anger;0.108;-0.452;0.834;0.313
+emo_02062;audio;es;Tengo miedo de lo que pase;fear;0.239;-0.681;0.728;0.102
+emo_02364;text;es;Me dejó boquiabierta!;surprise;0.079;0.546;0.953;0.085
+emo_00601;text;es;Hoy me siento muy triste.;sadness;0.215;-0.172;0.193;0.057
+emo_02436;text;es;Actualicé el archivo…;neutral;0.183;0.069;0.233;0.34
+emo_01298;text;es;Me alegra muchísimo esta noticia…;joy;0.441;0.594;0.535;0.04
+emo_02215;video;es;Estoy feliz por el resultado.;joy;0.261;0.398;0.593;0.22
+emo_02069;text;es;Me alegra muchísimo esta noticia;joy;0.443;0.705;0.768;0.081
+emo_00647;audio;en;I'm really happy about this!;joy;0.13;0.036;0.68;0.198
+emo_01529;video;en;Nothing went as planned;sadness;0.476;-0.379;0.358;0.107
+emo_01268;text;es;¡Qué día tan lindo!;joy;0.169;0.377;0.75;0.045
+emo_01900;video;es;No puedo creer la falta de respeto!!;anger;0.383;-0.73;0.766;0.226
+emo_00563;text;es;Me invade la melancolía!!;sadness;0.2;-0.671;0.408;0.322
+emo_00190;text;es;Hoy me siento muy triste!;sadness;0.324;-0.642;0.624;0.179
+emo_01807;audio;es;¡No lo vi venir!;surprise;0.163;0.936;0.79;0.278
+emo_00976;text;en;I updated the file;neutral;0.079;-0.036;0.419;0.185
+emo_02048;video;en;I'm really happy about this!!;joy;0.45;1.0;0.735;0.254
+emo_01083;text;es;Me invade la melancolía…;sadness;0.365;-0.254;0.362;0.036
+emo_00475;audio;es;¡Qué día tan lindo!!;joy;0.109;0.779;0.678;0.013
+emo_00748;audio;es;Lo revisaré más tarde!;neutral;0.066;-0.101;0.496;0.056
+emo_02301;video;es;Estoy feliz por el resultado!;joy;0.208;0.45;0.799;0.595
+emo_00022;text;es;Estoy furiosa con la situación…;anger;0.289;-0.344;0.631;0.001
+emo_00460;text;en;I'll check it later!!;neutral;0.054;-0.228;0.285;0.046
+emo_01185;text;en;What a lovely day!.;joy;0.257;0.669;0.503;0.062
+emo_02325;video;es;Me alegra muchísimo esta noticia…;joy;0.089;0.553;0.723;0.483
+emo_00956;text;es;No me animo a salir…;fear;0.67;-0.728;0.609;0.037
+emo_01216;text;es;Me dejó boquiabierta…;surprise;0.356;0.223;0.775;0.108
+emo_02434;text;es;Me alegra muchísimo esta noticia.;joy;0.281;0.43;0.497;0.088
+emo_01516;text;es;Nada salió como esperaba!;sadness;0.496;-0.412;0.336;0.038
+emo_02392;text;es;¡Qué día tan lindo!;joy;0.387;0.373;0.869;0.085
+emo_00770;video;en;I updated the file!!;neutral;0.413;0.088;0.219;0.349
+emo_01686;video;en;What a lovely day!;joy;0.082;0.683;0.48;0.159
+emo_00131;text;en;I'm scared of what might happen.;fear;0.25;-0.579;1.0;0.263
+emo_02136;video;pt;Eu não esperava por isso!!;surprise;0.119;0.586;0.808;0.523
+emo_01483;audio;es;No me animo a salir.;fear;0.177;-0.237;0.646;0.198
+emo_00331;text;es;Nada salió como esperaba.;sadness;0.005;-0.522;0.621;0.058
+emo_01239;multimodal;en;I'll check it later.;neutral;0.099;-0.035;0.447;0.662
+emo_00467;text;en;What a big surprise;surprise;0.113;0.708;0.729;0.109
+emo_02170;text;en;Nothing went as planned;sadness;0.266;-0.229;0.681;0.252
+emo_01639;multimodal;en;This result makes me smile!;joy;0.776;0.414;0.767;0.231
+emo_01096;text;en;It left me speechless…;surprise;0.161;0.546;0.608;0.217
+emo_01131;video;en;Nothing went as planned…;sadness;0.314;-0.456;0.471;0.243
+emo_01295;video;es;Lo revisaré más tarde…;neutral;0.092;-0.069;0.425;0.754
+emo_00861;video;en;I'm mad about the situation…;anger;0.102;-0.141;0.868;0.146

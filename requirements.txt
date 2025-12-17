@@ -1,0 +1,2 @@
+# Requerimientos a instalar al correr el notebook
+openpyxl
